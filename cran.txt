@@ -236,6 +236,7 @@ adlift 1.4-6
 ADLP 0.1.0
 admetshiny 1.0.1
 admiral 1.5.0
+admiralagent 0.1.1
 admiraldev 1.5.0
 admiralmetabolic 0.3.0
 admiralneuro 0.3.0
@@ -3707,6 +3708,7 @@ CompareTests 1.3
 comparison 1.0.8
 ComparisonSurv 1.1.1
 compas 0.1.1
+CompCausal 0.1.0.5
 CompClassMetrics 1.0.1
 compdb 0.0.1
 CompDist 1.0
@@ -5135,6 +5137,7 @@ dfsaneacc 1.0.3
 dfvad 0.3.6
 dga 2.0.2
 DGEAR 0.2.1
+dgeecr 0.1.4
 DGEobj 1.1.2
 DGEobj.utils 1.0.6
 dggridR 3.1.1
@@ -5335,6 +5338,7 @@ DisImpact 0.0.21
 dismo 1.3-16
 disordR 0.9-8-7
 dispeRse 1.1
+disperseR 0.1.0
 dispersionIndicators 0.2.0
 displease 1.0.0
 dispmod 1.2
@@ -5949,7 +5953,7 @@ eatDB 0.5.0
 eatGADS 1.2.0
 EATME 0.1.0
 eatRep 0.15.3
-eatTools 0.7.10
+eatTools 0.7.11
 EAVA 1.0.0
 eba 1.10-1
 ebal 0.2.1
@@ -6341,6 +6345,7 @@ EMSaov 2.3
 EMSC 0.9.4
 EMSNM 1.0
 EMSS 1.1.1
+EmStanS 0.1.0
 emstreeR 3.2.0
 EMT 1.3.2
 emulator 1.3-0
@@ -6419,6 +6424,7 @@ eoa3 1.0.0.2
 eodhdR2 0.8
 eoffice 0.2.3
 eoR 0.4.0
+eorscope 0.1.0
 epade 0.5.1
 epandist 1.1.1
 epanet2toolkit 1.0.9
@@ -6911,7 +6917,7 @@ ezrsurvey 0.7.1
 ezTrack 0.1.1
 EZtune 3.1.1
 f1dataR 2.0.1
-f1pits 1.3.2
+f1pits 1.4.0
 F2Adonis2 0.1.1
 FaaSr 2.0.0
 fabCI 0.3
@@ -7360,6 +7366,7 @@ finalsize 0.2.1
 FinAna 0.1.2
 FinanceGraphs 0.9.21
 FinancialInstrument 1.4.1
+financialinstrumentsaccounting 0.1.1
 FinancialMath 0.1.1
 finbif 0.10.1
 FinCal 0.6.3
@@ -8442,6 +8449,7 @@ geopytorch 0.1.0
 geoR 1.9-6
 georefar 0.1.0
 georefdatar 0.6.5
+georgiacivicdata 0.1.0
 georob 0.3-23
 geos 0.2.5
 geoSAE 0.1.0
@@ -8757,7 +8765,7 @@ ggridges 0.5.7
 ggrounded 0.2.0
 ggroups 2.1.2
 ggRtsy 1.2.1
-ggsankeyfier 0.1.8
+ggsankeyfier 0.1.9
 ggScatRidges 1.1.0
 ggsced 0.1.9
 ggsci 5.2.0
@@ -10341,6 +10349,7 @@ ideanet 1.1.1
 IDEATools 3.5.2
 idefix 1.1.0
 idendr0 1.5.4
+identifix 0.1.0
 ider 0.1.1
 IDetect 0.1.1
 IDF 2.1.3
@@ -10603,6 +10612,7 @@ iNEXT 3.0.2
 iNEXT.3D 1.0.12
 iNEXT.4steps 1.0.1
 iNEXT.beta3D 1.0.2
+infectionIndex 0.1.0
 infectiousR 0.1.1
 infer 1.1.0
 inferCSN 1.2.0
@@ -12125,7 +12135,7 @@ LOCOM2 1.1
 locpol 0.9.0
 locStra 1.9
 LOCUS 1.0
-locuszoomr 1.2.0
+locuszoomr 1.4.0
 loder 0.2.1
 lodGWAS 1.0-7
 loedata 1.1
@@ -14537,6 +14547,7 @@ ndl 0.2.18
 NDP 0.1.0
 NDPalette 1.0.0
 ndtv 0.13.4
+NEArender 2.0
 nearfar 1.3
 neat 1.2.4
 neatmaps 2.1.0
@@ -14652,6 +14663,7 @@ NetworkDistance 0.3.6
 networkDynamic 0.12.0
 networkDynamicData 0.3.0
 NetworkExtinction 1.0.3
+networkflow 0.1.0
 networkformat 0.1.2
 NetworkInference 1.2.5
 networkLite 1.1.0
@@ -22538,6 +22550,7 @@ standrecon 0.1.0
 StanHeaders 2.39.1.1
 staninside 0.0.4
 StanMoMo 1.2.0
+stanSPsurv 0.1.0
 stanza 1.0-3
 stapler 0.8.0
 staplr 3.2.2
@@ -22555,6 +22568,7 @@ starry 0.1.2
 stars 0.7-3
 starschemar 1.2.5
 starsExtra 0.2.9
+staRsom 0.3.0
 starsTileServer 0.1.1
 STARTdesign 1.0
 starter 0.1.16
@@ -24691,6 +24705,7 @@ unpivotr 0.6.4
 UnplanSimon 0.1.0
 unrepx 1.0-2
 unrtf 1.4.8
+unscvetoes 1.0.0
 unstruwwel 0.2.2
 unsum 0.3.0
 unsurv 0.7.2
@@ -25861,6 +25876,7 @@ zuhtml 0.1.1
 zujson 0.1.1
 zukomp 0.2.0
 zumime 0.1.0
+zuproto 0.1.0
 zutoml 0.1.0
 zuxml 0.1.0
 zuyaml 0.1.1

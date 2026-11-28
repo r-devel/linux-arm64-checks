@@ -1728,7 +1728,7 @@ biganalytics 1.1.22
 bigANNOY 0.3.0
 BiGaRx 0.5.1
 bigassertr 0.2.0
-bigbang 0.6.1
+bigbang 0.6.2
 bigBits 1.4
 bigcurve 0.6.0
 bigD 0.3.1
@@ -4757,7 +4757,7 @@ DBHC 0.0.4
 dbhydroR 0.2-8
 DBI 1.3.0
 dbi.table 1.0.7
-DBItest 1.8.3
+DBItest 1.9.0
 dblcens 1.1.9
 dBlockmodeling 0.2.3
 DBmaps 0.1.1
@@ -4828,7 +4828,7 @@ ddc 1.0.1
 DDD 5.2.5
 dde 1.0.7
 ddecompose 1.0.0
-DDESONN 7.1.11
+DDESONN 7.5.21
 DDHFm 1.1.4
 ddi 0.1.0
 ddiv 0.1.1

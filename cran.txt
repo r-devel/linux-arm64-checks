@@ -3087,7 +3087,7 @@ choroplethr 5.0.2
 choroplethrAdmin1 1.1.1
 choroplethrMaps 1.0.1
 chouca 0.1.991
-christmas 1.4.1
+christmas 1.4.2
 chromConverter 0.12.0
 chromer 0.10
 chromoMap 4.1.1
@@ -12689,7 +12689,7 @@ matrixset 0.4.1
 matrixStats 1.5.0
 matrixTests 0.2.3.1
 matriz 1.0.1
-matsbyname 0.6.15
+matsbyname 0.6.16
 matsindf 0.4.11
 matsketch 0.1.0
 matSPACE 0.3.0
@@ -19201,7 +19201,7 @@ ribiosMath 1.2.0
 ribiosPlot 1.3.0
 ribiosUtils 1.7.7
 ricci 0.1.1
-rice 2.4.0
+rice 2.4.1
 ricegeneann 1.0.2
 riceidconverter 1.1.1
 riceware 0.4
@@ -20730,7 +20730,7 @@ scROSHI 1.0.0.1
 scrutiny 1.0.0
 scrutr 0.3.1
 scrypt 0.1.6
-scs 3.3.1
+scs 3.3.2
 scShardSplitRef 0.1.0
 scSpatialSIM 0.1.4
 scStability 1.0.4
@@ -23001,7 +23001,7 @@ surveycore 1.2.0
 surveyCV 0.2.0
 surveydata 0.2.8
 SurveyDefense 0.2.0
-surveydown 1.3.0
+surveydown 1.4.0
 surveyexplorer 0.2.0
 surveyframe 0.4.2
 surveygraph 1.0.0

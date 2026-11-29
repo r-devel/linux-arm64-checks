@@ -1,6 +1,6 @@
 # RSSL 0.9.8
 
-Latest run: 2026-11-22: https://github.com/r-devel/linux-arm64-checks/actions/runs/44965745440
+Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205371682
 
 ```
 Package: RSSL

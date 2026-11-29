@@ -1097,6 +1097,7 @@ avotrex 1.3.0
 avseqmc 1.0.2
 avstrat 0.1.1
 awdb 0.1.5
+awe 0.2.3
 aweek 1.0.3
 aweSOM 1.3
 awinR 0.1.0
@@ -3332,6 +3333,7 @@ clockify 0.1.7
 clockplot 0.8.3
 clogitboost 1.1
 clogitL1 1.6
+ClonalIndices 1.0.0
 cloneRate 0.2.3
 CloneSeeker 1.0.17
 CLONETv2 2.2.1
@@ -4653,6 +4655,7 @@ DataDNA 0.1.0
 datadogr 0.1.2
 datadriftR 1.1.0
 DataEditR 1.0.0
+dataexcept 0.4.2
 DataExplorer 0.9.0
 dataframeexplorer 1.0.2
 datafsm 0.2.4
@@ -8795,6 +8798,7 @@ ggspatial 1.1.11
 ggspec 0.1.0
 ggspectra 0.4.1
 ggsql 0.5.2
+ggstackedsurv 0.1.0
 ggstackplot 0.4.1
 ggstance 0.3.7
 ggstar 1.0.6
@@ -11091,6 +11095,7 @@ JDCruncheR 0.4.1
 jdenticon 0.1.1
 Jdmbs 1.4
 jds.rmd 0.3.4
+jdv 0.1.0
 jekylldown 0.3.4
 jellyfisher 1.1.2
 jenga 2.0.0
@@ -12952,6 +12957,7 @@ mem 2.19
 memapp 2.16
 meme 0.2.4
 memery 0.6.0
+memga 0.1.0
 memgene 1.0.3
 memify 0.1.1
 memisc 0.99.31.8.3
@@ -17447,6 +17453,7 @@ psy 1.2
 psycCleaning 0.1.1
 psych 2.6.9
 psychds 0.1.0
+psychdsish 0.2.3
 psychmeta 2.7.0
 psychnets 0.8.2
 psycho 0.6.2
@@ -18948,6 +18955,7 @@ resampledata 0.3.2
 resampledata3 1.0
 rescomp 1.0.0
 resde 1.1
+researchite 0.1.0
 resemble 3.0.1
 reservoir 1.1.5
 reservoirnet 0.3.0
@@ -20144,6 +20152,7 @@ RTFA 0.1.0
 RTFBoost 0.1.0
 rtForecastEval 0.1.0
 RtForecastR 0.1.2
+rtfqc 0.1.15
 rTG 1.0.4
 rtgstat 0.3.6
 Rthingsboard 0.2.7
@@ -22432,6 +22441,7 @@ srt 1.0.4
 SRTtools 1.2.0
 srvyr 1.3.1
 ssaBSS 0.1.2
+ssadequacy 0.1.0
 SSAforecast 0.1.1
 ssanv 1.1
 Ssarkartrim 1.0.0
@@ -24284,7 +24294,7 @@ trimetStops 0.1.0
 trimr 1.1.1
 trinROC 0.7
 TrioSGL 1.1.0
-trip 1.10.0
+trip 1.10.1
 tripaccess 0.2.0
 tripack 1.3-9.4
 tripEstimation 0.0-46

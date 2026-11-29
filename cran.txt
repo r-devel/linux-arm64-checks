@@ -1322,7 +1322,7 @@ BayesCTDesign 0.6.1
 bayesCureRateModel 1.6
 BayesCVI 1.0.2
 bayesDccGarch 3.0.4
-BayesDecon 0.1.7
+BayesDecon 0.1.8
 BayesDesign 0.1.1
 bayesdfa 1.3.4
 bayesDiagnostics 0.1.0
@@ -6418,7 +6418,7 @@ EnvNJ 0.1.3
 EnvRtype 0.1.3
 envsetup 0.3.0
 envstat 0.0.3
-EnvStats 3.1.0
+EnvStats 4.0.0
 envvar 0.1.2
 eoa3 1.0.0.2
 eodhdR2 0.8
@@ -19718,7 +19718,7 @@ rok 0.2.0
 ROKET 1.0.0
 rolap 2.5.2
 rolescry 0.3.1
-roll 1.2.1
+roll 1.2.2
 rollama 0.3.1
 rollbar 0.1.0
 rollcast 0.1.0

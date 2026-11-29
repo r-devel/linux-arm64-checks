@@ -1,6 +1,6 @@
 # PheVis 1.0.5
 
-Latest run: 2026-11-22: https://github.com/r-devel/linux-arm64-checks/actions/runs/44965578657
+Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205206792
 
 ```
 Package: PheVis

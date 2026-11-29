@@ -1,6 +1,6 @@
 # Rbeast 1.0.2
 
-Latest run: 2026-11-22: https://github.com/r-devel/linux-arm64-checks/actions/runs/44965911352
+Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205542051
 
 ```
 Package: Rbeast

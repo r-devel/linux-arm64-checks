@@ -1,6 +1,6 @@
 # retistruct 0.8.1
 
-Latest run: 2026-11-22: https://github.com/r-devel/linux-arm64-checks/actions/runs/44967847571
+Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46207442256
 
 ```
 Package: retistruct

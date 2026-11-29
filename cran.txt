@@ -6055,7 +6055,7 @@ ecorest 2.0.3
 ecorisk 0.3.1
 ecos 0.1.7
 ecosim 1.3-5
-ECOSolveR 0.6.2
+ECOSolveR 0.7.0
 ecospace 1.4.2
 ecospat 4.1.4
 ecostate 0.3.0

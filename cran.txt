@@ -234,7 +234,7 @@ adklakedata 0.7.1
 adlaplace 0.7.5
 adlift 1.4-6
 ADLP 0.1.0
-admetshiny 1.0.1
+admetshiny 1.1.0
 admiral 1.5.0
 admiralagent 0.1.1
 admiraldev 1.5.0
@@ -1936,7 +1936,7 @@ BiTSLS 0.1.0
 bitstreamio 0.1.0
 bittermelon 2.3.1
 bivarhr 0.1.6
-BiVariAn 1.0.3
+BiVariAn 1.0.4
 Bivariate.Pareto 1.0.3
 bivariateLeaflet 0.1.0
 bivariatemaps 1.7
@@ -12471,7 +12471,7 @@ malvinas 0.1.0
 mammalcol 0.2.9
 MAMS 3.0.3
 ManagedCloudProvider 1.0.0
-mand 3.0
+mand 3.1
 MandalaR 0.1.0
 mandelbrot 0.2.0
 manhplot 1.1
@@ -21888,7 +21888,7 @@ soilcnn 0.1.0
 SoilConservation 1.0.1
 soilDB 2.9.4
 SoilFDA 0.1.0
-soilFlux 0.1.5
+soilFlux 0.1.9
 soilfoodwebs 1.0.2
 SoilFunctionality 0.1.0
 SoilHyP 0.1.7
@@ -22025,7 +22025,7 @@ sparsecommunity 0.1.1
 sparseCov 0.0.1
 SparseDC 0.1.17
 sparseDFM 1.0
-sparsediff 0.6.1
+sparsediff 0.10.0
 sparsediscrim 0.3.0
 sparseEigen 0.1.0
 sparseFLMM 0.4.2
@@ -23898,7 +23898,7 @@ tinylabels 0.2.5
 tinylens 0.1.0
 tinyoauth 0.1.1
 tinypkgr 0.2.2
-tinyplot 0.8.0
+tinyplot 0.8.1
 tinyrox 0.4.2
 tinyroxygen 0.1
 tinyscholar 0.1.7

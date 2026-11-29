@@ -1953,7 +1953,7 @@ bivrp 1.2-2
 BivUnifBin 1.3.3
 biwavelet 0.20.22
 biwt 1.0.1
-bizdays 1.0.18
+bizdays 1.0.19
 bizicount 1.3.4
 BJM 0.3.1
 BKBreed 0.3.2
@@ -9714,7 +9714,7 @@ hdcuremodels 0.0.9
 HDCurves 0.1.2
 hdd 0.1.2
 HDElliptical 0.1.3
-hdf5lib 2.2.0.1
+hdf5lib 2.2.0.2
 hdf5r 1.3.16
 hdf5r.Extra 0.1.0
 hdflex 0.3.2
@@ -10242,7 +10242,7 @@ ibdsegments 1.0.1
 ibdsim2 2.3.3
 ibelief 1.3.1
 IBFS 1.0.0
-ibger 0.2.1
+ibger 0.2.2
 IBGS 1.0.0
 ibist 0.1-0
 ibkrcp 0.1.2
@@ -12595,7 +12595,7 @@ marketr 0.0.2
 markets 1.1.7
 markmyassignment 0.8.9
 markophylo 1.0.9
-markovchain 1.2.1
+markovchain 1.2.3
 Markovchart 2.1.5
 markovmix 0.1.3
 markovMSM 0.1.3
@@ -15114,7 +15114,7 @@ nseq 0.1.1
 nser 1.6.0
 nsga2R 1.1
 nsga3 0.0.3
-NSM3 1.20
+NSM3 1.20.1
 nsm3data 0.1
 NSMM 0.1.2
 NSO1212 2.0.0
@@ -16583,7 +16583,7 @@ pkgload 1.5.3
 pkgmatch 0.5.4
 pkgmd 0.1
 pkgndep 2.0.0
-pkgnet 0.6.1
+pkgnet 0.7.0
 pkgnews 0.0.2
 pkgsearch 3.1.5
 pkgsite 0.1.0

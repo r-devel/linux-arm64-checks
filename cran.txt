@@ -1447,7 +1447,7 @@ BayesSurvive 0.1.0
 bayest 1.5
 bayestestR 0.20.0
 bayesTFR 7.4-5
-bayesTLS 1.0.0
+bayesTLS 1.3.0
 BayesTools 0.4.0
 BayesTree 0.3-1.5
 BayesTSM 1.0.1

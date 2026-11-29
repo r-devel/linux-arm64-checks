@@ -16731,7 +16731,7 @@ pmc 1.0.6
 pmcalibration 0.2.0
 pmclust 0.2-1
 PMCMR 4.4
-PMCMRplus 1.9.12
+PMCMRplus 1.9.13
 pmd 0.3.0
 pMEM 1.0-1
 pmetar 0.7.1
@@ -19023,7 +19023,7 @@ retraction 0.1.0
 retriever 0.2.1
 retrodesign 0.2.2
 retroglyph 0.0.9
-retroharmonize 0.2.8
+retroharmonize 0.2.9
 retrosheet 1.1.7
 retry 0.1.1
 reval 3.1-0

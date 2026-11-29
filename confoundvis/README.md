@@ -1,6 +1,6 @@
 # confoundvis 0.4.0
 
-Latest run: 2026-11-23: https://github.com/r-devel/linux-arm64-checks/actions/runs/45145977421
+Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46206035039
 
 ```
 Package: confoundvis

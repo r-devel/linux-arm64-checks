@@ -842,7 +842,7 @@ arkhe 1.11.0
 arl 0.1.4
 arlclustering 1.0.5
 arm 1.15-4
-armadillo4r 15.4.2
+armadillo4r 15.8.0
 ARMALSTM 0.1.0
 armaOptions 1.0.1
 armspp 0.0.3
@@ -882,7 +882,7 @@ ArvindSt 1.1.0
 aRxiv 0.20
 asaur 0.50
 asbio 1.13-1
-ascent 0.5.0
+ascent 0.5.1
 ascii 2.6
 asciicast 2.3.1
 asciichartr 0.1.0
@@ -2582,7 +2582,7 @@ carbonr 0.2.7
 carcass 1.9
 card 0.1.1
 card.pro 2.3.0
-cardargus 0.3.0
+cardargus 0.3.1
 carData 3.0-6
 CardiacDP 0.4.2
 cardidates 0.4.9
@@ -14890,7 +14890,7 @@ NMcalc 0.0.4
 NMdata 0.2.7
 NMF 0.28
 nmfbin 0.2.1
-nmfkc 1.0.2
+nmfkc 1.0.6
 NMFN 2.0.1
 Nmisc 0.3.7
 Nmix 2.0.5

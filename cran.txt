@@ -2240,7 +2240,7 @@ brand.yml 0.1.0
 brandr 0.1.0
 brandwatchR 0.3.0
 brant 0.3-0
-brapiR2 0.2.1
+brapiR2 0.2.2
 braQCA 1.4.11.27
 brar 0.1.1
 brassica 1.0.3

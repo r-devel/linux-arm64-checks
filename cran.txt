@@ -19867,7 +19867,7 @@ rpql 0.8.4
 rPraat 1.3.2-1
 rPref 1.5.0
 RPregression 0.1.0
-rprime 0.1.3
+rprime 0.1.4
 rprintf 0.2.1
 Rprobit 1.0.0
 RprobitB 2.0.1
@@ -22952,7 +22952,7 @@ SurfaceTortoise 2.0.1
 SurfRough 0.0.1.2
 SurprisalAnalysis 3.0.1
 surreal 0.0.3
-Surrogate 3.4.4
+Surrogate 3.4.5
 SurrogateBMA 1.0
 SurrogateOutcome 1.2
 SurrogateParadoxTest 2.2

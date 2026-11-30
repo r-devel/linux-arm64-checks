@@ -1450,7 +1450,7 @@ bayest 1.5
 bayestestR 0.20.0
 bayesTFR 7.4-5
 bayesTLS 1.3.0
-BayesTools 0.4.0
+BayesTools 0.5.0
 BayesTree 0.3-1.5
 BayesTSM 1.0.1
 BayesTwin 1.0
@@ -1980,7 +1980,7 @@ blastula 0.3.6
 blatent 0.1.3
 Blaunet 3.0.0
 blavaan 0.6-1
-Blend 0.1.4
+Blend 0.1.5
 blendR 1.0.0
 blends 0.1.2
 Blendstat 1.0.6
@@ -2667,7 +2667,6 @@ categoryEncodings 1.4.3
 catekappa 0.1.1
 CatEncoders 0.1.1
 catfda 0.1.0
-catfun 0.1.4
 cati 0.99.7
 catIrt 0.5.1
 catlearn 1.1
@@ -2679,7 +2678,6 @@ CatPredi 2.0
 catR 3.17
 CatReg 2.0.4
 catregs 1.3
-cats 1.0.2
 catseyes 0.2.5
 catsim 0.2.4
 catSurv 1.6.0
@@ -2879,7 +2877,6 @@ censusapi 0.10.0
 censusindia 0.3.0
 censuspyrID 1.0.2
 centerline 0.2.5
-centiserve 1.0.0
 centr 0.2.4
 centrifugeR 0.1.7
 CEOdata 1.4.0
@@ -2923,7 +2920,7 @@ cevcmm 0.1.4
 cfa 0.10-2
 CFAcoop 1.0.0
 cfbfastR 3.0.0
-cfbseedR 0.2.0
+cfbseedR 0.3.0
 CFC 1.2.1
 cfcompare 0.2.1
 cfda 0.12.1
@@ -2939,7 +2936,6 @@ CFO 2.2.0
 cforecast 0.1.1
 cforward 0.2.0
 cfr 0.2.0
-cft 1.0.0
 CFtime 1.7.3
 cg 1.0-5
 cgaim 1.0.4
@@ -3461,7 +3457,6 @@ cms 0.1.0
 cmsaf 3.6.0
 cmsafops 1.4.3
 cmsafvis 1.3.0
-CMShiny 0.1.0
 cmstatr 0.10.0
 cmstatrExt 0.5.0
 cmtest 0.1-2
@@ -3577,7 +3572,6 @@ CohortCosts 0.6.1
 CohortGenerator 1.1.1
 CohortIncidence 4.2.0
 CohortMethod 6.0.3
-CohortPlat 1.0.5
 cohorts 1.3.0
 CohortSurvival 1.2.1
 CohortSymmetry 0.4.0
@@ -4760,7 +4754,7 @@ dbGaPCheckup 1.1.0
 dbglm 1.0.0
 DBHC 0.0.4
 dbhydroR 0.2-8
-DBI 1.3.0
+DBI 1.4.0
 dbi.table 1.0.7
 DBItest 1.9.0
 dblcens 1.1.9
@@ -4812,7 +4806,7 @@ dcm2 1.0.2
 dcmdata 0.2.0
 dcmle 0.4-2
 dcmodify 0.9.0
-dcmstan 0.1.0
+dcmstan 0.1.1
 dcorBSS 1.0-1
 dcortools 0.2.2
 dcorVS 1.1
@@ -4844,7 +4838,7 @@ ddModel 0.2.9.0
 ddp 0.0.3
 ddpca 1.1
 ddpcr 1.16.0
-ddplot 0.2.0
+ddplot 1.0.0
 DDPM 0.1.0
 DDPstar 1.0-1
 DDRTree 0.1.6
@@ -5313,7 +5307,6 @@ disclosuR 0.6.0
 discnorm 0.2.2
 discoCVI 0.2.1
 discord 1.3
-DiSCos 0.1.4
 discourseGT 1.2.0
 discoveR 3.1.7
 discoverableresearch 0.0.1
@@ -5457,7 +5450,6 @@ DMAR 1.1.0
 dmbc 1.0.3
 DMCfun 4.0.1
 dmetatools 1.1.1
-dml 1.1.0
 dmm 3.2-2
 DMMF 0.5.2.0
 dMod 1.0.2
@@ -6501,7 +6493,6 @@ EpistemicGameTheory 0.1.2
 epitab 0.2.2
 epitabulate 0.1.0
 EpiTest 1.0.0
-epitools 0.5-10.1
 epitraxr 0.5.0
 epitrix 0.4.1
 epiviz 0.1.2
@@ -6736,7 +6727,6 @@ evinf 0.8.10
 evir 1.7-4
 evitaicossa 0.0-1
 evmissing 1.0.2
-evmix 2.12
 evmr 0.2.0
 evoFE 1.0.0
 evola 1.0.9
@@ -7517,7 +7507,6 @@ flexBCF 1.0.2
 flexCausal 0.1.0
 flexclust 1.5.0
 flexCountReg 0.1.1
-flexCWM 1.92
 flexdashboard 0.6.3
 FlexDir 1.0
 flexFitR 1.2.4
@@ -8670,7 +8659,7 @@ gginnards 0.2.0-2
 ggInterval 0.2.6
 ggip 0.3.2
 GGIR 3.4-0
-ggiraph 0.9.7
+ggiraph 0.9.8
 ggiraphExtra 0.3.0
 GGIRread 1.2.0
 ggisotonic 0.1.2
@@ -8991,7 +8980,7 @@ glmmSeq 0.5.8
 glmmTMB 1.1.15.2
 glmnet 5.2
 glmnetcr 1.0.7
-glmnetr 0.6-4
+glmnetr 0.6-5
 glmnetSE 0.0.1
 glmnetUtils 1.1.9
 GLmom 2.0.1
@@ -9356,7 +9345,6 @@ grf 2.6.1
 GrFA 0.2.2
 gridBase 0.4-7
 gridBezier 1.1-1
-GRIDCOPULA 1.1.2
 gridDebug 0.5-1
 griddy 0.2.0
 gridExtra 2.3.1
@@ -9709,7 +9697,6 @@ hdcate 0.1.0
 hdcce 0.1.0
 HDCD 1.1
 HDclassif 2.2.2
-HDcpDetect 0.1.0
 hdcuremodels 0.0.9
 HDCurves 0.1.2
 hdd 0.1.2
@@ -11010,7 +10997,6 @@ iterpc 0.4.2
 itertools 0.1-3
 itertools2 0.1.1
 itmsa 0.1.0
-ITNr 0.7.0
 itol.toolkit 1.1.12
 iTOP 1.0.2
 iTOS 1.0.3
@@ -12497,7 +12483,7 @@ MantaID 1.0.4
 mantar 0.3.2
 mantis 1.0.2
 manureshed 0.1.5
-manydata 1.1.4
+manydata 1.2.0
 manydist 0.5.1
 ManyIVsNets 0.1.1
 manymodelr 0.4.0
@@ -13530,11 +13516,8 @@ mlbstats 0.1.0
 MLCausal 0.1.0
 MLCIRTwithin 2.1.2
 MLCM 0.4.4
-MLCOPULA 1.1.1
 MLDataR 1.0.1
-mldr 0.4.3
 mldr.datasets 0.4.2
-mldr.resampling 0.2.3
 MLDS 0.5.1
 MLE 2.0
 mlearning 1.2.1
@@ -13920,7 +13903,7 @@ mp 0.4.1
 mpactr 0.3.3
 mpae 0.1.2
 mpaR 0.5.0
-mpath 0.4-2.28
+mpath 0.4-2.29
 mpathr 1.0.4
 mpathsenser 1.2.4
 MPBoost 0.1-6
@@ -14230,7 +14213,6 @@ multiocc 0.2.3
 MultiOrd 2.4.4
 multipanelfigure 2.1.6
 multipathaic 0.1.3
-MultiPhen 2.0.4
 MultipleBreakpoints 0.1.0
 MultipleBubbles 0.2.0
 multipleDL 1.0.0
@@ -14590,7 +14572,7 @@ neonOS 1.1.0
 neonPlantEcology 1.6.1
 neonSoilFlux 4.0.1
 neonstore 0.5.1
-neonUtilities 4.1.0
+neonUtilities 4.1.1
 neotoma2 1.1.1
 nephro 1.5
 NEpiC 1.0.1
@@ -15509,7 +15491,7 @@ OptHedging 1.0
 OptHoldoutSize 0.1.0.3
 optic 1.0.1
 optical 1.7.1
-opticskxi 1.2.2
+opticskxi 1.2.3
 opticut 0.1-4
 optifunset 1.0
 optim.functions 0.1
@@ -17597,7 +17579,6 @@ pxweb 0.19.2
 PxWebApiData 2.0.0
 pycno 1.4.1
 pycnogrid 0.2.0
-pye 0.1.0
 pyinit 1.1.5
 pylintR 0.1.0
 pyMTurkR 1.1.6
@@ -19863,14 +19844,12 @@ rpkgkit 0.1.7
 rplam 1.0.2
 rplanes 0.1.0
 rplatypus 0.3.1
-rplec 0.1.3
 rplotengine 1.0-9
 RplotterPkg 0.1.5
 rpls 0.6.0
 rplum 1.0.0
 rpm 0.7-4
 RPMG 2.2-7
-RPMM 1.25
 rpmodel 1.2.3
 rpms 0.5.1
 rpnf 1.0.5
@@ -21253,7 +21232,7 @@ shinyglide 0.1.4
 shinyGovstyle 0.3.0
 shinyHeatmaply 0.2.0
 shinyhelper 0.3.2
-shinyHierarchy 0.1.0
+shinyHierarchy 0.1.1
 shinyHugePlot 0.3.0
 shinyInvoice 0.0.5
 shinyIRT 0.1
@@ -25057,7 +25036,6 @@ violinplotter 3.0.1
 vioplot 0.5.1
 vipor 0.4.7
 VIProDesign 0.1.0
-ViralEntropR 0.6.2
 viralx 1.3.1
 VIRF 0.1.1
 viridis 0.6.5
@@ -25649,7 +25627,6 @@ xegaPermGene 1.0.0.2
 xegaPopulation 1.0.0.16
 xegaSelectGene 1.0.0.4
 xemd 0.1.7
-xergm.common 1.7.8
 xesreadR 0.2.3
 xfun 0.63
 xgb2sql 0.1.3
@@ -25708,7 +25685,7 @@ xplus 1.0.2
 xportr 0.6.1
 xpose 0.4.23
 xpose.nlmixr2 0.4.2
-xpose.xtras 0.2.2
+xpose.xtras 0.2.3
 xpose4 4.7.4
 xptr 1.2.0
 XR 0.7.2

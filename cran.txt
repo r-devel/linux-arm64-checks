@@ -445,7 +445,7 @@ akima 0.6-3.6
 akin 0.3.7
 akmbiclust 0.1.0
 alabama 2025.1.0
-alakazam 1.5.0
+alakazam 1.6.0
 alarmdata 0.2.4
 ALassoSurvIC 0.1.1
 albatross 0.3-9
@@ -2990,7 +2990,7 @@ charisma 1.0.0
 charlatan 0.6.2
 charlesschwabapi 1.0.5
 charport 0.3.0
-charr 0.2.0
+charr 0.3.0
 chartreview 1.0
 chat.api 0.2.0
 chatAI4R 1.3.1
@@ -3900,7 +3900,7 @@ contextFind 1.0.1
 contfrac 1.1-13
 contFracR 1.2.1
 contingency 0.0.10
-contingencytables 3.1.1
+contingencytables 3.1.2
 contoso 2.4.0
 contourforest 0.2.0
 ContourFunctions 0.1.2
@@ -8243,7 +8243,7 @@ GECal 0.1.7
 gecko 1.0.3
 gedi2 2.3.6
 GeDS 0.3.5
-gee 4.13-30
+gee 4.13-31
 GEEaSPU 1.0.2
 geeasy 0.1.3
 geeCRT 1.1.5
@@ -8822,7 +8822,7 @@ ggthemes 7.0.0
 ggthemeUL 0.1.3
 ggtibble 1.0.4
 ggtikz 0.1.5
-ggtime 1.1.1
+ggtime 1.2.0
 ggtintshade 0.1.2
 ggtrace 0.2.0
 ggtranslate 0.1.2
@@ -11603,7 +11603,7 @@ landform 0.3.0
 landgraph 0.0.4
 landmaRk 0.1.3
 landmarked 0.2.0
-Landmarking 1.0.2
+Landmarking 1.1.0
 landmix 1.0
 landmulti 0.5.0
 landpred 2.0
@@ -13226,7 +13226,7 @@ miapack 0.2.0
 MIC 2.0.2
 micar 1.2.0
 micd 1.1.2
-mice 3.19.0
+mice 3.20.0
 miceadds 3.20-10
 miceafter 0.5.0
 micEcon 0.6-20
@@ -18151,7 +18151,7 @@ rapport 1.2
 rapportools 1.2
 rappsflyer 0.3.2
 rapr 1.1.3
-rapsimng 0.6.0
+rapsimng 0.6.1
 rapsimng.canola 0.1.0
 rapsimng.chickpea 0.1.0
 rapsimng.decide 0.1.2
@@ -20522,7 +20522,7 @@ satellite 1.0.6
 satin 1.2.0
 satres 1.1.1
 SATS 1.0.11
-SaturnCoefficient 1.6
+SaturnCoefficient 1.7
 SAutomata 0.1.0
 SAVER 1.1.2
 savonliquide 0.2.0
@@ -22343,7 +22343,7 @@ spork 0.3.5
 sport 0.2.2
 SportMiner 0.1.0
 SPORTSCausal 1.0
-sportsfeatures 0.3.0
+sportsfeatures 0.4.0
 sportsR 0.1.0
 SportsTour 0.1.0
 sportyR 2.4.5
@@ -23345,7 +23345,7 @@ tapLock 0.2.0
 tapnet 0.6
 TAR 1.0
 tarchetypes 0.14.2
-tarchives 0.2.0
+tarchives 0.3.0
 tardis 0.1.5
 targeted 0.9.0
 targets 1.12.1
@@ -24230,7 +24230,7 @@ TreeDist 2.15.0
 treefit 1.0.3
 treeheatr 0.2.3
 treehunt 0.0.2
-treelayout 0.1.0
+treelayout 0.1.1
 treemap 2.4-4
 treemapify 2.6.1
 TreeMineR 1.1.1

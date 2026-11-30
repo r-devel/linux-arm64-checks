@@ -7069,7 +7069,7 @@ fastGLCM 1.0.3
 fastglm 0.1.4
 fastglmpca 0.1-108
 FastGP 1.5
-fastGraph 2.1
+fastGraph 2.2
 FastHamming 1.3
 fastICA 1.2-8
 FastImputation 2.2.1
@@ -8172,7 +8172,7 @@ gcbd 0.2.7
 GCCfactor 1.2.1
 GCD 4.0.7
 gcdnet 1.0.6
-gcemod 0.4.0
+gcemod 0.4.1
 gcerisk 19.05.24
 GCEstim 1.1.0
 gcf 0.1.1
@@ -8750,7 +8750,7 @@ ggrastr 1.0.3
 ggrcs 0.4.3
 ggrecipes 0.1.0
 ggredist 0.0.4
-ggrefine 1.0.0
+ggrefine 2.0.0
 ggrepel 0.9.8
 ggResidpanel 0.4.1
 ggreveal 0.2.0
@@ -13992,7 +13992,7 @@ MRQoL 1.0.1
 MRReg 0.1.6
 mrregression 1.0.0
 MRS 1.3.2
-MRStdCRT 0.1.3
+MRStdCRT 0.1.4
 MRStdLCRT 0.1.1
 MRTAnalysis 0.4.1
 MRTSampleSize 0.3.0
@@ -16379,7 +16379,7 @@ phers 1.0.5
 PHeval 1.1
 PheValuator 2.2.19
 PheVis 1.0.5
-Phi2rho 1.0.2
+Phi2rho 1.1.0
 phia 0.3-2
 philentropy 0.10.1
 PhilipsHue 1.0.0

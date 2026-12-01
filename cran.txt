@@ -228,7 +228,7 @@ adjoin 0.1.0
 adjROC 0.3
 adjSURVCI 1.0
 adjustedcranlogs 0.1.0
-adjustedCurves 0.12.0
+adjustedCurves 0.12.1
 adjustr 0.2.0
 adklakedata 0.7.1
 adlaplace 0.7.5
@@ -9798,7 +9798,7 @@ hellorust 1.2.3
 HelpersMG 2026.8.24
 helsinki 1.0.6
 hemat 1.1.3
-hemispheR 1.1.8
+hemispheR 1.2.0
 henna 0.8.5
 heplots 1.8.7
 hera 0.1.1
@@ -15779,7 +15779,7 @@ pagedown 0.25
 pagemap 0.1.3
 pagenum 1.3
 pagerankr 0.1.1
-PAGFL 1.1.4
+PAGFL 1.2.0
 pagoda2 1.0.15
 PAGWAS 2.0
 PAICE 1.0.2
@@ -20934,7 +20934,7 @@ SEMsensitivity 0.1.0
 semsfa 1.2
 semTests 2.0.0
 semTools 0.5-10
-semtree 0.9.23
+semtree 0.10.0
 semver 0.2.1
 senatebR 0.1.0
 sencensus 0.1.0

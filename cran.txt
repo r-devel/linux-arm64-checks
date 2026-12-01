@@ -10057,6 +10057,7 @@ hscovar 0.4.2
 hSDM 1.4.4
 hse 0.0-28
 hsem 1.0
+hsemx 1.0.0
 hset 0.1.1
 HSEtest 0.1.0
 hsphase 3.0.1
@@ -11828,6 +11829,7 @@ lexicon 1.3.2
 lexiconPT 0.1.0
 LexisNexisTools 1.0.0
 LexisPlotR 0.4.0
+LexOPS 0.6.4
 lexRankr 0.5.2
 lexsync 0.2.0
 lfactors 1.0.4
@@ -15895,7 +15897,7 @@ ParallelTree 0.2.0
 param2moment 0.1.3
 ParamANOVA 0.1.4
 paramDemo 1.0.3
-parameters 0.30.0
+parameters 0.31.0
 paramGUI 2.2.0
 ParamHelpers 1.14.2
 paramhetero 1.0.0
@@ -20378,7 +20380,7 @@ safetensors 0.3.0
 safetyData 1.0.0
 SafeVote 1.0.2
 safuzzy 0.1.1
-sage 0.2.0
+sage 0.2.1
 sageR 0.7.0
 SAGM 1.0.0
 SAGMM 0.2.5
@@ -20835,6 +20837,7 @@ seekr 0.2.0
 seer 1.1.8
 SEERaBomb 2019.2
 seewave 2.2.4
+seg 0.6-0
 segclust2d 0.3.3
 SegCorr 1.2
 segen 2.0.1
@@ -25393,6 +25396,7 @@ whalestrike 0.6.2
 whapi 0.0.2
 WhatIf 1.5-11
 whatifbandit 1.0.3
+whatsnew 1.0.0
 WhatsR 1.0.6
 whatthreewords 0.1.3
 wheatmap 0.2.4

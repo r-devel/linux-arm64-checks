@@ -9953,7 +9953,7 @@ HMDHFDplus 2.0.8
 hmer 1.6.2
 hmetad 0.2.0
 Hmisc 5.3-1
-hmix 1.0.3
+hmix 2.0.0
 HMM 1.0.2
 hmm.discnp 3.0-9
 HMMcopula 1.1.0
@@ -13673,7 +13673,7 @@ MN 1.2
 MNARclust 1.1.0
 MNB 1.2.0
 mnda 1.0.9
-mnet 0.1.4
+mnet 0.1.5
 mnirs 0.8.0
 mniw 1.0.2
 mnlfa 0.3-4
@@ -15293,7 +15293,7 @@ okcolors 0.1.2
 okf 0.7.0
 OkNNE 1.0.1
 okxAPI 0.1.1
-okxr 0.4.8
+okxr 0.5.2
 OLCPM 0.1.2
 olctools 0.3.0
 oldr 0.2.4
@@ -19476,7 +19476,7 @@ Rmpi 0.7-4.1
 rmpw 0.0.7
 rms 8.2-1
 rmsb 1.1-3
-rmsBMA 0.2.0
+rmsBMA 0.3.0
 RMSD 0.1.1
 RMSDp 0.1.1
 rmsfact 0.0.4

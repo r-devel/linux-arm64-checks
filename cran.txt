@@ -7460,7 +7460,7 @@ fitteR 0.2.0
 FitUltD 3.1.0
 fitur 0.6.2
 fitVARMxID 1.0.6
-FitVerse 1.0-4
+FitVerse 1.0-5
 fitzRoy 1.8.0
 fivethirtyeight 0.6.2
 fixedCV 0.1.0

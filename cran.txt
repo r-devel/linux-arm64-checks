@@ -389,7 +389,7 @@ AHSurv 0.1.0
 AHTauDesign 1.0
 ai 1.0.4.44
 AI4OfficialStats 0.2.0
-AIBias 0.1.1
+AIBias 0.2.0
 aIc 1.0
 AICcmodavg 2.3-4
 AID 3.1
@@ -5753,6 +5753,7 @@ DTAXG 0.1.0
 dTBM 3.0
 dtComb 1.0.8
 DTComPair 1.2.6
+DtD 0.2.3
 DTDA 3.0.1
 DTDA.ni 1.0.1
 DTEAssurance 1.3.0
@@ -5798,7 +5799,7 @@ duckdb 2.0.1
 duckdbfs 0.1.2
 duckdf 0.2.1
 duckduckr 1.0.0
-duckh3 0.2.0
+duckh3 0.3.0
 ducklake 0.6.0
 duckplyr 1.2.2
 duckspatial 1.4.0
@@ -9345,6 +9346,7 @@ grf 2.6.1
 GrFA 0.2.2
 gridBase 0.4-7
 gridBezier 1.1-1
+GRIDCOPULA 1.1.3
 gridDebug 0.5-1
 griddy 0.2.0
 gridExtra 2.3.1
@@ -9955,7 +9957,7 @@ HMM 1.0.2
 hmm.discnp 3.0-9
 HMMcopula 1.1.0
 HMMextra0s 1.1.0
-HMMHSMM 0.1.0
+HMMHSMM 0.2.0
 hmmm 1.0-5
 HMMpa 1.0.2
 HMMRel 0.1.1
@@ -19567,7 +19569,7 @@ RobinHood 1.7.0
 robis 2.12.0
 RobKF 1.0.2
 RobLox 1.2.3
-RoBMA 4.1.1
+RoBMA 5.0.0
 robmed 1.3.0
 robmedExtra 0.1.1
 robmixglm 1.2-9
@@ -22056,6 +22058,7 @@ sparsio 1.0.1
 sparta 1.0.1
 SPARTAAS 1.2.7
 sparvaride 1.0.0
+SPAS 2026.12.3
 spass 1.3
 spatbiome 0.1.0
 spatcovar 0.1.0

@@ -709,7 +709,7 @@ apm 0.1.1
 APML0 0.11
 apmx 1.1.1
 apng 1.1
-Apoderoides 3.0.1
+Apoderoides 3.0.2
 apollo 0.3.9
 apor 0.1.1
 appac 4.0.3
@@ -11126,7 +11126,7 @@ Jmisc 0.3.1.1
 jmotif 1.3.2
 jmpread 0.1.0
 jmSurface 0.1.0
-jmuOutlier 2.2
+jmuOutlier 2.4
 jmv 2.8.0
 jmvconnect 2.5.7
 jmvcore 28.3
@@ -11865,7 +11865,6 @@ libcoin 1.0-13
 libdeflate 1.25-0
 libgeos 3.11.1-3
 libimath 3.2.2-1
-libipldr 0.1.1
 LiblineaR 2.50-2
 libopenexr 3.4.12-6
 libr 1.4.2
@@ -13215,7 +13214,7 @@ MIC 2.0.2
 micar 1.2.0
 micd 1.1.2
 mice 3.20.0
-miceadds 3.20-10
+miceadds 3.21-8
 miceafter 0.5.0
 micEcon 0.6-20
 micEconAids 0.6-20
@@ -16339,7 +16338,7 @@ pharmaverse 0.0.2
 pharmaverseadam 1.4.0
 pharmaverseadamjnj 0.0.8
 pharmaverseraw 0.1.1
-pharmaversesdtm 1.5.0
+pharmaversesdtm 1.6.0
 pharmaversesdtmjnj 0.0.6
 pharmr 2.2.0
 pharos 0.1.6
@@ -18137,7 +18136,7 @@ rapsimng 0.6.1
 rapsimng.canola 0.1.0
 rapsimng.chickpea 0.1.0
 rapsimng.decide 0.1.2
-rapsimng.decide.core 0.1.2
+rapsimng.decide.core 0.1.3
 rapsimng.decide.cultivar 0.1.2
 rapsimng.decide.nitrogen 0.1.2
 rapsimng.decide.sowing 0.1.2
@@ -19588,7 +19587,7 @@ robRatio 0.1.0
 robreg3S 0.3-1
 robregcc 1.1
 RobRegression 0.1.0
-RoBSA 1.1.0
+RoBSA 1.2.0
 robscale 0.5.4
 robsel 0.1.0
 robservable 0.2.2
@@ -22926,7 +22925,7 @@ supercompress 1.1
 superdiag 2.0
 SuperExactTest 1.2.0
 SuperGauss 2.0.4
-SuperLearner 2.0-42
+SuperLearner 2.0-43
 supernova 3.0.2
 superpc 1.12
 SuperpixelImageSegmentation 1.0.6
@@ -25783,7 +25782,7 @@ zalpha 0.3.0
 zarr 1.0.2
 zCompositions 1.6.2
 zctaCrosswalk 2.0.1
-zcurve 2.5.0
+zcurve 2.6.0
 zdeskR 0.6.0
 zeallot 0.2.0
 ZeBook 1.2

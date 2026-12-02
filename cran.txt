@@ -1144,7 +1144,7 @@ AzureVMmetadata 1.0.1
 b32 0.1.0
 b3gbi 1.1.3
 b64 0.1.7
-babebi 0.1.1
+babebi 1.0.0
 babel 0.3-0
 babelgene 22.9
 babelmixr2 0.1.12
@@ -3071,7 +3071,7 @@ choiceDes 0.9-3
 ChoiceModelR 1.3.1
 choicer 0.2.1
 CHOIRBM 0.0.3
-cholera 0.9.1
+cholera 0.10.0
 CholWishart 1.1.4
 chomper 0.1.5
 chooseGCM 1.3
@@ -3279,7 +3279,7 @@ climatekit 0.2.3
 climateStability 0.1.4
 climatestatsr 0.1.2
 climatol 4.5-0
-climatrends 1.2
+climatrends 1.3.0
 ClimClass 2.1.1
 CLimd 0.1.0
 clime 0.5.0
@@ -4833,7 +4833,7 @@ ddi 0.1.0
 ddiv 0.1.1
 DDIwR 0.24
 DDL 1.0.2
-ddml 0.3.1
+ddml 1.0.0
 ddModel 0.2.9.0
 ddp 0.0.3
 ddpca 1.1
@@ -5648,7 +5648,7 @@ dRiftDM 0.3.3
 drifter 0.2.1
 driftwatch 0.1.0
 DrillR 0.1
-drimmR 1.1.0
+drimmR 1.2.0
 DrImpute 1.0
 DRIP 2.5
 drisdiagnostics 1.0.1
@@ -8508,7 +8508,7 @@ GetoptLong 1.1.1
 getPass 0.2-4
 getProxy 1.13
 GetQuandlData 1.0.0
-getRad 0.4.0
+getRad 0.4.1
 gets 0.40
 getspanel 0.2.2
 getspres 0.2.0
@@ -12597,7 +12597,7 @@ marmap 1.0.12
 MARMoT 0.0.4
 marp 0.1.1
 marqLevAlg 2.0.8
-marquee 1.3.0
+marquee 1.4.0
 marradistrees 1.0
 mars 0.6.1
 MARSANNhybrid 0.1.0
@@ -13261,7 +13261,7 @@ microseq 2.1.7
 microsimulation 1.4.5
 Microsoft365R 2.4.1
 microsynth 2.0.51
-MicSim 3.0.0
+MicSim 4.0.0
 MICsplines 1.0
 micsr 0.1-5
 micss 0.3.1
@@ -13544,7 +13544,7 @@ MLID 1.0.1
 mlim 0.6.0
 mLLMCelltype 2.0.8
 mllrnrs 0.0.9
-mlma 6.4-1
+mlma 6.5
 mlmc 2.1.1
 MLMES 0.1.2
 MLmetrics 1.1.3
@@ -13893,7 +13893,7 @@ mousetRajectory 0.2.1
 mousetrap 3.2.3
 MOutliers 0.1.2
 move 4.2.7
-move2 0.5.0
+move2 0.6.0
 movecost 3.1.1
 movedesign 0.3.3
 moveEZ 1.3.0
@@ -13946,7 +13946,7 @@ MQMF 0.1.5
 mqqcause 1.0.0
 mqqr 1.0.0
 Mqrcm 1.3
-mqriskR 0.1.1
+mqriskR 0.1.2
 mr.mashr 0.3.44
 mr.pivw 0.1.1
 MR.RGM 0.1.4
@@ -18140,9 +18140,9 @@ rapsimng.canola 0.1.0
 rapsimng.chickpea 0.1.0
 rapsimng.decide 0.1.2
 rapsimng.decide.core 0.1.3
-rapsimng.decide.cultivar 0.1.2
-rapsimng.decide.nitrogen 0.1.2
-rapsimng.decide.sowing 0.1.2
+rapsimng.decide.cultivar 0.1.3
+rapsimng.decide.nitrogen 0.1.3
+rapsimng.decide.sowing 0.1.3
 rapsimng.fababean 0.1.0
 rapsimng.lentil 0.1.1
 rapsimng.lupin 0.1.0
@@ -19403,7 +19403,7 @@ rmapshaper 0.6.1
 rmapzen 0.5.1
 rmarchingcubes 0.1.4
 rmargint 2.0.3
-RMariaDB 1.3.5
+RMariaDB 1.4.0
 RMark 3.1.0
 rmarkdown 2.32
 rmass2 0.0.0.2
@@ -21005,7 +21005,7 @@ seqmon 2.5
 SeqNet 1.1.4
 seqout 0.2.8
 seqSHP 0.1.1
-SEQTaRget 1.4.5
+SEQTaRget 1.4.6
 seqtest 0.1-0
 seqtrie 0.4.0
 sequenceR 1.0.1
@@ -21639,6 +21639,7 @@ skpr 1.9.2
 sksr 0.1.0
 skylight 1.4
 skymodelr 0.6.4
+skyscapeR 2.0.0
 skytrackr 2.0
 slackr 3.3.1
 slam 0.1-56
@@ -21749,7 +21750,7 @@ smlmkalman 0.1.1
 SMLoutliers 0.1
 SMM 1.0.3
 SMMAL 0.0.5
-smmR 1.0.6
+smmR 1.0.7
 SMMT 1.2.0
 SMNCensReg 3.1
 SMNlmec 1.0.2
@@ -25222,7 +25223,7 @@ warbleR 1.1.38
 WARDEN 2.0.6
 WAreg 0.1.0
 warehouseTools 0.1.4
-wARMASVp 0.2.0
+wARMASVp 0.3.0
 warmthcompetence 0.1.5
 WARN 1.2-5
 WarnEpi 1.0.1
@@ -25865,7 +25866,7 @@ zTree 1.0.7
 ztype 0.1.0
 zubin 0.1.0
 zucbor 0.1.0
-zucrypt 0.1.0
+zucrypt 0.1.1
 zucsv 0.1.1
 zuexact 0.1.0
 zufast 0.1.1

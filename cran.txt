@@ -2543,7 +2543,7 @@ CANE 0.2.1
 Canek 0.3.1
 CanonicalFamilyExtra 1.0.0
 canprot 2.0.0
-canpumf 0.6.0
+canpumf 0.7.0
 cansim 0.5.1
 Canton 0.0.8
 cantrends 0.1.0
@@ -3287,7 +3287,7 @@ climenu 0.2.0
 climetrics 1.0-15
 climextRemes 0.3.1
 ClimInd 0.1-3
-ClimMobTools 1.8.2
+ClimMobTools 1.9.0
 climniche 0.3.8
 climodr 1.0.0
 ClimProjDiags 0.3.6
@@ -12495,7 +12495,7 @@ manymodelr 0.4.0
 manymome 0.3.8
 manymome.table 0.4.1
 manynet 2.5.0
-manystates 1.0.3
+manystates 1.1.0
 ManyTests 1.2
 MaOEA 0.6.2
 maotai 0.3.0
@@ -13413,7 +13413,7 @@ Missplot 0.1.0
 missPLS 0.2.1
 missr 1.0.1
 missRanger 2.6.1
-missSBM 1.1.0
+missSBM 1.2.0
 mistr 0.0.6
 mistral 2.2.4
 misty 0.8.5
@@ -15738,7 +15738,7 @@ oxcAAR 1.1.2
 OxSR 1.0.1
 OxyBS 1.5
 oysteR 0.1.4
-oystermapR 1.6.0
+oystermapR 1.7.0
 oz 1.0-22
 ozbabynames 0.2.0
 ozmaps 0.4.5
@@ -20371,7 +20371,7 @@ saeTrafo 1.0.6
 SAEval 1.0.0
 SAFARI 0.1.0
 SAFD 2.1
-safeconduct 0.1.0
+safeconduct 0.1.1
 safeframe 1.0.0
 safejoin 0.2.0
 SAFEMCN 1.0.0

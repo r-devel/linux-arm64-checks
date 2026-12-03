@@ -7889,7 +7889,7 @@ FSelectorRcpp 0.3.13
 fsemipar 1.1.1
 FSHybridPLS 0.1.0
 fsia 1.1.2
-FSinR 2.0.10
+FSinR 3.0.0
 FSK2R 0.2.0
 fslr 2.27.0
 FSM 1.0.0

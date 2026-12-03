@@ -4382,7 +4382,7 @@ csurvey 1.14
 csutil 2023.4.25
 csv 0.6.2
 csvread 1.2.3
-csvwr 0.1.7
+csvwr 0.1.9
 csvy 0.3.0
 CSwR 0.1.3
 ct 0.5.0
@@ -5699,7 +5699,7 @@ dsBase 6.3.5
 dsBaseClient 6.3.5
 DSBayes 2023.1.0
 dscore 2.0.0
-dscoreMSM 0.1.0
+dscoreMSM 0.1.1
 dScoreTest 1.0.0
 dsdp 0.1.3
 DSDRM 0.1.3
@@ -6310,7 +6310,7 @@ EML 2.0.7
 emld 0.5.3
 EMLI 0.3.0
 EMLMLasso 0.1.0
-emln 1.2.0
+emln 1.3.0
 EMMAgeo 0.9.10
 emmeans 2.0.5
 EMMIXgene 0.1.4
@@ -9293,7 +9293,7 @@ graposas 1.0.0
 grasps 0.1.3
 grassr 0.8.0
 grateful 0.3.1
-grates 1.8.2
+grates 1.8.3
 gratia 0.12.1
 graticule 0.4.0
 gratis 1.0.8
@@ -13617,7 +13617,7 @@ mlt 1.9-0
 mlt.docreg 1.1-15
 mltest 1.0.3
 mlts 2.0.1
-mlumr 0.2.0
+mlumr 0.2.1
 mlVAR 0.7.3
 MLwrap 0.4.0
 MLZ 0.1.5
@@ -17087,7 +17087,7 @@ prediction 0.3.18
 predictionInterval 1.0.1
 PredictionR 1.0-12
 predictMe 0.1
-predictmeans 2.0.0
+predictmeans 2.0.1
 predictNMB 0.2.1
 predictoR 4.1.7
 PredictorSelect 0.1.0
@@ -23027,7 +23027,7 @@ survHE 2.0.52
 SurvHiDim 0.1.1
 survIDINRI 1.1-2
 survidm 1.3.3
-SurviMChd 0.1.2
+SurviMChd 0.1.3
 SurvImpute 0.1.0
 survinger 0.1.1
 surviv 0.1.3

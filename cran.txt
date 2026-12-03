@@ -10723,7 +10723,7 @@ interactions 1.3.0
 interactionTest 1.2
 Interatrix 1.1.5
 interca 0.1.2
-InterconectaR 1.0.1
+InterconectaR 1.1.0
 interep 0.4.1
 interface 0.1.2
 InterfaceqPCR 1.0.1

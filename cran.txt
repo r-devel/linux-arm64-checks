@@ -1782,7 +1782,7 @@ billboarder 0.5.2
 BiMaUmisc 0.2.1
 bimets 4.1.2
 BimodalIndex 1.1.13
-bin2norm 0.1.1
+bin2norm 0.1.2
 binancer 1.2.0
 Binarize 1.3.2
 BinarybalancedCut 0.2
@@ -5757,7 +5757,7 @@ DtD 0.2.3
 DTDA 3.0.1
 DTDA.ni 1.0.1
 DTEAssurance 1.3.0
-DTEBOP2 1.0.3
+DTEBOP2 1.0.5
 DTFM 0.1.5
 dtgiw 1.1.0
 dti 1.5.4.3
@@ -18539,7 +18539,7 @@ RDieHarder 0.2.8
 Rdimtools 1.1.4
 rdist 0.0.6
 Rdistance 4.5.0
-rdiversity 2.3.0
+rdiversity 2.4.0
 rdkitpyr 0.2.1
 rdlearn 0.1.1
 rdlocrand 3.0
@@ -21226,7 +21226,7 @@ shinyds 0.7.3
 shinyDTC 0.1.0
 shinyEditor 1.0.0
 shinyEffects 0.2.0
-shinyelectron 0.2.1
+shinyelectron 0.3.0
 shinyExprPortal 1.2.1
 shinyfa 0.0.1
 shinyFeedback 0.4.0
@@ -24704,7 +24704,7 @@ unjoin 0.1.0
 unmarked 1.5.2
 unmconf 1.0.0
 unnest 0.1
-Uno 2.9.2-2
+Uno 2.9.3-1
 UNPaC 1.2.0
 unpivotr 0.6.4
 UnplanSimon 0.1.0

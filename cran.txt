@@ -8623,7 +8623,7 @@ ggetho 0.3.7
 ggExametrika 1.3.0
 ggExtra 0.11.0
 ggextreme 0.1.0
-ggfacto 0.4.0
+ggfacto 0.5.0
 ggfields 0.0.7
 ggfigdone 0.1.2
 ggFishPlots 0.4.0
@@ -19609,7 +19609,7 @@ robscale 0.5.4
 robsel 0.1.0
 robservable 0.2.2
 robslopes 1.1.4
-RobStatTM 1.0.11
+RobStatTM 1.0.13
 robStepSplitReg 2.0.0
 robsurvey 0.7-3
 RoBTT 1.4.0
@@ -21707,6 +21707,7 @@ slr 1.3.0
 SLRMss 1.1.0
 SLSEdesign 0.1.0
 SLspatial 1.0.0
+sltree 0.1.1
 slurm 2025.4.9
 slurmR 0.5-4
 slxr 0.1.1

@@ -2324,7 +2324,7 @@ bscm 1.0.1
 bscui 0.1.6
 BSDA 1.2.2
 bsearchtools 0.0.61
-BSET 1.0
+BSET 1.0.1
 bsgof 0.23.8
 BSGW 0.9.4
 bshazard 1.2
@@ -11123,7 +11123,7 @@ jmastats 0.3.1
 jmatrix 1.5.2
 JMbayes 0.9-0
 JMbayes2 0.6-6
-JMbdirect 0.1.1
+JMbdirect 0.1.2
 jmBIG 0.1.4
 jmcm 0.2.5
 jmdem 1.0.2
@@ -14159,7 +14159,7 @@ multiCCA 0.1.0
 multichainr 0.1.0
 multichull 3.0.1
 multiclassPairs 0.4.3
-MultiClassROC 0.1.0
+MultiClassROC 0.1.1
 MultiCOAP 1.1
 multiColl 2.1
 multicool 1.0.2
@@ -20676,7 +20676,7 @@ SCMs 0.1.1
 scmSpillover 0.1.2
 scNPM 1.1.0
 scOntoMatch 0.1.1
-scoper 1.6.0
+scoper 1.7.0
 scopr 0.3.6
 SCOPRO 0.1.0
 scopusflow 0.5.0

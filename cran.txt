@@ -20491,7 +20491,7 @@ sarp.snowprofile 1.4.1
 sarp.snowprofile.pyface 0.4.3
 sars 2.1.1
 sarsop 0.6.16
-sas2r 0.5.8
+sas2r 0.6.2
 sas7bdat 0.8
 SAScii 1.0.2
 sasctl 0.9.0

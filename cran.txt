@@ -506,7 +506,7 @@ AlphaPart 0.9.8
 AlphaPowerHazard 0.1.0
 AlphaSDM 0.2.0
 alphashape3d 1.3.3
-AlphaSimR 2.1.0
+AlphaSimR 3.0.1
 alphastable 0.2.1
 alphavantagepf 0.9.0
 alphavantager 0.1.3
@@ -1639,7 +1639,7 @@ betareg 3.2-6
 betaregscale 3.1.1
 betaSandwich 1.0.9
 betaselectr 0.2.4
-betaStability 0.1.0
+betaStability 0.2.0
 betategarch 3.4
 betbetter 0.1.0
 bethel 0.2
@@ -2311,7 +2311,7 @@ bruceR 2026.1
 brulee 1.3.0
 bruneimap 0.3.1
 brunnermunzel 2.0
-bruno 0.1.0
+bruno 1.0.0
 brvmr 0.1.0
 brxx 0.1.2
 bs4cards 0.1.1
@@ -2699,7 +2699,7 @@ causaldef 0.3.0
 causalDisco 1.3.0
 causaldrf 0.4.2
 causalDT 1.0.1
-causaleffect 1.3.15
+causaleffect 1.4.1
 causalfrag 0.2.1
 causalgenerics 0.1.0
 CausalGPS 0.5.1
@@ -2947,7 +2947,7 @@ cgAUC 1.2.1
 CGE 0.3.3
 CGGP 1.0.4
 cglasso 2.0.7
-cgmanalysis 3.2.0
+cgmanalysis 3.2.1
 CGManalyzer 1.3.1
 cgmguru 1.3.0
 CGMissingDataR 0.0.2
@@ -3422,7 +3422,7 @@ clValid 0.7
 CLVTools 0.12.1
 cmaes 1.0-12
 cmaesr 1.0.3
-cmahalanobis 1.1.0
+cmahalanobis 1.2.0
 cmAnalysis 1.1.0
 CMAPSS 0.1.1
 CMapViz 0.1.0
@@ -4875,7 +4875,7 @@ decimal 0.1.2
 decision 0.1.0
 DecisionDrift 0.2.0
 decisionfacets 0.2.0
-decisionpaths 0.1.0
+decisionpaths 0.3.0
 decisions 0.1.1
 decisionSupport 1.115
 deckgl 0.3.0
@@ -5149,7 +5149,7 @@ DGLMExtPois 0.2.4
 dgof 1.5.1
 DGP4LCF 1.0.0.1
 dgpsi 2.6.0
-dgraphs 0.4.1
+dgraphs 0.4.2
 dgtf 0.1.1
 DHARMa 0.5.1
 DHBins 1.1
@@ -6637,7 +6637,7 @@ EstimateGroupNetwork 0.3.1
 estimateW 0.2.0
 EstimationTools 4.3.1
 estimators 0.8.5
-estimatr 2.0.1
+estimatr 2.1.0
 EstimDiagnostics 0.0.3
 estimraw 1.0.0
 estmeansd 1.0.1
@@ -7231,7 +7231,7 @@ FDRestimation 1.0.1
 FDRsamplesize2 0.2.0
 FDRsampsize 1.0
 fdrtool 1.2.18
-fds 2.0
+fds 2.1
 fdth 1.5-0
 fdWasserstein 1.0
 FDX 2.0.4
@@ -9361,7 +9361,7 @@ gridGraphics 0.5-1
 gridGraphviz 0.3-2
 gridHR 1.0.0
 gridify 0.8.1
-gridmicrotex 0.2.0
+gridmicrotex 0.3.0
 GridOnClusters 0.4.1
 gridOT 1.0.2
 gridpattern 1.5.1
@@ -9786,7 +9786,7 @@ HeckmanStan 1.0.0
 HEDA 0.1.5
 heddlr 0.6.0
 hedgehog 0.2
-heemod 1.1.0
+heemod 1.1.1
 heimdall 1.5.707
 heims 0.4.3
 heiscore 0.1.4
@@ -11130,7 +11130,7 @@ jmetrik 1.1
 JMH 1.0.4
 JMI 0.1.0
 Jmisc 0.3.1.1
-jmotif 1.3.2
+jmotif 1.3.3
 jmpread 0.1.0
 jmSurface 0.1.0
 jmuOutlier 2.4
@@ -12398,7 +12398,7 @@ macrosyntR 0.3.3
 MacroZooBenthosWaterA 0.1.0
 mactivate 0.6.6
 maczic 1.1.0
-MAd 0.8-3
+MAd 0.8-4
 mada 0.5.12
 maddison 0.2
 MaddisonData 1.1.0
@@ -13013,7 +13013,7 @@ MetabolSSMF 0.1.0
 metabook 0.2-0
 MetaboQC 1.1
 metabup 0.1.3
-metacart 3.0.4
+metacart 3.0.7
 metaCluster 0.1.1
 metacoder 0.3.9
 metacom 1.5.3
@@ -16450,7 +16450,7 @@ phylopath 1.4.0
 phylopred 0.1.0
 phyloraster 2.3.0
 phyloregion 2.1.0
-phylorug 0.1.0
+phylorug 0.2.0
 phylosamp 1.0.1
 phylosem 1.1.4
 phyloseqGraphTest 0.1.1
@@ -18526,6 +18526,7 @@ rdcor 1.1
 rddapp 1.3.3
 rddensity 3.0
 rddi 0.1.1
+rddinterf 0.1.0
 rddtools 2.0.3
 rde 0.1.1
 rDEA 1.2-8
@@ -19051,7 +19052,7 @@ rfacts 0.2.1
 RFAE 0.1.0
 rfair 0.2.0
 rFAMS 0.0.5
-rfars 2.0.4
+rfars 2.1.0
 Rfast 2.1.5.2
 Rfast2 0.1.5.6
 RFclust 0.1.2
@@ -19273,6 +19274,7 @@ RiskMap 1.0.0
 riskmetric 0.2.8
 riskParityPortfolio 0.2.2
 RiskPortfolios 2.1.8
+riskpred 1.0.1
 riskPredictClustData 0.2.7
 riskRegression 2026.03.11
 risks 0.4.3
@@ -19850,7 +19852,7 @@ Rphylopars 0.3.10
 rphylopic 1.7.0
 rpic 0.12.1
 rpinterest 0.3.1
-rpisco 0.1.0
+rpisco 0.1.1
 RPIV 1.1.1
 rpivotTable 0.4.0
 rpkgkit 0.1.7
@@ -21442,7 +21444,7 @@ SimDissolution 0.1.0
 simdistr 1.0.1
 simDNAmixtures 1.1.2
 simecol 0.9-3
-simEd 2.0.2
+simEd 2.1.0
 SimEngine 1.4.0
 simer 1.0.0
 simest 0.4-1-1
@@ -21685,6 +21687,7 @@ slider 0.3.3
 slideview 0.2.1
 SlidingWindows 0.2.0
 slim 0.1.3
+slimeta 0.1.1
 SlimR 1.2.0
 slippymath 0.3.1
 slm 1.2.0
@@ -21895,7 +21898,7 @@ soilcnn 0.1.0
 SoilConservation 1.0.1
 soilDB 2.9.4
 SoilFDA 0.1.0
-soilFlux 0.1.10
+soilFlux 0.2.0
 soilfoodwebs 1.0.2
 SoilFunctionality 0.1.0
 SoilHyP 0.1.7
@@ -22957,7 +22960,7 @@ support.BWS 0.4-6
 support.BWS2 0.4-0
 support.BWS3 0.2-1
 support.CEs 0.7-0
-supportR 1.6.1
+supportR 1.6.2
 suppr 1.1.0
 sur 1.0.4
 sure 0.3.1
@@ -23971,7 +23974,7 @@ tm.plugin.europresse 1.4.1
 tm.plugin.factiva 1.8.1
 tm.plugin.koRpus 0.4-2
 tm.plugin.lexisnexis 1.4.2
-tm.plugin.mail 0.3-2
+tm.plugin.mail 0.3-3
 tm.ttni 0.1.0
 tm1r 1.1.8
 tma 0.3.1
@@ -24644,7 +24647,7 @@ unbalhaar 2.1
 UncDecomp 1.0.1
 uncertainty 0.3.0
 uncertainUCDP 0.7.6
-uncertR 0.1.3
+uncertR 0.1.4
 uncmbb 0.2.2
 uncorbets 0.1.2
 UNCOVER 1.1.0
@@ -24788,6 +24791,7 @@ Usmile 0.2.0
 USP 0.1.2
 USpopcenters 0.2.0
 USPopulationSampler 0.1.1
+usportsR 1.1.0
 ussherR 1.10
 UStatBookABSC 1.0.0
 ustats 0.1.5
@@ -25014,7 +25018,7 @@ VetResearchLMM 1.1.0
 VEwaning 1.4
 VEwaningVariant 1.4
 vfinputs 0.1.0
-VFP 1.4.4
+VFP 1.5
 vfprogression 0.7.1
 VFS 1.0.2
 vfunc 1.0

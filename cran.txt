@@ -15326,7 +15326,7 @@ OmicsQC 1.1.1
 omicsTools 2.0.0
 omicwas 0.8.0
 Omisc 0.2.0
-omnibus 1.2.15
+omnibus 1.2.16
 omock 0.7.0
 OmopConstructor 0.3.0
 omopgenerics 1.4.2
@@ -19182,7 +19182,7 @@ RHRV 5.0.0
 RHSDB 0.2.0
 rhub 2.0.1
 RHybridFinder 0.2.0
-rhymer 1.2.4
+rhymer 1.2.5
 rhype 0.3.0
 rhythm.metrics 1.1.0
 ri2 0.5.0

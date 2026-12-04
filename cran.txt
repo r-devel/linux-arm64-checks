@@ -11957,7 +11957,7 @@ lingamr 0.1.2
 lingdist 1.0
 lingglosses 0.0.11
 lingmatch 1.0.7
-lingtypology 1.1.27
+lingtypology 1.1.28
 linguisticsdown 1.2.0
 link 2024.4.0
 link2GI 0.7-2
@@ -22443,7 +22443,7 @@ SSAforecast 0.1.1
 ssanv 1.1
 Ssarkartrim 1.0.0
 ssBartik 0.1.1
-SSBtools 1.9.0
+SSBtools 1.9.1
 ssc 2.1-0
 sscor 0.2.1
 SscSrs 0.1.0

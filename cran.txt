@@ -7995,7 +7995,7 @@ fussclust 0.1.0
 futile.logger 1.4.9
 futile.options 1.0.1
 futility 0.5
-future 1.82.0
+future 1.83.0
 future.apply 1.21.0
 future.batchtools 0.32.0
 future.callr 1.0.2

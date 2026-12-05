@@ -24379,7 +24379,7 @@ TSDT 1.0.8
 tsDyn 11.0.6
 TSE 0.1.0
 TSEAL 0.1.5
-tseffects 0.5.1
+tseffects 0.5.2
 TSEind 0.1.0
 tseLCA 2.1.2
 tsensembler 0.1.0
@@ -25888,7 +25888,7 @@ ZTRecur 0.2.1
 zTree 1.0.7
 ztype 0.1.0
 zubin 0.1.0
-zucbor 0.1.0
+zucbor 0.1.1
 zucrypt 0.1.1
 zucsv 0.1.1
 zuexact 0.1.0

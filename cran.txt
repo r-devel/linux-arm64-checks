@@ -9484,7 +9484,7 @@ gt4ireval 2.0
 gtable 0.3.6
 gtakeout 0.1.0
 GTAPViz 1.1.3
-GTbasedIM 1.0.0
+GTbasedIM 1.0.1
 gtDesign 0.1.1
 GTDL 1.0.0
 gte 1.2-4
@@ -18677,7 +18677,7 @@ rechaRge 1.0.0
 rechonest 1.2
 recipes 1.4.0
 reclin2 0.6.0
-recluster 3.5
+recluster 3.6
 recmap 1.0.20
 recmetrics 0.1.0
 Recocrop 0.4-2

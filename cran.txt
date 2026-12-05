@@ -19880,7 +19880,7 @@ Rpolyhedra 0.6.0
 Rpoppler 0.1-3
 rportfolio 0.0.3
 rpostgis 1.6.0
-RPostgres 1.4.10
+RPostgres 1.5.0
 RPostgreSQL 0.7-8
 rPowerSampleSize 1.0.2
 RPPanalyzer 1.4.9
@@ -22031,7 +22031,7 @@ sparkavro 0.3.0
 sparkbq 0.1.1
 sparkhail 0.1.1
 sparkline 2.0
-sparklyr 1.9.6
+sparklyr 1.9.7
 sparklyr.flint 0.2.2
 sparklyr.nested 0.0.4
 sparktex 0.1

@@ -255,7 +255,7 @@ admmDensestSubmatrix 0.1.0
 admtools 0.7.0
 adnuts 1.1.2
 adobeanalyticsr 0.5.1
-adoptr 1.1.2
+adoptr 1.2.0
 ADP 0.1.6
 ADPF 0.0.1
 adplots 0.1.0
@@ -506,7 +506,7 @@ AlphaPart 0.9.8
 AlphaPowerHazard 0.1.0
 AlphaSDM 0.2.0
 alphashape3d 1.3.3
-AlphaSimR 3.0.1
+AlphaSimR 3.0.2
 alphastable 0.2.1
 alphavantagepf 0.9.0
 alphavantager 0.1.3
@@ -5590,7 +5590,7 @@ dpGMM 1.0.0
 DPI 2026.2
 Dpit 1.0
 dpkg 0.6.2
-dplR 1.8.0
+dplR 1.9.0
 dplyneage 0.3.1
 dplyr 1.2.1
 dplyrAssist 0.1.0
@@ -10612,7 +10612,7 @@ ineptr2 0.3.1
 ineq 0.2-13
 ineq.2d 0.1.0
 ineqJD 1.0
-inequality 0.2.1
+inequality 0.2.2
 inequantiles 0.1.0
 INetTool 0.1.2
 iNEXT 3.0.2
@@ -12948,7 +12948,7 @@ meetupr 0.3.1
 mefa 3.2-10
 mefa4 0.3-12
 MEFM 0.1.1
-megatrees 1.0.1
+megatrees 1.0.4
 MEGB 0.2
 meifly 0.3.1
 mekko 0.1.0
@@ -16311,6 +16311,7 @@ pervasive 1.0
 pesel 0.7.5
 PesticideLoadIndicator 1.3.1
 pestr 0.8.4
+Petersen 2026.12.3
 petersenlab 1.2.0
 PEtests 0.1.0
 peticontrast 0.1.0
@@ -19739,7 +19740,7 @@ rollcast 0.1.0
 rolldown 0.2
 rolleigen 1.0.1
 rollinglda 0.1.4
-rolloptim 1.0.0
+rolloptim 1.0.1
 rollout 0.2.0
 rollshap 1.0.1
 rollup 0.1.0
@@ -20176,7 +20177,7 @@ rtlr 0.1.0
 rTLS 0.2.6.1
 RTMB 2.0
 RTMBdist 1.2.1
-rtmpinv 2.0.0
+rtmpinv 3.1.0
 rtmpinvi 2.0.0
 rtmpt 2.1-1
 rtms 0.2.0
@@ -25906,7 +25907,7 @@ zuexact 0.1.0
 zufast 0.1.1
 zufft 0.1.0
 zuhtml 0.1.1
-zuhttp 0.1.0
+zuhttp 0.1.1
 zujson 0.1.1
 zukomp 0.2.0
 zumime 0.1.0

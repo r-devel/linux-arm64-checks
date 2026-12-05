@@ -2577,7 +2577,7 @@ carat 2.3.0
 CARBayes 6.1.1
 CARBayesdata 3.0
 CARBayesST 4.0
-carbondata 0.2.1
+carbondata 0.2.2
 carbondate 1.1.0
 carbonpredict 2.0.1
 carbonr 0.2.7
@@ -2899,7 +2899,7 @@ cer 0.2.1
 ceramic 0.9.5
 cercospoRa 0.0.2
 cereal 0.1.0
-ceres 0.1.0
+ceres 0.1.1
 CERFIT 0.2.1
 CerioliOutlierDetection 1.1.15
 CeRNASeek 2.1.3
@@ -3113,7 +3113,7 @@ cicalc 0.2.2
 ciCalibrate 0.42.2
 cicerone 1.0.4
 CICI 1.0
-cidian 0.1.0
+cidian 0.2.0
 ciecl 1.0.0
 CIEE 0.1.1
 cif 0.1.1
@@ -4196,7 +4196,7 @@ cpp11 0.5.5
 cpp11armadillo 0.5.4
 cpp11bigwig 0.3.1
 cpp11eigen 0.2.0
-cpp4r 1.3.1
+cpp4r 1.3.2
 cppally 1.2.1
 cppcheckR 1.0.0
 cppcontainers 1.0.5
@@ -4829,7 +4829,7 @@ dda 0.1.1
 ddalpha 1.3.16
 DDAWASS 1.0.0
 ddc 1.0.1
-DDD 5.2.5
+DDD 5.3.0
 dde 1.0.7
 ddecompose 1.0.0
 DDESONN 7.5.21
@@ -6306,7 +6306,7 @@ emf 0.2.0
 emg 1.0.9
 EMgaussian 0.2.2
 EMGCR 0.3.0
-emhawkes 1.0.2
+emhawkes 1.0.3
 EmiR 1.0.6
 emIRT 0.0.15
 EmissV 0.666.0.0
@@ -6516,6 +6516,7 @@ epmfd 1.1.1
 epmrob 0.1
 epo 0.1.0
 epocakir 1.0.0
+Epoch 1.0.8
 eponge 0.1.0
 epos 1.2
 epoxy 1.0.1
@@ -7515,7 +7516,7 @@ flexBART 2.0.6
 flexBCF 1.0.2
 flexCausal 0.1.0
 flexclust 1.5.0
-flexCountReg 0.1.1
+flexCountReg 1.0.0
 flexdashboard 0.6.3
 FlexDir 1.0
 flexFitR 1.2.4
@@ -7733,7 +7734,7 @@ formr 1.1.0
 FormShare 1.0.2
 Formula 1.2-6
 formula.tools 1.7.1
-formulaic 0.0.8
+formulaic 0.0.9
 formulaiv 0.1.0
 formulops 0.5.1
 FormulR 1.0.0
@@ -11667,7 +11668,7 @@ LatticeDesign 4.0-1
 latticeExtra 0.6-31
 LatticeKrig 9.4.1
 lava 1.11
-lavaan 0.7-3
+lavaan 0.7-4
 lavaan.mi 0.1-1
 lavaan.printer 0.1.3
 lavaan.shiny 1.2
@@ -13422,7 +13423,7 @@ missoNet 1.5.1
 misspi 0.1.1
 Missplot 0.1.0
 missPLS 0.2.1
-missr 1.0.1
+missr 2.1.0
 missRanger 2.6.1
 missSBM 1.2.0
 mistr 0.0.6
@@ -16129,7 +16130,7 @@ pct 0.10.0
 pctax 0.1.8
 pcts 0.15.8
 pcutils 0.2.8
-pcv 1.2.0
+pcv 1.3.0
 pcvr 1.4.1
 pda 1.3.2
 pdc 1.0.3
@@ -17361,6 +17362,7 @@ provViz 1.0.9
 proximetricsR 0.7.1
 Proximum 1.1.0
 proxirr 0.5
+proxmint 0.1.2
 ProxReg 1.1.2
 proxy 0.4-29
 proxyC 0.6.0
@@ -18355,7 +18357,7 @@ RClickhouse 0.6.12
 RClimacell 0.1.4
 rclipboard 0.2.1
 rcloner 0.0.1
-rclsp 2.0.1
+rclsp 3.1.0
 rcmdcheck 1.4.0
 Rcmdr 2.15.0
 RcmdrMisc 2.10.2
@@ -23927,7 +23929,7 @@ tinyoauth 0.1.1
 tinypkgr 0.2.2
 tinyplot 0.8.1
 tinyrox 0.4.2
-tinyroxygen 0.1
+tinyroxygen 0.2.0
 tinyscholar 0.1.7
 tinyshinyserver 0.3.0
 tinysnapshot 0.3.0
@@ -24024,6 +24026,7 @@ tndata 0.1.0
 tnet 3.0.16
 TNRS 0.3.6
 toastui 0.4.1
+tobit.mean 0.1.0
 TOC 0.0-6
 todor 0.1.3
 toeclim 0.1.0
@@ -24635,7 +24638,7 @@ ukc19 0.0.3
 UKFE 2.15.1
 ukgasapi 0.21
 UKgrid 0.1.3
-ukhousing 0.2.0
+ukhousing 0.2.1
 ukhsadatR 0.1.1
 ukpolice 0.2.2
 UlavalSSD 0.3.1

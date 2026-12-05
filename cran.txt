@@ -10668,7 +10668,7 @@ inlamemi 1.1.0
 inlaops 0.1.2
 INLAspacetime 0.1.14
 INLAtools 0.1.5
-INLAvaan 0.3.4
+INLAvaan 0.4.2
 inlcolor 1.0.6
 inline 0.3.21
 inlinedocs 2023.9.4
@@ -12659,7 +12659,7 @@ MatchThem 1.2.1
 matconv 0.4.2
 mateable 0.3.3
 materialmodifier 1.2.0
-MATES 0.1
+MATES 0.1.1
 mathjaxr 2.0-0
 mathml 1.10
 mathpix 0.6.0
@@ -24409,7 +24409,6 @@ TSHRC 0.1-6
 tsibble 1.2.0
 tsibbledata 0.4.1
 tsibbletalk 0.1.0
-tsintermittent 2.0
 tsiR 0.4.3
 tsissm 1.0.4
 tsitter 0.2.0

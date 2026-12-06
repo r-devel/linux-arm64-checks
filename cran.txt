@@ -541,7 +541,7 @@ ambiorix 3.0.0
 ambiR 0.2.0
 ambit 0.2.3
 ambre 2.1.2
-ambs 0.1.0
+ambs 0.2.0
 AMCP 2.0.0
 AMCTestmakeR 1.0.0
 AMDconfigurations 0.4.0
@@ -1712,7 +1712,7 @@ BibPlots 0.0.8
 bibtex 0.5.3
 BiCausality 0.1.4
 BICORN 0.1.0
-BiDAG 2.1.4
+BiDAG 2.1.5
 bidask 2.1.5
 BiDimRegression 2.0.1
 BIDistances 1.0.1
@@ -2268,7 +2268,7 @@ bReeze 0.4-4
 bregr 1.5.0
 brew 1.0-10
 brfinance 0.9.1
-brfssdata 0.1.1
+brfssdata 0.2.0
 brglm 0.7.3
 brglm2 1.1.1
 brickset 2026.0.0
@@ -5442,7 +5442,7 @@ DLL 1.0.0
 dlm 1.1-6.1
 DLMRMV 1.0.0
 DLMtool 6.0.7
-dlmtree 1.2.0
+dlmtree 1.2.1
 dlmwwbe 0.1.0
 dlnm 2.4.10
 dlookr 0.6.5
@@ -17839,7 +17839,7 @@ Quartet 1.4.0
 quartets 0.1.1
 quartify 1.1.1
 quarto 1.5.1
-quartodown 0.1.0
+quartodown 0.1.1
 quartose 0.2.1
 quasar 0.2.1
 quaxnat 1.0.1
@@ -18420,7 +18420,7 @@ rcorpora 2.0.1
 rcosmo 1.1.6
 RCPA 0.2.9
 RCPA3 1.3.1
-RCPA4 1.0.0
+RCPA4 1.0.1
 Rcplex 0.3-8
 Rcpp 1.1.2
 RCppAD 1.20260000.0-2
@@ -22181,7 +22181,7 @@ SPCALDA 1.0
 spCF 0.2.2.1
 SPCompute 1.0.4
 spconf 1.0.1
-spconform 0.1.2
+spconform 0.2.0
 spcosa 0.4-6
 spcov 1.3
 spCP 1.4.0
@@ -23165,7 +23165,7 @@ svyVGAM 1.3
 svyweight 0.1.1
 swa 0.8.1
 swag 0.1.0
-swagger 5.32.1
+swagger 5.36.0
 swaglm 0.0.1
 swamp 1.5.1
 swaprinc 1.0.1

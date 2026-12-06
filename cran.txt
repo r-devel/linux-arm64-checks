@@ -20053,7 +20053,7 @@ rsocsim 1.9.18
 rsofun 5.1.0
 rsoi 0.5.8
 Rsolnp 2.0.1
-rsolr 0.0.14
+rsolr 0.0.15
 Rsomoclu 1.7.7
 RSP 1.0.0
 rspa 0.2.8
@@ -20552,7 +20552,7 @@ sbl 0.1.0
 sbm 1.0.0
 SBmedian 0.1.2
 sbmSDP 0.2
-SBMTrees 1.5
+SBMTrees 1.6
 SBN 1.0.0
 SBOAtools 0.1.1
 sboost 0.1.2
@@ -22403,7 +22403,7 @@ spThin 0.2.0
 spTimer 3.3.4
 sptotal 1.0.1
 sptrends 1.6.3
-spup 1.4-0
+spup 1.4-1
 spuriouscorrelations 0.2
 SpuriousMemory 1.0.0
 spuRs 2.0.3

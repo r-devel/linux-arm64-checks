@@ -1,6 +1,6 @@
 # creditr 0.6.2
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46206119367
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47587506175
 
 ```
 Package: creditr

@@ -1,6 +1,6 @@
 # RcppTrust 0.2.2
 
-Latest run: 2026-12-04: https://github.com/r-devel/linux-arm64-checks/actions/runs/47407461473
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47586864651
 
 ```
 Package: RcppTrust

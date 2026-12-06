@@ -1,6 +1,6 @@
 # VSURF 1.2.2
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205627461
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47587046474
 
 ```
 Package: VSURF

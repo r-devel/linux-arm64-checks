@@ -11097,7 +11097,7 @@ JDCruncheR 0.4.1
 jdenticon 0.1.1
 Jdmbs 1.4
 jds.rmd 0.3.4
-jdv 0.1.0
+jdv 0.1.1
 jekylldown 0.3.4
 jellyfisher 1.1.2
 jenga 2.0.0
@@ -15514,7 +15514,7 @@ opticskxi 1.2.3
 opticut 0.1-4
 optifunset 1.0
 optim.functions 0.1
-OptimalBinningWoE 1.14.1
+OptimalBinningWoE 1.15.0
 OptimalCutpoints 1.1-5
 OptimalDesign 1.0.3
 OptimalFactor 1.8.0
@@ -18136,7 +18136,7 @@ RApiDatetime 0.0.11
 rapidcodeR 0.1.1
 RapidFuzz 1.1.1
 rapidjsonr 1.2.1
-rapidoc 9.3.4
+rapidoc 15.0.0
 RapidoPGS 2.3.2
 rapidphylo 0.1.2
 RapidPolygonLookup 0.1.1
@@ -18743,7 +18743,7 @@ redland 1.0.17-19
 redlist 0.3.0
 redlistr 2.1.0
 rEDM 2.0.2
-redoc 2.0.0.75
+redoc 3.3.0
 redquack 0.3.0
 redux 1.1.5
 reems 0.1.1

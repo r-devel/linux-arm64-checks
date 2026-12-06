@@ -1,6 +1,6 @@
 # scimesh 0.4.0
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46207613061
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47589170157
 
 ```
 Package: scimesh

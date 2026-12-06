@@ -3352,7 +3352,7 @@ CLRtools 0.1.2
 CLSIEP15 0.1.0
 clttools 1.3
 clubpro 0.6.2
-clubSandwich 0.7.0
+clubSandwich 0.7.1
 clue 0.3-68
 ClueR 1.4.2
 clugenr 1.0.4
@@ -20691,7 +20691,7 @@ SCOR 1.1.2
 score 1.0.2
 scorecard 0.4.6
 scorecardModelUtils 0.0.1.0
-scorecraft 0.3.2
+scorecraft 0.3.3
 scoredec 0.1.2
 ScoreEB 0.1.1
 scorematchingad 0.1.6

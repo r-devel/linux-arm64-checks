@@ -1,6 +1,6 @@
 # ROI.plugin.qpoases 1.0-3
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205294482
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47586494620
 
 ```
 Package: ROI.plugin.qpoases

@@ -1,6 +1,6 @@
 # APackOfTheClones 1.3.0
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46204877139
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47586025249
 
 ```
 Package: APackOfTheClones

@@ -1,6 +1,6 @@
 # recmap 1.0.20
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46207359047
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47588799510
 
 ```
 Package: recmap

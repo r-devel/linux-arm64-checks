@@ -6,7 +6,7 @@
     GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
 * running under: Ubuntu 26.04.1 LTS
 * using session charset: UTF-8
-* current time: 2026-11-29 00:40:27 UTC
+* current time: 2026-12-06 00:41:10 UTC
 * using options ‘--no-manual --no-vignettes’
 * checking for file ‘projpred/DESCRIPTION’ ... OK
 * this is package ‘projpred’ version ‘3.0.0’
@@ -76,18 +76,18 @@ Note: information on .o files is not available
   Running ‘testthat.R’
 Running the tests in ‘tests/testthat.R’ failed.
 Last 13 lines of output:
-  Differences:
-  8/11 mismatches (average diff: 2.41e-08)
-  [1]  -0.0767 - -0.0767 == -1.43e-08
-  [2]   0.5968 -  0.5968 ==  2.25e-08
-  [3]   0.1457 -  0.1457 ==  2.18e-08
-  [5]   0.1284 -  0.1284 ==  1.62e-08
-  [7]   0.1296 -  0.1296 ==  1.95e-08
-  [9]  -0.2987 - -0.2987 == -2.32e-08
-  [10]  0.4502 -  0.4502 ==  4.73e-08
-  [11] -0.3661 - -0.3661 == -2.82e-08
+      ▆
+   1. └─projpred (local) fit_draws(droplevels(dat[dat$g != "g1", ])) at test_proj_predfun.R:1085:3
+   2.   └─base::lapply(...) at test_proj_predfun.R:1011:5
+   3.     └─projpred (local) FUN(X[[i]], ...)
+   4.       ├─base::withCallingHandlers(...) at test_proj_predfun.R:1017:7
+   5.       └─projpred:::fit_gamm_callback(...) at test_proj_predfun.R:1017:7
+   6.         └─base::tryCatch(...)
+   7.           └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+   8.             └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+   9.               └─value[[3L]](cond)
   
-  [ FAIL 2 | WARN 3 | SKIP 249 | PASS 5219 ]
+  [ FAIL 3 | WARN 2 | SKIP 249 | PASS 5202 ]
   Error:
   ! Test failures.
   Execution halted

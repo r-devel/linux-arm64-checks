@@ -1,6 +1,6 @@
 # ARCokrig 0.1.3
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46204960825
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47586119078
 
 ```
 Package: ARCokrig

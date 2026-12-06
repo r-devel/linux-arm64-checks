@@ -862,7 +862,7 @@ arrApply 2.2.1
 arrayhelpers 1.1-2
 arrg 0.2.0
 arrow 26.0.1.1
-arrowheadr 1.0.2
+arrowheadr 1.1.1
 ars 0.9
 arsenal 3.7.4
 arthistory 0.1.0
@@ -8697,7 +8697,7 @@ ggmice 0.1.1
 ggmix 0.0.2
 ggmlR 0.9.0
 GGMncv 2.1.2
-ggmosaic2 0.5.1
+ggmosaic2 0.6.0
 ggmr 0.1.1
 GGMridge 1.5
 ggmRSCU 0.1.0

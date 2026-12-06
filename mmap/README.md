@@ -1,6 +1,6 @@
 # mmap 0.6-26
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46206865666
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47588243353
 
 ```
 Package: mmap

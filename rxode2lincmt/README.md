@@ -1,6 +1,6 @@
 # rxode2lincmt 0.1.0
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46207528858
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47589076322
 
 ```
 Package: rxode2lincmt

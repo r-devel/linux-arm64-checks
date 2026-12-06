@@ -1,6 +1,6 @@
 # hdtg 0.3.4
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46206446925
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47587779646
 
 ```
 Package: hdtg

@@ -20268,7 +20268,6 @@ rvif 3.2.1
 rvinecopulib 1.0.0.1.0
 RVIpkg 0.3.4
 rvisidata 1.0.0
-rvisual 0.3.0
 rvkstat 3.3.2
 rvMF 0.1.2
 rvmprior 0.1.0

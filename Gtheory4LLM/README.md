@@ -1,6 +1,6 @@
 # Gtheory4LLM 1.0.0
 
-Latest run: 2026-11-29: https://github.com/r-devel/linux-arm64-checks/actions/runs/46205038714
+Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47586208091
 
 ```
 Package: Gtheory4LLM

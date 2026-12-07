@@ -15276,7 +15276,7 @@ oecdoda 0.2.0
 OEFPIL 0.1.2
 oeis.tools 0.3.1
 oeli 0.8.0
-oem 2.1.0
+oem 2.1.1
 oenb 0.1.0
 OenoKPM 2.4.1
 oes 1.0.0
@@ -18445,7 +18445,7 @@ RcppCNPy 0.2.15
 RcppColMetric 0.1.0
 RcppColors 0.6.0
 RcppCWB 0.6.11
-RcppDate 0.0.8
+RcppDate 0.0.9
 RcppDE 0.1.9
 RcppDist 0.1.1.1
 RcppDPR 0.1.10
@@ -23668,7 +23668,7 @@ TH 1.0.0
 TH.data 1.1-5
 thames 0.1.2
 thamesblock 0.1.0
-thamesmix 0.1.4
+thamesmix 0.1.5
 thangldKANr 0.1.0
 theaitetos 0.1.1
 theeuh 0.1.5

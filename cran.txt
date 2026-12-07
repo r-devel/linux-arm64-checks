@@ -11572,7 +11572,7 @@ laeken 0.5.3
 LaF 0.8.6
 lagdynamics 0.35.0
 lagged 0.3.2
-LAGOSNE 2.0.5
+LAGOSNE 2.1.0
 LAGOtrials 1.3.0
 laGP 1.5-10
 lagsarlmtree 1.0-2
@@ -13494,7 +13494,7 @@ mixSPE 0.9.3
 mixsqp 0.3-54
 mixSSG 2.1.1
 MixStable 0.1.0
-mixtime 0.5.1
+mixtime 0.5.2
 mixtools 2.0.0.1
 mixtox 1.5.0
 mixtree 0.0.1
@@ -17527,7 +17527,7 @@ pubrplot 0.0.1
 pudu 0.1.0
 puff 0.1.1
 PUGMM 0.1.2
-PUlasso 3.2.6
+PUlasso 3.2.7
 pullword 0.3
 PulmoDataSets 0.2.1
 puls 0.1.3

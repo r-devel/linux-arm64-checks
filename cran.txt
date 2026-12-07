@@ -837,7 +837,7 @@ arimasel 0.2.0
 ARInfoLSTM 0.1.0
 ARISE 0.1.0
 arity 0.2.0
-arkdb 0.0.19
+arkdb 0.0.20
 arkg 0.1.0
 arkhaia 0.5.5
 arkhe 1.11.0
@@ -4516,7 +4516,7 @@ CVST 0.2-3
 CVThresh 1.1.2
 cvTools 0.3.3
 cvxoptdes 1.0.1
-CVXR 1.9.3
+CVXR 1.9.4
 cwad 0.2.0
 cWise 0.1.0
 cwot 0.1.0
@@ -4589,7 +4589,7 @@ DAKS 2.1-3
 DALEX 2.5.4
 DALEXtra 2.3.1
 DALSM 0.9.1
-daltoolbox 1.4.707
+daltoolbox 1.4.747
 daltoolboxdp 1.3.777
 DALY 1.5.0
 dam 0.0.1
@@ -15477,7 +15477,7 @@ opensimplex2 0.0.3
 openSkies 1.3.1
 OpenSourceAP.DownloadR 0.2.0
 OpenSpecy 2.0.3
-openssl 2.6.0
+openssl 3.0.0
 OpenStreetMap 0.4.1
 openstudyval 0.1.1
 opentimsr 1.2.3

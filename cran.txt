@@ -4096,7 +4096,7 @@ countts 0.1.0
 countyhealthR 0.1.5
 coupling 0.1
 couplr 2.0.0
-courieR 0.3.1
+courieR 0.3.2
 coursekata 0.21.0
 covadap 1.0.1
 covafillr 0.4.4
@@ -8515,7 +8515,7 @@ getmstatistic 0.2.2
 getopt 1.21.1
 GetoptLong 1.1.1
 getPass 0.2-4
-getProxy 1.13
+getProxy 1.14.4
 GetQuandlData 1.0.0
 getRad 0.4.1
 gets 0.40
@@ -8660,7 +8660,7 @@ gghinton 0.1.0
 gghist 0.1.0
 ggHoriPlot 1.0.1
 gghotelling 0.2.1
-gghourglass 0.0.3
+gghourglass 0.0.4
 ggicons 0.1.0
 ggimage 0.3.8
 ggimg 0.1.2
@@ -10411,7 +10411,7 @@ IFFuzzyStats 0.1.0
 ifit 1.0.0
 IFLSTM 0.1.0
 IFMCDM 0.1.17
-ifo 0.3.2
+ifo 0.3.3
 iForecast 1.1.2
 ifpd 0.1.0
 ifs 0.1.10
@@ -11717,7 +11717,7 @@ lcmm 2.2.2
 LCMSQA 1.0.2
 lconnect 0.1.2
 lcopula 1.0.7
-LCPA 1.0.4
+LCPA 1.0.5
 lcpm 0.1.2
 lcra 1.1.5
 lcsm 0.3.3
@@ -13629,7 +13629,7 @@ mlt 1.9-0
 mlt.docreg 1.1-15
 mltest 1.0.3
 mlts 2.0.1
-mlumr 0.2.1
+mlumr 0.2.2
 mlVAR 0.7.3
 MLwrap 0.4.0
 MLZ 0.1.5
@@ -14769,7 +14769,7 @@ nhm 0.1.2
 NHPoisson 3.4
 nhppp 1.1.1
 nhs.predict 1.4.0
-nhsbsa 0.1.0
+nhsbsa 0.1.1
 nhscancerwaits 1.0.2
 NHSDataDictionaRy 1.2.5
 nhsnumber 0.1.2
@@ -18427,7 +18427,7 @@ Rcplex 0.3-8
 Rcpp 1.1.2
 RCppAD 1.20260000.0-2
 RcppAlgos 2.10.5
-RcppAMGCL 0.1.0
+RcppAMGCL 0.1.1
 RcppAnnoy 0.0.23
 RcppAPT 0.0.10
 RcppArmadillo 15.8.0-1
@@ -22527,7 +22527,7 @@ SSsimple 0.6.6
 sssp 0.1.0
 sssvcqr 0.0.4
 Sstack 1.0.1
-sstFun 2.0.0
+sstFun 2.0.1
 sstn 1.0.2
 sstvars 1.2.6
 ssurvdr 0.1.0

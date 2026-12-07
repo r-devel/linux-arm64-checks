@@ -3568,7 +3568,7 @@ cogmod 0.3.6
 cograph 2.7.17
 cohetsurr 2.0
 cohortBuilder 1.0.1
-cohortBuilder.db 1.0.0
+cohortBuilder.db 1.0.1
 CohortCharacteristics 1.2.0
 CohortConstructor 0.6.3
 CohortContrast 1.0.0
@@ -3825,7 +3825,7 @@ conformalInference.fd 1.1.1
 conformalInference.multi 1.1.2
 conformalpvalue 0.1.0
 ConformalSmallest 1.0
-confoundvis 0.4.2
+confoundvis 0.4.3
 confreq 1.7.0-7
 ConfusionTableR 1.0.4
 congress 0.1.0
@@ -18566,7 +18566,7 @@ rdmulti 2.0.0
 rdnb 0.1-5
 RDnp 1.3
 rdocdump 0.3.0
-rdomains 0.6.1
+rdomains 0.7.0
 RDota2 0.1.6
 rdoxygen 1.0.0
 RDP 0.3.0

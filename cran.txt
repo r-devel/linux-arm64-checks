@@ -6969,7 +6969,7 @@ factorDistADMM 0.1.6
 factorEx 1.1.0
 factorH 0.6.0
 FactorHet 1.0.1
-FactorialSurvey 0.3.0
+FactorialSurvey 0.4.0
 factormodel 1.0
 factorplot 1.3
 factorselect 0.1.3

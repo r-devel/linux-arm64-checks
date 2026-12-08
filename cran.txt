@@ -5903,6 +5903,7 @@ eaf 2.5.2
 Eagle 2.5
 eam 1.2.2
 eAnalytics 0.4
+eansearch 1.0.0
 earlygating 1.1
 earth 5.3.6
 earthdatalogin 0.0.6
@@ -5970,7 +5971,7 @@ ebaTools 0.1.0
 EbayesThresh 1.4-12
 EBCHS 0.1.1
 ebci 1.0.0
-EBcoBART 1.1.2
+EBcoBART 1.1.3
 ebdbNet 1.2.8
 ebdm 3.0.1
 ebdt 1.0.1
@@ -6304,6 +6305,7 @@ emdi 2.2.3
 emdist 0.3-3
 EMDSSAForecast 0.1.0
 EMDSVRhybrid 0.2.0
+emeans 0.1.0
 ememax 0.1.0
 emery 0.7.1
 emf 0.2.0
@@ -7923,6 +7925,7 @@ FSTpackage 0.1
 ftaproxim 0.0.1
 ftDK 1.0
 ftExtra 0.6.5
+ftfy 0.1.0
 fTrading 3042.79
 ftrCOOL 2.0.0
 ftsa 6.8
@@ -7990,7 +7993,7 @@ FunWithNumbers 1.2
 furniture 1.11.0
 furrr 0.4.0
 fusedMGM 0.1.2
-fusedTree 1.1.0
+fusedTree 1.1.1
 fuseMLR 0.0.4
 fusen 0.7.2
 fuser 1.0.1
@@ -10601,6 +10604,7 @@ IndexWizard 0.2.1.0
 IndFarmCost 0.1.0
 IndGenErrors 0.1.6
 india 0.1-5
+indiaFisheries 0.1.0
 IndiAPIs 0.1.0
 Indicator 0.1.3
 indicspecies 1.8.0
@@ -11167,6 +11171,7 @@ jointCompRisk 0.1.2
 jointDiag 0.4
 jointest 1.0
 JointFPM 1.3.0
+jointjs 0.0.1
 jointMeanCov 0.1.0
 jointNmix 1.0-1
 jointPm 2.3.2
@@ -12367,6 +12372,7 @@ Luminescence 1.3.1
 lunar 0.2-1
 lupa 0.1.2
 lutz 0.3.2
+luxR 0.2.0
 luz 0.5.2
 luzlogr 0.2.1
 LVGP 2.1.6
@@ -15264,7 +15270,7 @@ oddsrelay 0.1.0
 oddstream 0.5.0
 odeGUTS 1.1.0
 odetector 1.0.1
-odiffr 0.6.0
+odiffr 0.7.0
 odin 1.2.7
 odk 1.5
 ODMeans 0.2.1
@@ -21679,7 +21685,7 @@ skymodelr 0.6.4
 skyscapeR 2.0.0
 skytrackr 2.0
 slackr 3.3.1
-slam 0.1-56
+slam 0.1-57
 slanter 0.2-0
 slap 2024.4.1
 slash 0.2.0
@@ -22657,7 +22663,7 @@ statgenQTLxT 1.0.3
 statgenSTA 1.0.15
 statGraph 1.0.6
 staticryptR 0.1.0
-statim 0.1.0
+statim 0.1.1
 stationaRy 0.5.1
 statioVAR 0.1.4
 statip 0.2.3
@@ -22726,6 +22732,7 @@ StepBeta 2.1.0
 STEPCAM 1.2.3
 stepcount 0.7.0
 stepdownfdp 1.0.0
+stepFMR 1.0.0
 stepgbm 1.0.1
 StepGWR 0.1.0
 stepjglm 0.0.1
@@ -23472,6 +23479,7 @@ tdsc 1.0.4
 TDSTNN 0.1.0
 tdthap 1.4
 tea 1.1
+TeachFreeSortR 0.1.0
 TeachHist 0.2.1
 TeachingDemos 2.14
 TeachingSampling 4.1.1
@@ -24081,6 +24089,7 @@ topicmodels 0.2-17
 topicmodels.etm 0.1.1
 topics 1.0
 TopicScore 0.0.1
+topicsovertime 0.1.0
 TopicTestlet 0.1.0
 TopKLists 1.0.8
 TopKSignal 1.0

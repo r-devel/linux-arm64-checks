@@ -11814,7 +11814,7 @@ legiretraite 0.1.6
 legislatoR 1.1.0
 LEGIT 1.4.1
 legocolors 0.4.0
-lehdr 1.2.1
+lehdr 1.2.2
 lehuynh 0.1.1
 leiden 0.4.3.1
 leidenAlg 1.1.8

@@ -3123,6 +3123,7 @@ cifmodeling 1.2.4
 cifti 0.5.0
 ciftiTools 0.21.1
 CIM 1.0.0
+CIMEHR 0.3.0
 cimir 0.4-1
 CimpleG 1.0.1
 CIMTx 1.2.0
@@ -3849,7 +3850,7 @@ Connection 0.1.0
 connections 0.2.1
 connectivity 0.2.0
 connectoModa 1.0.0
-connector 1.0.0
+connector 1.1.0
 connector.databricks 0.2.0
 connector.sharepoint 0.1.0
 connectwidgets 0.2.1
@@ -4621,7 +4622,7 @@ dartR.popgen 1.3.0
 dartR.sexlinked 1.3.0
 dartR.sim 1.3.0
 dartR.spatial 1.3.0
-dartRverse 1.3.0
+dartRverse 1.3.1
 DasGuptR 2.2.0
 dashboardapi 0.1.0
 dashboardthemes 1.1.6
@@ -4761,7 +4762,7 @@ DBHC 0.0.4
 dbhydroR 0.2-8
 DBI 1.4.0
 dbi.table 1.0.7
-DBItest 1.9.0
+DBItest 1.9.1
 dblcens 1.1.9
 dBlockmodeling 0.2.3
 DBmaps 0.1.1
@@ -6205,7 +6206,7 @@ eiCR 0.0.1
 eidosapi 1.2.1
 EIEntropy 0.0.1.4
 eiExpand 1.0.5
-eigencore 1.0.3
+eigencore 1.0.4
 eigenmodel 1.12
 eiIT 0.0.2-1
 eikosograms 1.0.0
@@ -7469,7 +7470,7 @@ fitteR 0.2.0
 FitUltD 3.1.0
 fitur 0.6.2
 fitVARMxID 1.0.6
-FitVerse 1.0-5
+FitVerse 1.0-6
 fitzRoy 1.8.0
 fivethirtyeight 0.6.2
 fixedCV 0.1.0
@@ -7930,7 +7931,7 @@ fuel 1.2.0
 FuelDeep3D 0.1.1
 fueleconomy 1.0.0
 fugue 0.1.7
-fuj 0.3.0
+fuj 0.3.1
 fullfact 1.6
 fullmetaphone 0.1.0
 fullRankMatrix 0.1.0
@@ -9638,7 +9639,7 @@ haplotypes 1.1.3.2
 HaploVar 0.1.2
 happign 0.3.8
 HAPTRACE 0.1.2
-harbinger 2.2.767
+harbinger 2.2.787
 hardhat 1.4.4
 HardyWeinberg 1.7.9
 harf 0.1.0
@@ -15173,7 +15174,6 @@ nwaa 0.1.4
 nwsrfsr 1.0.3
 nycflights13 1.0.2
 nycflights23 0.2.0
-nycOpenData 0.2.3
 nysOpenData 0.1.3
 nzffdr 2.1.0
 nzilbb.labbcat 1.6-0
@@ -20196,7 +20196,7 @@ rtprep 0.1.0
 Rtrack 2.0.4
 RTransferEntropy 0.2.21
 rtransparency 1.2.0
-rtrees 2.0.2
+rtrees 2.1.0
 rtrek 0.5.2
 rtrend 0.1.5
 rtrends 0.1.0
@@ -21978,7 +21978,7 @@ soReta 0.1.0
 sorocs 0.1.0
 SorptionAnalysis 0.1.0
 sortable 0.6.0
-SortedEffects 2.0
+SortedEffects 2.1
 sorvi 0.8.21
 sos 2.1-8
 sotkanet 0.10.1
@@ -22989,7 +22989,6 @@ sureLDA 0.1.0-1
 SuRF.vs 1.1.0.1
 surface 0.6
 suRface.analytics 0.1.0
-SurfaceMesh 0.1.2
 SurfaceTortoise 2.0.1
 SurfRough 0.0.1.2
 SurprisalAnalysis 3.0.1
@@ -24762,7 +24761,7 @@ upsetjs 1.11.1
 upsetly 0.1.1
 UpSetR 1.4.1
 Upsilon 0.1.1
-upstartr 0.2.0
+upstartr 0.2.1
 UPSvarApprox 0.1.4
 uptasticsearch 1.1.0
 uptimeRobot 1.0.0

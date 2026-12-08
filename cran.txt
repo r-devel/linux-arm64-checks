@@ -2347,7 +2347,7 @@ BSPBSS 1.0.6
 bspcov 1.0.3
 bspec 1.6
 bspline 2.6.0
-BsplineQuantReg 0.2.6
+BsplineQuantReg 0.2.7
 BsplineQuantRegGui 0.2.3
 bsplus 0.1.5
 bspm 0.6.0
@@ -3295,7 +3295,7 @@ climniche 0.3.8
 climodr 1.0.0
 ClimProjDiags 0.3.6
 climwin 1.2.33
-clinChat 0.1.0
+clinChat 0.2.0
 clinCompare 1.0.0
 clinDataReview 1.6.2
 clinDR 2.5.3
@@ -8433,7 +8433,7 @@ geometa 0.10.1
 GeometricMorphometricsMix 0.6.1.3
 geometries 0.2.5
 geometry 0.5.2
-geommc 1.3.2
+geommc 1.4.0
 geomod 0.1.0
 GeoModels 2.3.0
 GeoMongo 1.0.3
@@ -12588,7 +12588,7 @@ MarineChain 1.1.0
 marinepredator 0.0.1
 MariNET 2.0.0
 mariposa 0.7.5
-mark 0.9.0
+mark 0.9.1
 markdown 2.1
 marked 1.2.8
 markerpen 0.1.2
@@ -13096,7 +13096,7 @@ metaselection 0.3.0
 metaSEM 2.0
 metasens 1.5-3
 MetaSKAT 0.90
-metasnf 2.3.0
+metasnf 2.4.0
 metasplines 0.1.1
 MetaStan 1.0.0
 MetaSubtract 1.60

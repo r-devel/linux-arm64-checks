@@ -625,7 +625,7 @@ AnomalyScore 0.1.3
 anominate 0.7
 anomo 1.3.2
 ANOPA 0.2.3
-anotherSAS7bdat 0.0.9
+anotherSAS7bdat 0.1.1
 ANOVAIREVA 0.1.0
 anovakun 1.1.0
 anovapowersim 1.2.0
@@ -1702,6 +1702,7 @@ BiasedUrn 2.0.12
 biasProxyR 0.1.0
 bib2df 1.1.2.0
 biblio 0.0.12
+bibliolatam 1.0.0
 bibliometrix 5.6.0
 bibliometrixData 0.3.0
 biblionetwork 0.2.0
@@ -4591,7 +4592,7 @@ DALEX 2.5.4
 DALEXtra 2.3.1
 DALSM 0.9.1
 daltoolbox 1.4.747
-daltoolboxdp 1.3.777
+daltoolboxdp 1.10.747
 DALY 1.5.0
 dam 0.0.1
 DamageDetective 1.0.0
@@ -5338,6 +5339,7 @@ discursive 0.1.1
 disdat 1.1-0
 diseasemapping 2.0.6
 diseasystore 0.4.1
+DisentFunSpaces 0.8.1
 DisimForMixed 0.2
 DisImpact 0.0.21
 dismo 1.3-16
@@ -5562,7 +5564,7 @@ doubcens 1.1
 double.truncation 1.8
 DoubleCone 1.1
 DoubleExpSeq 1.1
-DoubleML 1.0.2
+DoubleML 1.0.3
 doubletrs 0.1.0
 doubt 0.1.0
 douconca 1.2.6.1
@@ -5591,7 +5593,7 @@ dpGMM 1.0.0
 DPI 2026.2
 Dpit 1.0
 dpkg 0.6.2
-dplR 1.9.0
+dplR 1.9.1
 dplyneage 0.3.1
 dplyr 1.2.1
 dplyrAssist 0.1.0
@@ -6208,6 +6210,7 @@ EIEntropy 0.0.1.4
 eiExpand 1.0.5
 eigencore 1.0.4
 eigenmodel 1.12
+eigentrail 0.2.2
 eiIT 0.0.2-1
 eikosograms 1.0.0
 eimpute 0.2.4
@@ -7025,7 +7028,7 @@ fancycut 0.1.4
 fangs 0.2.25
 fanplot 4.0.1
 fansi 1.0.7
-fanyi 0.1.1
+fanyi 0.1.2
 FAO56 1.0
 FAOSTAT 2.4.2
 faoutlier 0.7.7
@@ -8672,7 +8675,7 @@ gginnards 0.2.0-2
 ggInterval 0.2.6
 ggip 0.3.2
 GGIR 3.4-0
-ggiraph 0.9.8
+ggiraph 0.9.9
 ggiraphExtra 0.3.0
 GGIRread 1.2.0
 ggisotonic 0.1.2
@@ -8983,6 +8986,7 @@ glmmfields 0.1.8
 glmMisrep 0.1.3
 glmmLasso 1.6.4
 glmmML 1.1.7
+glmmpa 2.0.0
 glmmPen 1.5.4.8
 glmmrBase 1.4.3
 glmmrOptim 0.5.2
@@ -9499,7 +9503,7 @@ gTestsPair 0.1
 gtexr 0.2.1
 gtExtras 0.6.2
 gtexture 1.0.1
-gtfs2emis 0.1.2
+gtfs2emis 0.2.0
 gtfs2gps 3.0-0
 GTFShift 1.2.0
 gtfsio 1.2.2
@@ -10347,6 +10351,7 @@ idar 1.7
 idarps 0.0.6
 idbr 1.2
 IDCard 0.3.0
+idcheck 0.1.0
 idcnrba 1.1.0
 IDConverter 0.4.0
 IDE 0.3.1
@@ -11632,7 +11637,7 @@ largecardinals 0.1.0
 Largevars 1.0.3
 LARisk 1.0.0
 lars 1.3
-lasars 0.1.1
+lasars 0.2.1
 LassoBacktracking 1.1
 LassoHiDFastGibbs 0.1.5
 lassoinf 0.1.0
@@ -12651,7 +12656,7 @@ matchFeat 1.0
 MatchGATE 0.0.10
 Matching 4.10-15
 matchingMarkets 1.0-5
-MatchingPursuit 1.4.1
+MatchingPursuit 1.4.2
 matchingR 2.0.0
 MatchIt 4.8.2
 MatchLinReg 0.8.1
@@ -12866,7 +12871,7 @@ MDaRes 0.0.2
 mdatools 0.16.0
 mdbplyr 0.4.1
 mdbr 0.4.0
-mdbx 0.1.2
+mdbx 0.1.3
 MDCcure 0.1.0
 MDDC 1.1.0
 mddmaps 1.3.0
@@ -13313,7 +13318,7 @@ miic 2.0.4
 MIIPW 0.1.2
 MIIVefa 0.1.2
 MIIVsem 0.5.8
-mikropml 1.7.1
+mikropml 1.7.2
 miLAG 1.0.5
 mildsvm 0.4.2
 miLineage 2.1
@@ -13610,7 +13615,7 @@ mlr3torch 0.4.0
 mlr3tuning 1.7.0
 mlr3tuningspaces 0.7.0
 mlr3verse 0.4.0
-mlr3viz 0.11.2
+mlr3viz 0.11.3
 mlrCPO 0.3.8
 mlrintermbo 0.5.1-1
 mlrMBO 1.1.6
@@ -14704,6 +14709,7 @@ neuroim2 0.19.2
 neuroimaGene 0.1.4
 neuromapr 0.2.2
 neuromplex 1.0-1
+neuronsDG 1.0
 neuroSCC 1.0.2
 neuRosim 0.2-14
 neuroUp 0.3.1
@@ -14775,7 +14781,7 @@ nhscancerwaits 1.0.2
 NHSDataDictionaRy 1.2.5
 nhsnumber 0.1.2
 NHSRdatasets 1.0.0
-NHSRplotthedots 0.2.2
+NHSRplotthedots 0.2.3
 NHSRwaitinglist 0.1.2
 nhstplot 1.4.2
 niaidMI 1.1.0
@@ -16499,6 +16505,7 @@ PICOTsize 0.1.0
 picR 1.0.1
 picreg 0.2.0
 pid 0.65
+pidpos 0.1.0
 PIE 1.0.0
 piecemaker 1.0.2
 piecemeal 0.3.0
@@ -16808,6 +16815,7 @@ poisonfrogs 1.0.2
 poisson.glm.mix 1.4
 PoissonBinomial 1.2.8
 poissoned 0.1.3
+poissonexact 0.1.0
 PoissonMultinomial 1.1
 PoissonPCA 1.0.3
 poissonreg 1.0.2
@@ -20558,6 +20566,7 @@ sbmSDP 0.2
 SBMTrees 1.6
 SBN 1.0.0
 SBOAtools 0.1.1
+sbom 0.1.0
 sboost 0.1.2
 sbrl 1.4
 SBSDiff 0.1.0
@@ -21172,6 +21181,7 @@ shapr 1.1.0
 shapviz 0.10.4
 shar 2.3.1
 shard 0.2.0
+sharedimp 0.1.0
 SHARK4R 1.2.1
 SharkDemography 1.1.0
 sharp 1.4.8
@@ -23111,6 +23121,7 @@ SurvTrunc 0.2.0
 SUSENAS 0.1.0
 susieR 0.14.2
 susographql 0.1.7
+sustainas 0.1.2
 SUSY 0.1.0
 suwo 0.2.2
 SVAlignR 0.10.5
@@ -23693,7 +23704,7 @@ ThesiStats 1.1.0
 thestats 0.1.0
 THETASVM 0.1.0
 thgenetics 0.4-2
-thief 0.3
+thief 0.4.0
 ThinkingGrid 0.1.0
 thinkr 0.16
 thinr 0.3.0
@@ -23840,6 +23851,7 @@ tidyseurat 0.8.10
 tidysmd 0.2.1
 tidyspec 0.1.0
 tidysq 1.2.3
+tidystata 0.4.2
 tidystats 0.7.1
 tidystopwords 0.9.1
 tidystringdist 0.1.6
@@ -24169,6 +24181,7 @@ trainsplit 1.2
 traipse 0.4.0
 traits 0.6.0
 traitstrap 0.1.0
+traittree 0.1.0
 traj 3.1.0
 trajectories 0.2-10
 trajmsm 0.1.7

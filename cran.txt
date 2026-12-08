@@ -380,7 +380,7 @@ AHMbook 0.2.12
 ahnr 0.3.1
 ahocorasick 0.3.0
 AhoCorasickTrie 0.1.4
-AHPGaussian 0.1.3
+AHPGaussian 0.2.0
 AHPhybrid 0.1.0
 ahpsurvey 0.4.3
 AHPtools 1.0.1
@@ -1303,7 +1303,6 @@ BATSS 1.2.1
 batteryreduction 0.1.1
 BATTS 0.4.0
 BAwiR 1.5.6
-bayclumpr 0.1.0
 baycn 2.0.0
 bayefdr 0.2.1
 Bayenet 0.4
@@ -1537,7 +1536,7 @@ bdDwC 0.1.15
 bde 1.0.1.1
 BDEsize 1.6
 bdf3 0.1.1
-BDgraph 2.74
+BDgraph 2.75
 BDIB 0.1.1
 bdl 1.0.5
 bdlim 0.5.0
@@ -2628,7 +2627,6 @@ cartogramR 1.5-1
 cartographer 0.2.2
 cartographr 0.2.5
 cartography 3.1.5
-carts 0.2.0
 carwatch 1.0.1
 CAs 0.25-2
 Cascade 2.4
@@ -2728,7 +2726,6 @@ causalSLSE 0.4-2
 CausalSpline 0.1.0
 CausalState 0.10.2
 causalweight 1.1.6
-causalWins 0.1.0
 CausCor 0.1.3
 causens 0.0.3
 caustests 1.1.7
@@ -6362,7 +6359,7 @@ emulator 1.3-0
 emuR 2.6.0
 enaho 0.2.5
 eNchange 1.1
-encharter 0.13
+encharter 0.14
 encode 0.3.7
 EncompassTest 0.22
 encryptedRmd 0.2.1
@@ -7971,7 +7968,6 @@ funkycells 1.1.1
 funkyheatmap 0.5.2
 funLBM 2.3.1
 funmediation 1.0.2
-funModeling 1.9.6
 funMoDisco 1.1.5
 funneljoin 0.2.0
 FunnelPlotR 0.6.0
@@ -8286,7 +8282,6 @@ gena 1.0.1
 GenAI 0.2.0
 genalg 0.2.1
 GenAlgo 2.2.2
-genBaRcode 1.2.8
 GenBinomApps 1.2.1
 GencoDymo2 1.0.5
 gencor 1.0.2
@@ -9514,7 +9509,7 @@ gtfsrealtime 0.2.1
 gtfsrouter 0.1.4
 gtfstools 2.0.1
 GTFSwizard 1.2.2
-Gtheory4LLM 1.0.0
+Gtheory4LLM 1.0.1
 gtheoryr 0.2.0
 gto 0.1.2
 gtools 3.9.5
@@ -10116,7 +10111,6 @@ HTSeedGLM 0.1.0
 htsr 2.1.7
 HTT 0.1.2
 httk 3.0.0
-httkexamples 0.0.1
 httpcache 1.2.0
 httpcode 0.3.0
 httpgd 2.1.4
@@ -10499,7 +10493,7 @@ imdbapi 0.1.0
 imdR 0.4.0
 iMediate 0.5.5
 imedR 0.3.3
-imf.data 0.2.0
+imf.data 0.3.0
 imfapi 0.1.2
 ImFoR 0.1.0
 imfweo 0.2.0
@@ -11199,7 +11193,7 @@ jpmap 0.1.3
 jpmapdata 0.1.0
 jpmesh 2.1.0
 jpstat 0.5.0
-JPSurv 3.0.20
+JPSurv 3.1.0
 jqbr 1.0.4
 jqr 1.4.0
 jquerylib 0.1.4
@@ -13024,7 +13018,6 @@ metaboData 0.6.4
 metabodeconplus 0.22.4
 MetabolAnalyze 1.3.1
 metabolic 0.1.2
-MetabolicSurv 1.1.2
 MetabolicSyndrome 0.1.3
 MetabolomicsBasics 1.4.7
 MetabolSSMF 0.1.0
@@ -15498,7 +15491,7 @@ opentimsr 1.2.3
 opentripplanner 0.5.2
 openVA 1.2.0
 openxlsx 4.2.9
-openxlsx2 1.31
+openxlsx2 1.32
 operator.tools 1.6.3.1
 operators 0.2.0
 opGMMassessment 0.4.1
@@ -16732,7 +16725,6 @@ plug 0.2.0
 plugdensity 0.8-6
 plumber 1.3.3
 plumber2 0.2.0
-plumberDeploy 0.2.1
 plumbertableau 0.1.1
 plumbr 0.6.10
 plume 0.3.0
@@ -18353,7 +18345,7 @@ Rcereal 1.3.2
 RCGLS 1.0.3
 rchallenge 1.3.4
 RChASM 1.0.1
-rChEA3 1.0.1
+rChEA3 1.0.2
 rchemo 0.1-4
 rcheology 4.6.1.0
 RChest 1.0.3
@@ -18673,7 +18665,7 @@ realtest 0.2.3
 realTimeloads 1.0.0
 RealVAMS 0.5.0
 ream 1.0-12
-reapeR 0.2.0
+reapeR 0.2.1
 reappraised 0.2
 Rearrangement 2.1
 rearrr 0.3.5
@@ -19117,6 +19109,7 @@ RFPM 1.1
 Rfractran 1.0.1
 rfriend 3.2.0
 rFSA 0.9.6
+Rfssa 3.2.1
 Rfuzzycoco 0.1.0
 Rfuzzydid 1.1.2
 rfVarImpOOB 1.0.3
@@ -20572,7 +20565,7 @@ sbmSDP 0.2
 SBMTrees 1.6
 SBN 1.0.0
 SBOAtools 0.1.1
-sbom 0.1.0
+sbom 0.1.1
 sboost 0.1.2
 sbrl 1.4
 SBSDiff 0.1.0
@@ -21814,7 +21807,6 @@ smoothHR 1.0.5
 smoothic 1.2.1
 smoothie 1.0-4
 smoothmest 0.1-3
-SmoothPLS 0.1.5
 smoothr 1.3.0
 smoothROC 0.1.0
 smoothROCtime 0.1.1
@@ -22532,7 +22524,6 @@ SSP 1.1.0
 SSPICE 0.1.0
 ssPilot 1.0.0
 SSplots 0.1.2
-sspm 1.1.0
 sspse 1.1.0-6
 ssr 0.1.1
 SSRA 0.1-1
@@ -23736,7 +23727,6 @@ Thresher 1.1.6
 ThresholdROC 2.10.0
 ThresholdROCsurvival 1.2.1
 threshr 1.0.8
-thriftr 1.1.8
 throughyear 0.1.0
 ThSQCA 2.0.9
 thunder 1.1.5
@@ -25291,7 +25281,7 @@ waservix 1.0.1
 washdata 0.1.5
 washeR 0.1.3
 washi 0.2.1
-washr 1.2.0
+washr 1.3.1
 WASP 1.4.5
 waspasR 0.1.5
 waspr 1.0.1

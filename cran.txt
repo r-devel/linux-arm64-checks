@@ -9446,7 +9446,7 @@ gscounts 0.1-4
 gscramble 1.0.2
 GSD 1.0.0
 GSDA 1.0
-gsDesign 3.11.0
+gsDesign 4.0.0
 gsDesign2 1.2.0
 gsDesignNB 0.4.0
 gsDesignTune 0.1.0
@@ -17755,7 +17755,7 @@ qshap 3.0.0
 qsimulatR 1.1.1
 qslice 0.4.0
 qsplines 1.0.1
-qspquest 0.1.0
+qspquest 0.1.2
 QsRutils 0.2.1
 qst 0.1.2
 qsub 1.1.3
@@ -18956,7 +18956,7 @@ repurrrsive 1.1.0
 reqres 1.2.0
 REQS 0.8-13
 request 0.1.0
-Require 2.1.1
+Require 2.2.0
 requiRements 0.0.3
 requireR 1.0.0.1
 rerandPower 0.0.1
@@ -22162,7 +22162,7 @@ SpatPCA 1.3.8
 spatpersist 0.1.0
 spatPomp 1.1.0
 SpATS 1.0-20
-spatsoc 0.2.13
+spatsoc 0.2.14
 spatstat 3.6-4
 spatstat.convert 1.0-1
 spatstat.data 3.1-9

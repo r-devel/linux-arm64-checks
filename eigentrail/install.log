@@ -1,0 +1,7 @@
+* installing *source* package ‘eigentrail’ ...
+** this is package ‘eigentrail’ version ‘0.2.2’
+** package ‘eigentrail’ successfully unpacked and MD5 sums checked
+** using staged installation
+EigenTrail supports macOS ARM64/x86-64 or GNU/Linux x86-64.
+ERROR: configuration failed for package ‘eigentrail’
+* removing ‘/__w/linux-arm64-checks/linux-arm64-checks/mylib/eigentrail’

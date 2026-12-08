@@ -1263,7 +1263,7 @@ BaseSet 1.0.1
 basetable 1.4.6
 BaseTempSeed 0.1.0
 basetheme 0.1.3
-baseverse 0.1.6
+baseverse 0.1.7
 basf 0.2.0
 basicdrm 0.3.2
 basicMCMCplots 0.2.7
@@ -3173,7 +3173,7 @@ cirls 0.4.0
 cIRT 1.3.3
 CIS.DGLM 0.1.0
 cisp 0.2.0
-cit 2.3.2
+cit 3.1.3
 CITAN 2025.7.1
 citation 0.12.2
 citationchaser 0.0.4
@@ -3216,7 +3216,7 @@ clampSeg 1.3-1
 ClamR 2.1-3
 clap 0.1.0
 clarabel 0.11.3
-clarify 0.2.3
+clarify 0.2.4
 clarkeTest 0.2.0
 class 7.3-24
 classbound 1.0.1
@@ -7076,7 +7076,7 @@ fastgbm 0.7.1
 fastgeojson 0.3.0
 fastGHQuad 1.0.1
 fastGLCM 1.0.3
-fastglm 0.1.4
+fastglm 0.1.5
 fastglmpca 0.1-108
 FastGP 1.5
 fastGraph 2.2
@@ -8626,7 +8626,7 @@ ggetho 0.3.7
 ggExametrika 1.3.0
 ggExtra 0.11.0
 ggextreme 0.1.0
-ggfacto 0.5.0
+ggfacto 0.5.1
 ggfields 0.0.7
 ggfigdone 0.1.2
 ggFishPlots 0.4.0
@@ -10162,7 +10162,7 @@ hydra 0.1.0
 hydraulics 0.7.2
 hydReng 1.0.0
 HYDROCAL 1.0.0
-hydrocan 0.0.2
+hydrocan 0.0.3
 hydrochem 0.1.1
 HydroCode 1.0.3
 hydroDCindex 1.0.0
@@ -12698,7 +12698,7 @@ matrixset 0.4.1
 matrixStats 1.5.0
 matrixTests 0.2.3.1
 matriz 1.0.1
-matsbyname 0.6.16
+matsbyname 1.0.0
 matsindf 0.4.11
 matsketch 0.1.0
 matSPACE 0.3.0
@@ -13423,7 +13423,7 @@ missoNet 1.5.1
 misspi 0.1.1
 Missplot 0.1.0
 missPLS 0.2.1
-missr 2.2.0
+missr 2.3.0
 missRanger 2.6.1
 missSBM 1.2.0
 mistr 0.0.6
@@ -19895,6 +19895,7 @@ rpql 0.8.4
 rPraat 1.3.2-1
 rPref 1.5.0
 RPregression 0.1.0
+rprev 1.1.0
 rprime 0.1.4
 rprintf 0.2.1
 Rprobit 1.0.0
@@ -23667,7 +23668,7 @@ tgstat 2.4.0
 TH 1.0.0
 TH.data 1.1-5
 thames 0.1.2
-thamesblock 0.1.0
+thamesblock 0.1.1
 thamesmix 0.1.5
 thangldKANr 0.1.0
 theaitetos 0.1.1
@@ -24443,7 +24444,7 @@ TSP 1.3.0
 tsPI 1.0.4
 tspmeta 1.2
 TSPred 5.1.1
-tspredit 2.0.757
+tspredit 2.0.787
 TSQCA 1.3.3
 TSQLEM 0.2.0
 tsqn 1.2.0
@@ -25430,7 +25431,7 @@ wgaim 2.0-6
 WGCNA 1.74
 wget 0.0.4
 WgtEff 0.1.2
-WH 2.0.0
+WH 3.0.0
 whalestrike 0.6.2
 whapi 0.0.2
 WhatIf 1.5-11
@@ -25906,7 +25907,7 @@ zubin 0.1.0
 zucbor 0.1.1
 zucrypt 0.1.1
 zucsv 0.1.1
-zuexact 0.1.0
+zuexact 0.2.0
 zufast 0.1.1
 zufft 0.1.0
 zuhtml 0.1.1
@@ -25917,7 +25918,7 @@ zumime 0.1.0
 zuproto 0.1.1
 zusbml 0.1.0
 zutoml 0.1.0
-zuxml 0.1.0
+zuxml 0.1.1
 zuyaml 0.1.1
 ZVCV 2.1.3
 zyp 0.11-1

@@ -8946,7 +8946,7 @@ GlarmaVarSel 1.0
 glassdoor 0.9.0
 glasso 1.11
 glassoFast 1.0.1
-glasstabs 0.4.1
+glasstabs 0.4.2
 glba 0.2.1
 GLBFP 0.5.2
 glca 1.4.2
@@ -11610,13 +11610,13 @@ lambdastar 0.8.2
 lambdaTS 2.0.0
 lambdr 1.2.5
 LambertW 0.6.9-2
-lame 1.4.2
+lame 1.4.3
 laminr 1.3.2
 lamle 0.3.1
 lamW 2.2.7
 lancor 0.1.3
 land4health 0.3.2
-LandComp 0.0.5
+LandComp 0.0.6
 lande 0.1.0
 landest 1.2
 landform 0.3.0
@@ -15917,7 +15917,7 @@ pangaear 1.1.0
 panglm 1.7.0
 pangoling 1.0.3
 PanJen 1.6
-pannotator 1.1.0
+pannotator 1.1.1
 PANPRSnext 1.2.1
 PantaRhei 0.1.2
 papaja 0.1.5

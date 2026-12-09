@@ -20949,7 +20949,7 @@ SelfControlledCaseSeries 6.1.5
 SelfControlledCohort 2.1.0
 selfingTree 0.2
 seliNDRIx 0.1.2
-selSurv 0.1.1
+selSurv 0.1.2
 sem 3.1-16
 semantic.assets 1.1.0
 semantic.dashboard 0.2.1
@@ -25485,7 +25485,7 @@ whep 0.3.1
 where 1.0.0
 whereami 0.2.0
 whereport 0.1
-whippr 0.1.4
+whippr 1.0.0
 whirl 0.3.3
 whisker 0.4.1
 whisper 0.5.1

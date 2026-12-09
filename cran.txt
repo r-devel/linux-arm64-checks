@@ -627,6 +627,7 @@ anomo 1.3.2
 ANOPA 0.2.3
 anotherSAS7bdat 0.1.1
 ANOVAIREVA 0.1.0
+anovakit 0.1.0
 anovakun 1.1.0
 anovapowersim 1.2.0
 ANOVAShiny 0.1.0
@@ -1217,6 +1218,7 @@ bang 1.0.4
 bangladesh 1.0.0
 bannerCommenter 1.0.0
 banR 0.2.4
+banrepstats 1.1.0
 banter 0.9.81
 banxicoR 0.9.0
 baorista 0.2.1
@@ -5178,6 +5180,7 @@ DiallelAnalysisR 1.0.0
 dialr 0.4.2
 dialrjars 9.0.21
 dials 1.4.5
+dialtone 0.1.0
 diaplt 1.4.0
 diario 0.1.2
 diathor 0.1.5
@@ -5400,6 +5403,7 @@ distrRmetrics 2.8.3
 distrSim 2.8.5
 distrTeach 2.9.2
 distrTEst 2.8.3
+DistrViz 1.0.0
 distspec 0.3.2
 distTails 0.1.2
 disttools 0.1.8
@@ -6995,7 +6999,6 @@ fairadapt 1.0.0
 fairGATE 1.0.0
 fairGNN 0.1.0
 fairlieR 0.1.1
-FAIRmaterials 0.4.2.1
 fairmetrics 1.0.8
 fairml 0.9.1
 fairmodels 1.2.2
@@ -7126,6 +7129,7 @@ fastrc 0.0.2
 FastRCS 0.0.9
 fastrda 0.3.0
 fastreg 0.14.1
+fastrel 1.0.0
 fastrep 0.7
 fastrerandomize 0.3
 FastRet 1.5.2
@@ -7724,6 +7728,7 @@ ForestTools 1.0.3
 foresty 0.2.0
 foretell 0.2.0
 forge 0.2.1
+forgeX 1.0.0
 forgts 0.0.1
 ForIT 2.5.2
 ForLion 0.4.0
@@ -9264,6 +9269,7 @@ gquad 2.1-2
 GRAB 0.2.5
 grabsampling 1.0.0
 GrabSVG 0.0.2
+GradBoostR 0.1.0
 gradeR 2.0.1
 graDiEnt 1.1.0
 gradLasso 0.1.1
@@ -10667,6 +10673,7 @@ ini 0.3.1
 injectoR 0.2.4
 InjurySeverityScore 0.0.0.2
 injurytools 2.0.1
+InkAgro 0.1.0
 inkaR 0.7.0
 INLABMA 0.1-12
 inlabru 2.15.0
@@ -13830,6 +13837,7 @@ monobin 0.2.4
 monobinShiny 0.1.0
 monochromeR 0.3.0
 monoClust 1.2.1
+monocombo 0.1.0
 monographaR 1.3.1
 monolix2rx 0.0.7
 monomvn 1.9-21
@@ -14220,6 +14228,7 @@ multimark 2.1.7
 multimedia 0.2.0
 multimediate 0.1.6
 multimix 1.0-10
+multimod 0.6.0
 MultiModalR 1.0.0
 multimode 1.5
 multiModTest 1.1
@@ -14341,7 +14350,7 @@ mvardlurt 1.1.0
 mvBayes 1.2.3
 MvBinary 1.1
 mvboxcox 0.1.4
-mvbutils 2.12.120
+mvbutils 2.13.9
 mvcauchy 1.1
 mvcor 1.1
 mvctm 1.2
@@ -14564,7 +14573,7 @@ ndl 0.2.18
 NDP 0.1.0
 NDPalette 1.0.0
 ndtv 0.13.4
-NEArender 2.0
+NEArender 2.0.1
 nearfar 1.3
 neat 1.2.4
 neatmaps 2.1.0
@@ -15448,6 +15457,7 @@ opencage 0.3.0
 OpEnCAMeO 0.1.1
 OpEnCAST 0.1.1
 opencesp 0.4.0
+openCHAID 0.2.0
 opencis 0.1.4
 OpenCL 0.2-11
 opencltools 0.8.3
@@ -15754,6 +15764,7 @@ OVtool 1.0.3
 owd 1.0-7
 owdbr 1.0.1.1
 OWEA 0.1.2
+OWEAdesign 0.6.0
 OwenQ 1.0.8
 owidapi 0.1.3
 owidR 1.4.2
@@ -16313,6 +16324,7 @@ persval 1.1.2
 perturbR 0.1.3
 PeruAPIs 0.1.0
 perufaunads004 0.1.0
+peruflora 0.1.0
 peruflorads43 0.2.3
 perumammals 0.0.0.2
 peruocc 0.1.1
@@ -17311,6 +17323,7 @@ ProMetaR 1.0.0
 PROMETHEE 1.1
 promethee123 0.1.0
 PrometheeTools 0.1.0
+promis2eq5d 0.1.0
 promises 1.5.0
 promor 0.2.3
 promote 1.1.1
@@ -18033,7 +18046,7 @@ rafalib 1.0.4
 rafsi 0.0.2
 Rage 1.9.0
 RAGFlowChainR 0.1.7
-ragg 1.5.2
+ragg 1.6.0
 RagGrid 0.2.0
 ragnar 0.4.0
 ragR 0.1.1
@@ -18794,6 +18807,7 @@ regcore 0.1.0
 regcorr 0.1.0
 regda 1.0
 regDIF 1.1.1
+regdisagg 0.1.0
 RegEnRF 2.0.1
 regexSelect 1.0.0
 regextable 0.1.1
@@ -20865,7 +20879,7 @@ see 0.15.0
 seecolor 0.2.0
 SeedCalc 2.0.0
 seedCCA 3.1
-seededlda 1.4.4
+seededlda 1.5.0
 SeedImbibition 0.1.0
 SeedMaker 1.0.0
 seedr 0.3.0
@@ -25401,6 +25415,7 @@ wec 0.4-1
 weed 1.1.2
 wefnexus 1.1.0
 WEGE 0.1.0
+WeGrowHealthR 1.0.1
 wehoop 3.0.0
 WeibullModiAMR 0.1.0
 weibullness 2.26.9
@@ -25757,7 +25772,7 @@ xray 0.2
 xreg2 0.1.4
 xrf 0.3.1
 xRing 0.1.2
-xrnet 1.0.1
+xrnet 1.0.2
 XRSCC 0.2
 xsdm 1.0.2
 XSLmodels 0.5.0

@@ -8652,7 +8652,7 @@ ggformula 2.0.0
 ggfortify 0.4.25
 ggfoundry 0.4.0
 ggfourfold 0.2.0
-ggfun 0.2.2
+ggfun 0.2.3
 ggfx 1.0.3
 gggap 1.0.1
 gggda 0.2.0
@@ -9807,7 +9807,7 @@ HEDA 0.1.5
 heddlr 0.6.0
 hedgehog 0.2
 heemod 1.1.1
-heimdall 1.5.707
+heimdall 1.5.747
 heims 0.4.3
 heiscore 0.1.4
 heiscore.data 0.0.1
@@ -10923,7 +10923,7 @@ irt 0.2.9
 irtawsi 0.4.1
 irtbem2pl 1.0.1
 IRTBEMM 1.0.8
-IRTC 1.1.1
+IRTC 1.1.2
 irtDemo 0.1.5
 IRTest 2.2.0
 irtGUI 0.2
@@ -10936,7 +10936,7 @@ irtrees 1.0.0
 irtreliability 0.1-1
 IRTShiny 1.2
 irtsim 0.2.0
-irw 1.4.0
+irw 1.5.0
 isa2 0.3.6
 ISAR 1.0.5
 isard 0.2.0
@@ -12433,7 +12433,7 @@ maditr 0.8.7
 MADMMplasso 1.0.1
 madness 0.2.9
 MADPop 1.1.7
-madrat 3.37.1
+madrat 3.46.1
 madshapR 2.0.0
 madsim 1.2.1
 MADtests 0.1.1
@@ -18110,7 +18110,7 @@ randomGLM 1.10-1
 randomGODB 1.1
 randomizationInference 1.0.4
 randomizeBE 0.3-6
-randomizeR 3.0.2
+randomizeR 3.0.3
 randomizr 2.0.1
 randomLCA 1.1-5
 randomMachines 0.1.1

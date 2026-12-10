@@ -1037,7 +1037,7 @@ autoFRK 1.4.4
 autogam 0.1.0
 AutoGenAI 0.1.0
 autoGO 1.0.3
-autograph 1.3.0
+autograph 1.3.1
 autoharp 0.4.0
 autohrf 1.1.3
 autoimage 2.2.3
@@ -5492,7 +5492,7 @@ dobson 0.4.1
 doBy 4.7.2
 doc2concrete 0.6.0
 doc2vec 0.2.2
-dockerfiler 1.0.0
+dockerfiler 1.0.3
 DockerParallel 1.0.4
 docket 1.33
 docketscape 0.1.0
@@ -7654,14 +7654,14 @@ FnR 1.1.0
 fntl 0.1.3.2
 FOCI 0.1.3
 FoCo2 0.1.4
-focus 0.1.11
+focus 0.1.12
 focusedMDS 1.3.3
 FocusGroup 0.5.6
 foghorn 1.6.2
 folda 0.2.1
 foldedt 1.0
 folders 0.1.0
-folio 1.5.1
+folio 1.6.0
 fomantic.plus 0.1.0
 fonctionr 0.5.1
 fontawesome 0.5.3
@@ -7688,7 +7688,7 @@ FORD 0.1.2
 FoRDM 1.0.3
 foreach 1.5.2
 ForeCA 0.2.8-1
-forecast 9.0.2
+forecast 9.1.0
 forecastADAPT 0.1.0
 ForecastCombinations 1.1
 forecastdom 0.1.1
@@ -11716,7 +11716,7 @@ lba 2.4.52
 lbaModel 0.2.9.2
 LBBNN 0.1.6
 LBDiscover 0.1.0
-lbfgs 1.2.1.2
+lbfgs 1.2.4
 lbfgsb3c 2026-3.5
 LBI 0.2.5
 lbm 0.9.0.2
@@ -11910,7 +11910,7 @@ libstable4u 1.0.5
 LIC 0.0.2
 licoread 0.3.0
 lidaRtRee 4.0.9
-lidR 4.3.3
+lidR 4.3.4
 lievens 0.0.1
 lifecontingencies 1.6.4
 lifecourse 2.0
@@ -14947,7 +14947,7 @@ NNMIS 1.0.1
 NNMoMo 0.1.0
 NNPreg 0.1.0
 nnR 0.2.0
-NNS 14.2
+NNS 14.3
 nnsolve 0.0.2
 nnspat 0.1.2
 nnt 0.1.4
@@ -18342,7 +18342,7 @@ Rcan 1.3.93
 Rcapture 1.4-4
 RCarb 0.1.8
 rcarbon 1.5.2
-rcartocolor 2.1.2
+rcartocolor 2.2.0
 Rcatch22 0.2.5
 rcatfish 1.0.5
 RCaucTile 1.0.4
@@ -18967,7 +18967,7 @@ representr 0.1.6
 represtools 0.1.3
 reprex 2.1.1
 reproducer 0.7.0
-reproducible 3.2.1
+reproducible 3.3.0
 reproducibleRchunks 1.2.2
 reproducr 0.2.0
 reproj 0.8.0
@@ -21489,7 +21489,7 @@ simctest 2.6.1
 simDAG 1.1.0
 simdata 0.4.1
 simdd 1.1-2
-SimDesign 2.28
+SimDesign 2.29
 SimDissolution 0.1.0
 simdistr 1.0.1
 simDNAmixtures 1.1.2

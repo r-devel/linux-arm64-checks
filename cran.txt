@@ -20362,7 +20362,7 @@ RYandexTranslate 1.0
 rym 1.1.2
 rYoutheria 1.0.3
 rytstat 0.3.2
-rYWAASB 0.4.2
+rYWAASB 0.4.3
 rzentra 0.1.0
 rzig 1.0.0
 rzmq 0.9.16

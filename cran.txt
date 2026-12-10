@@ -3315,7 +3315,7 @@ clinpubr 1.4.4
 ClinSigMeasures 1.3
 clinspacy 1.0.2
 clintools 0.9.10.1
-clinTrialData 0.1.3
+clinTrialData 0.1.4
 ClinTrialPredict 0.0.4
 clintrialx 0.1.1
 clinUtils 0.2.2
@@ -9585,7 +9585,7 @@ GWpcor 0.1.8
 gwpcormapper 0.1.3
 GWPR.light 1.0.0
 gWQS 3.0.5
-gwrf 0.1.1
+gwrf 0.2.1
 GWRLASSO 0.1.0
 GWRM 2.1.0.4
 gwrpvr 1.0
@@ -11805,7 +11805,7 @@ LearnNonparam 1.3.0
 LearnPCA 0.3.4
 learnPopGen 1.0.4
 learnr 0.11.6
-learnr2 0.1.3
+learnr2 0.2.0
 learnrbook 2.0.1
 LearnSL 1.0.0
 LearnVizLMM 1.0.0
@@ -13000,7 +13000,7 @@ MEMWAS 0.9.5
 MendelianRandomization 0.10.0
 menstrualcycleR 1.1.1
 meow 1.0.0
-Mercator 1.1.8
+Mercator 1.1.9
 merDeriv 0.2-6
 mergedblocks 1.1.1
 mergeGridR 0.2.0
@@ -17509,7 +17509,7 @@ PsyMetricTools 1.2.4
 PsyML 2.4.2
 psyntur 0.1.1
 psyphy 0.3
-PsyToolkit 1.1.6
+PsyToolkit 1.1.7
 psyverse 0.2.6
 ptable 1.0.0
 PTAk 2.0.0
@@ -23162,7 +23162,7 @@ SVEMnet 4.0.0
 svenssonm 0.1.0
 SVG 1.0.0
 svgedit 1.0.0
-svglite 2.2.2
+svglite 2.3.0
 svgPanZoom 0.3.4
 svgtools 1.1.3
 svGUI 1.0.2
@@ -25702,7 +25702,7 @@ xbioclim 1.0.3
 Xcertainty 1.0.1
 xdcclarge 0.1.0
 XDNUTS 1.6.5
-xdvir 0.2-0
+xdvir 0.3-0
 xefun 0.1.5
 xega 0.9.1.0
 xegaBNF 1.0.0.5

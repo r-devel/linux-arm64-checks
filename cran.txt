@@ -5243,7 +5243,7 @@ diffusion 0.4.0
 diffusionMap 1.2.0
 diffval 1.2.0
 diffviewer 0.1.2
-diffwrap 0.6-3
+diffwrap 0.6-4
 DiffXTables 0.1.3
 DIFlasso 1.0-5
 DIFM 1.0.1
@@ -13073,7 +13073,7 @@ metaHelper 1.0.1
 metaheuristicOpt 2.0.0
 MetaHunt 0.1.0
 metainc 0.2-1
-metainsight 7.1.0
+metainsight 7.2.0
 MetaIntegration 0.1.2
 metajam 0.3.2
 metalabr 1.0.0
@@ -13445,7 +13445,7 @@ missoNet 1.5.1
 misspi 0.1.1
 Missplot 0.1.0
 missPLS 0.2.1
-missr 2.3.0
+missr 2.3.1
 missRanger 2.6.1
 missSBM 1.2.1
 mistr 0.0.6
@@ -17293,7 +17293,7 @@ profExtrema 0.2.2
 proffer 0.2.2
 profile 1.0.4
 profileCI 1.1.1
-ProfileGLMM 1.2.0
+ProfileGLMM 1.2.1
 ProfileLadder 0.2.2
 ProfileLikelihood 1.3
 profileModel 0.6.2
@@ -25009,7 +25009,7 @@ vcov 0.0.1
 vcPB 1.1.1
 vcr 2.1.0
 vcrpart 1.0-7
-vctrs 0.7.3
+vctrs 0.7.4
 vctsfr 0.1.1
 vcvComp 1.0.3
 VDAP 2.0.0
@@ -25109,7 +25109,7 @@ vigicaen 2.1.0
 VIGoR 1.1.5
 viking 1.0.2
 villager 2.0.0
-VIM 7.3.1
+VIM 7.5.1
 VIMean 0.1.0
 vimixr 0.1.3
 vimp 2.3.6

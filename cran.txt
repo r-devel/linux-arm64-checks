@@ -9465,7 +9465,7 @@ GSD 1.0.0
 GSDA 1.0
 gsDesign 4.0.0
 gsDesign2 1.2.0
-gsDesignNB 0.4.0
+gsDesignNB 1.0.0
 gsDesignTune 0.1.0
 GSE 4.2-4
 gsearly 1.1.1
@@ -15626,7 +15626,7 @@ ordDisp 2.1.2
 orderanalyzer 1.0.1
 ordered 0.2.2
 ordering 0.7.0
-orderly 2.0.3
+orderly 2.0.5
 orders 0.1.8
 orderstats 0.1.0
 OrdFacReg 1.0.8

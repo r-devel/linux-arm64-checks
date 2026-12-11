@@ -177,7 +177,7 @@ adaptsmoFMRI 1.2
 adaptTest 1.2
 adaR 0.4.0
 adarvmapsr 0.1.20
-adas.utils 1.5.0
+adas.utils 1.5.1
 AdaSampling 1.3
 adbcdrivermanager 0.25.0
 adbcpostgresql 0.25.0
@@ -4111,7 +4111,7 @@ CovCorTest 1.2.0
 coveffectsplot 1.0.7
 covequal 0.1.0
 COveR 1.1.1
-coveR2 1.1.0
+coveR2 1.2.0
 covercorr 1.1.0
 CovEsts 1.1.0
 covfefe 1.0.0
@@ -9099,7 +9099,7 @@ gmresls 0.2.3
 gms 0.31.2
 GMSE 1.0.0.2
 GMSimpute 0.0.1.0
-gmsp 1.1.1
+gmsp 1.2.0
 gmt 2.0.3
 gmtFD 0.1.0
 GMTM 0.3.0
@@ -19311,7 +19311,7 @@ rintrojs 0.3.4
 rio 1.3.1
 rioja 1.0-7
 rioplot 1.1.2
-riot 1.2.0
+riot 1.2.2
 rip.opencv 0.3-1
 ripc 1.0.0
 ripserr 1.0.0
@@ -19372,7 +19372,7 @@ rjd3bench 3.2.0
 rjd3bridge 0.1.0
 rjd3filters 2.4.0
 rjd3highfreq 3.0.1
-rjd3jars 0.0.6
+rjd3jars 0.0.7
 rjd3production 1.2.0
 rjd3providers 3.9.0
 rjd3qr 0.4.2
@@ -24430,7 +24430,7 @@ tsallisqexp 0.9-5
 TSANN 0.1.0
 tsapp 1.0.4
 tsaux 1.0.2
-tsbox 0.4.2
+tsbox 0.4.3
 tsBSS 1.0.1
 TSCI 3.0.5
 tscopula 0.3.9

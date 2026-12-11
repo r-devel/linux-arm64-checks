@@ -8131,6 +8131,7 @@ gap.datasets 0.0.6
 GapAnalysis 2.1.1
 GAparsimony 0.9.5
 gapclosing 1.0.3
+gapfill 0.9.6-2
 gapmap 1.0.0
 gapminder 1.0.1
 GAPR 0.1.5
@@ -11479,6 +11480,7 @@ KOLaide 0.0.1
 kollaR 1.1.4
 koma 0.4.0
 komaletter 0.5.1
+komparedf 0.1.0
 konfound 1.0.3
 KONPsurv 1.0.4
 koopman.dmd 0.2.2
@@ -12958,6 +12960,7 @@ mediaPlanR 2.0.0
 mediateP 0.2.0
 mediation 4.5.1
 mediationsens 0.0.3
+mediawall 0.1.0
 medicalcoder 0.10.0
 medicaldata 0.2.0
 medicare 0.3.0
@@ -14133,6 +14136,7 @@ MTE 1.2.1
 MTest 1.0.4
 mtgjsonsdk 0.1.0
 mthapower 0.1.1
+MTIT 1.0.0
 mtlgmm 0.1.0
 MTLR 0.2.2
 MTLRF 1.0.0
@@ -15434,6 +15438,7 @@ ons 0.1.5
 onsr 1.0.2
 onsvplot 0.3.2
 onsvtables 0.1.0
+ontlr 1.1.0
 ontoFAST 1.0.0
 ontologyIndex 2.12
 ontologyPlot 1.7
@@ -22330,6 +22335,7 @@ spider 1.5.3
 spiderbar 0.2.5
 spidR 1.0.2
 spifa 0.1.0
+spikedGLHT 0.1.0
 spikes 1.1
 spikeslab 1.1.6
 spikeSlabGAM 1.1-21

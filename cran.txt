@@ -3005,6 +3005,7 @@ ChauBoxplot 1.0.0
 chcd 0.1.1
 cheapr 1.5.2
 cheatsheet 0.1.2
+chebpol 3.0.0
 checkarg 0.1.0
 checkCLI 1.0
 CheckDigit 1.0.0
@@ -9739,7 +9740,7 @@ hdf5r 1.3.16
 hdf5r.Extra 0.1.0
 hdflex 0.3.2
 hdfqlr 0.6-2
-hdftsa 1.1
+hdftsa 1.2
 HDGLM 0.1
 hdImpute 0.2.1
 HDInterval 0.2.4
@@ -10551,7 +10552,7 @@ imply 0.2.0
 implyr 0.5.0
 import 1.3.4
 ImportanceIndice 0.0.2
-important 0.2.1
+important 0.2.2
 ImportExport 1.3.1
 importinegi 1.2.1
 impower133 1.0.0
@@ -12945,7 +12946,7 @@ mecor 1.0.0
 mecoturn 0.3.1
 mectx 1.1.1
 MedDietCalc 0.1.1
-meddra.read 0.0.1
+meddra.read 0.1.0
 mederrRank 0.1.0
 MEDesigns 1.0.1
 medExtractR 0.4.1
@@ -17787,7 +17788,7 @@ qrnn 2.1.1
 qryflow 0.4.0
 qs2 0.5.0
 QSARdata 1.3
-qshap 3.0.0
+qshap 3.1.0
 qsimulatR 1.1.1
 qslice 0.4.0
 qsplines 1.0.1
@@ -19880,8 +19881,8 @@ rPAex 1.0.5
 rpaleoclim 1.1.0
 rPandas 0.1.4
 rpanel 1.1-6.4
-rpanelauto 1.0.0
-rpanelrev 1.0.0
+rpanelauto 1.1.0
+rpanelrev 1.1.0
 rPanglaoDB 0.2.1
 Rparadox 0.3.1
 rpart 4.1.27

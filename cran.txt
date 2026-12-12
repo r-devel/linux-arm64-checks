@@ -1375,7 +1375,7 @@ BayesianPower 0.2.3
 BayesianQDM 1.1.0
 BayesianReasoning 0.4.3
 bayesiansurpriser 0.1.0
-BayesianTools 0.1.9
+BayesianTools 0.2.0
 Bayesiantreg 1.0.1
 BayesianTrial 0.1.0
 bayesianVARs 0.1.8
@@ -4652,7 +4652,7 @@ data.table.threads 1.0.1
 data.tree 1.2.0
 data.validator 0.2.1
 data360r 1.0.9
-data4health 0.1.1
+data4health 0.1.2
 DataAudit 0.1.0
 DatabaseConnector 8.0.0
 DatabaseConnectorJars 1.1.0
@@ -6129,7 +6129,7 @@ edgebundleR 0.1.4
 edgeCorr 1.0
 edgedata 0.2.0
 edgemodelr 0.7.0
-EDI 1.0.2
+EDI 1.0.5
 edibble 1.1.1
 ediblecity 0.2.2
 edina 0.1.2
@@ -10153,6 +10153,7 @@ HTSeedGLM 0.1.0
 htsr 2.1.7
 HTT 0.1.2
 httk 3.0.1
+httkexamples 0.0.3
 httpcache 1.2.0
 httpcode 0.3.0
 httpgd 2.1.4
@@ -12820,7 +12821,7 @@ MBMethPred 0.1.4.4
 mbmixture 0.8
 MBNMAdose 0.5.1
 MBNMAtime 0.2.6
-mboost 2.9-14
+mboost 2.9-15
 mbr 0.0.1
 mbrdr 1.1.1
 mbreaks 1.0.1
@@ -13366,7 +13367,7 @@ MIGEE 0.1.0
 migest 2.0.6
 mighty.component 0.2.0
 mighty.metadata 0.2.1
-migraph 1.7.2
+migraph 2.0.0
 migrate 0.5.1
 migration.indices 0.3.1
 MigrationDetectR 0.1.1
@@ -14618,7 +14619,7 @@ nctools 0.2.0
 NCutYX 0.1.0
 ncvreg 3.16.0
 nda 0.3.0
-ndi 0.2.2
+ndi 0.2.3
 ndjson 0.9.1
 ndl 0.2.18
 NDP 0.1.0
@@ -14811,7 +14812,7 @@ nfldoinkeR 0.1.0
 nflfastR 6.0.0
 nflplotR 1.7.2
 nflreadr 1.5.1
-nflseedR 2.0.2
+nflseedR 2.1.0
 NFLSimulatoR 0.4.0
 nflverse 1.0.3
 nftbart 2.3
@@ -16083,7 +16084,7 @@ pathviewr 1.1.8
 PathwaySpace 1.5.3
 PathwayVote 0.1.3
 PatientGenerator 0.2.5
-PatientLevelPrediction 6.7.1
+PatientLevelPrediction 6.8.0
 PatientProfiles 1.6.1
 patientProfilesVis 2.0.10
 patrick 0.3.1
@@ -17682,6 +17683,7 @@ pxweb 0.19.2
 PxWebApiData 2.0.0
 pycno 1.4.1
 pycnogrid 0.2.0
+pye 0.1.1
 pyinit 1.1.5
 pylintR 0.1.0
 pyMTurkR 1.1.6
@@ -22056,7 +22058,7 @@ someMTP 1.4.1.1
 SOMEnv 1.1.2
 somhca 0.4.0
 SOMMD 0.1.2
-sommer 4.5.27
+sommer 4.5.32
 SOMnmR 0.3.0
 sonar 1.0.2
 sondage 0.15.0

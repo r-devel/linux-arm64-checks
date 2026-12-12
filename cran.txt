@@ -194,6 +194,7 @@ addinsOutline 0.1.6
 additive 1.0.1
 additivityTests 1.1-4.2
 AddiVortes 1.0.4
+addr 2.1.0
 addreg 3.0
 ADDT 2.0
 ade4 1.7-24
@@ -286,6 +287,7 @@ AEDForecasting 0.20.0
 aedl 0.1.0
 aedseo 1.2.0
 AEenrich 1.1.1
+aeflab 0.1.0
 aelab 1.2.0
 aemo 0.4.3
 AEP 0.1.4
@@ -715,6 +717,7 @@ Apoderoides 3.0.2
 apollo 0.3.9
 apor 0.1.1
 appac 4.0.3
+appauth 0.10.0
 appeears 1.2
 APPEstimation 0.1.1
 appkitr 2.0.0.5
@@ -907,6 +910,7 @@ askgpt 0.1.3
 askpass 1.2.1
 asleep 0.4.0
 aslib 0.1.3
+ASLncR 0.1.1
 asm 0.2.4
 ASMap 1.1-0
 ASMbook 1.0.2
@@ -2482,6 +2486,7 @@ CADF 0.1
 CADFtest 0.3-3
 caesar 1.1.0
 CAESAR.Suite 0.3.0
+CAfA 0.5
 cafast 0.1.1
 caffsim 0.2.2
 CAFT 0.1.0
@@ -3316,6 +3321,7 @@ clinify 0.4.1
 clinmon 0.6.0
 clinPK 0.13.0
 clinpubr 1.4.4
+clinRval 0.1.2
 ClinSigMeasures 1.3
 clinspacy 1.0.2
 clintools 0.9.10.1
@@ -3487,6 +3493,7 @@ CNID 2.1.1
 CNLTreg 0.1-3
 CNLTtsa 0.1-2
 cnmap 0.1.2
+cnmarket 0.3.0
 cNORM 3.7.0
 CNprep 2.2
 CNPS 1.0.0
@@ -3581,6 +3588,7 @@ CohortConstructor 0.6.3
 CohortContrast 1.0.0
 CohortCosts 0.6.1
 CohortGenerator 1.1.1
+CohortHonestDiD 1.1.1
 CohortIncidence 4.2.0
 CohortMethod 6.0.3
 cohorts 1.3.0
@@ -4280,6 +4288,7 @@ crmn 0.0.22
 crmPack 2.3.0
 crmReg 1.0.4
 crochet 2.3.0
+croissant 0.0.1
 cromwellDashboard 0.5.1
 Cronbach 0.4
 crone 0.1.1
@@ -5648,8 +5657,10 @@ drc 4.0-0
 drcarlate 1.2.0
 DRclass 0.1.0
 drclust 0.1.1
+drcmd 0.1.0
 drcSeedGerm 1.0.1
 drcte 1.0.65
+drcTMB 0.1.0
 DrData 0.2.0
 DRDID 1.4.1
 DrDimont 0.1.7
@@ -6795,6 +6806,7 @@ exactGMH 0.1.0
 exactLTRE 0.1.2
 ExactMed 0.3.0
 ExactMultinom 0.1.3
+exactr 0.1.2
 exactRankTests 0.8-37
 ExactVaRTest 0.2.0
 exametrika 2.3.1
@@ -6941,7 +6953,7 @@ ezrsurvey 0.7.1
 ezTrack 0.1.1
 EZtune 3.1.1
 f1dataR 2.0.1
-f1pits 1.4.0
+f1pits 1.4.1
 F2Adonis2 0.1.1
 FaaSr 2.0.0
 fabCI 0.3
@@ -8122,6 +8134,7 @@ GammaFrailtySPC 0.1.0
 gammaFuncModel 6.0
 GammaGammaCov 0.1.0
 Gammareg 3.0.1
+gamME 0.1.0
 gammi 0.2
 gammSlice 2.0-2
 gamRR 0.7.0
@@ -9676,6 +9689,7 @@ harf 0.1.0
 harmonicmeanp 3.0.1
 harmonizer 0.3.2
 harmony 2.0.5
+harmonydata 0.3.3
 harness 0.2.0
 HARplus 1.2.0
 HARr 1.1.0
@@ -9940,6 +9954,7 @@ highriskzone 1.4.9
 highs 1.15.1-2
 hightR 0.3.0
 highTtest 1.4
+highway 1.4.0-1
 higrad 0.1.0
 hilbertSimilarity 0.4.4
 hildareadR 0.2.0
@@ -10539,6 +10554,7 @@ immunaut 1.0.3
 immundata 0.2.0
 ImmuneSigR 0.1.1
 immunogenetr 1.5.0
+immunread 0.1.0
 Immutables 1.2.0
 Imneuron 0.1.0
 ImNN 0.1.0
@@ -10593,6 +10609,7 @@ imv 0.3
 ImVol 0.1.0
 IMW 1.1
 inaparc 1.2.1
+INARGPcens 0.1.0
 inatpick 0.2.2
 inbreedR 0.3.3
 inca 0.1.0
@@ -11059,8 +11076,9 @@ itsmr 1.11
 iucnr 0.0.0.1
 iv.sensemakr 0.1.0
 ivaBSS 1.0.0
-ivcheck 0.1.2
+ivcheck 0.1.3
 IVCor 0.1.0
+ivcrtest 0.2.2
 ivd 1.0.0
 ivdesc 1.1.2
 ivDiag 1.0.9
@@ -11632,6 +11650,7 @@ LambertW 0.6.9-2
 lame 1.4.4
 laminr 1.3.2
 lamle 0.3.1
+LaMPDGP 0.1.0
 lamW 2.2.7
 lancor 0.1.3
 land4health 0.3.2
@@ -13581,7 +13600,7 @@ MLCM 0.4.4
 MLDataR 1.0.1
 mldr.datasets 0.4.2
 MLDS 0.5.1
-MLE 2.0
+MLE 2.1
 mlearning 1.2.1
 MLEce 2.1.0
 MLEcens 0.1-7.1
@@ -15079,7 +15098,7 @@ novelforestSG 2.1.0
 novelqualcodes 0.13.5
 NoviceDeveloperResources 1.3.0
 NoviceDeveloperResources2 1.2
-nowcast 0.1.0
+nowcast 0.1.1
 nowcaster 1.0.1
 nowcastr 0.2.1
 noweb 1.1-4
@@ -15118,6 +15137,7 @@ NPHMC 2.4.2
 nphPower 1.1.0
 nphRCT 0.1.1
 npi 0.3.1
+npistat 0.2.0
 NPIstats 0.1.0
 npiv 0.1.3
 nplplot 4.7
@@ -16786,6 +16806,7 @@ plyr 1.8.9
 pm3 0.2.0
 PMA 1.2-4
 pmartR 2.5.2
+pmbfa 0.1.9
 pmc 1.0.6
 pmcalibration 0.2.0
 pmclust 0.2-1
@@ -18308,6 +18329,7 @@ rBahadur 1.1.0
 RBaM 1.1.2
 RBaseX 1.1.2
 rBayesianOptimization 1.2.2
+RBBayes 1.0.0
 rbbnp 1.1.0
 RBBR 0.1.0
 rbc 0.1.1
@@ -20789,6 +20811,7 @@ scPloidy 0.6.2
 scplot 0.7.0
 scpoisson 0.0.2
 scpropreg 1.2
+SCPRT 0.1.0
 SCpubr 3.0.1
 scqe 1.0.0
 scquantum 1.0.0
@@ -20993,6 +21016,7 @@ SemanticDistance 0.1.1
 semanticfa 0.5.1
 semaphore 1.2.0
 semboottools 0.1.2.1
+semCTA 0.1.0
 SEMdeep 1.1.1
 semdrw 0.1.0
 semds 0.9-7
@@ -21009,6 +21033,7 @@ SemiCompRisks 3.4
 semicontMANOVA 0.2-1
 SEMID 0.5.1
 semidist 0.1.0
+SeMiLLa 2.12.6
 SemiMarkov 1.4.6
 seminr 2.6.0
 seminrExtras 1.0.4
@@ -21746,6 +21771,7 @@ slanter 0.2-0
 slap 2024.4.1
 slash 0.2.0
 slasso 1.0.1
+slate 0.1.2
 slca 1.4.3
 SLCARE 1.2.0
 slcm 0.1.1
@@ -22199,6 +22225,7 @@ spatialising 1.0.0
 SpatialKDE 0.8.2
 spatialkit 3.0.0
 SpatialML 1.8.2
+spatialmllab 0.1.0
 SpatialNP 1.1-6
 SpatialPack 0.4-1
 SpatialPOP 0.1.0
@@ -22528,6 +22555,7 @@ SRMERS 0.1.1
 sRNAGenetic 0.1.0
 srpi 0.1.0
 srppp 2.0.3
+sRQA 0.4.0
 srr 1.1.0
 SRS 0.2.3
 srsbench 0.1
@@ -24753,6 +24781,7 @@ uncertR 0.1.4
 uncmbb 0.2.2
 uncorbets 0.1.2
 UNCOVER 1.1.0
+uncovr 0.1.0
 underdisp 0.2.1
 undidR 3.0.3
 undomanager 0.2.0
@@ -24849,6 +24878,7 @@ uptasticsearch 1.1.0
 uptimeRobot 1.0.0
 uqsa 0.8.5
 ura 1.0.1
+urbanmorph 0.1.0
 urbin 0.1-18
 urbstatdata 0.1.0
 urca 1.3-4

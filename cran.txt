@@ -6263,7 +6263,7 @@ elect 1.2.1
 ElectDecomp 0.0.1-8
 electedBR 0.1.0
 elections 1.0.1
-electionsBR 0.5.0
+electionsBR 0.6.0
 electivity 1.0.2
 electoral 0.1.4
 electsys21 0.1.0
@@ -7035,7 +7035,7 @@ fakir 1.0.0
 fakmct 0.1.0
 falcon 0.2
 falconx 0.2
-falsifyr 1.0.0
+falsifyr 1.1.0
 fam.recrisk 0.1
 FAMetA 0.1.7
 FamEvent 3.3
@@ -17783,7 +17783,7 @@ qMRI 1.2.8
 qmrparser 0.1.6
 qmvs 0.2.2
 qoi 0.1.0
-qol 1.3.6
+qol 1.3.7
 QoLMiss 0.1.0
 qountstat 0.2.0
 qpcR 1.4-2

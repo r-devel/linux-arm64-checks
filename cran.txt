@@ -5901,7 +5901,7 @@ dyngen 1.1.1
 dynlm 0.3-6
 dynmix 2.2
 DynMSR 0.1.2
-DynNom 5.1
+DynNom 6.0
 dynparam 1.0.2
 dynr 0.1.16-114
 dynRB 0.19
@@ -13939,7 +13939,7 @@ mort 0.0.1
 mortAAR 1.1.8
 MortalityGaps 1.0.7
 MortalityLaws 3.0.0
-MortalityTables 2.0.5
+MortalityTables 2.0.6
 mortar 0.4.0
 MortCast 2.8-0
 mortSOA 0.1.0
@@ -23277,7 +23277,7 @@ swamp 1.5.1
 swaprinc 1.0.1
 swaRm 0.6.0
 swaRmverse 0.1.1
-swash 3.1.0
+swash 3.1.1
 swatches 0.5.0
 swcEcon 0.1.0
 swCRTdesign 4.2
@@ -23474,7 +23474,7 @@ tardis 0.1.5
 targeted 0.9.0
 targets 1.12.1
 Tariff 1.0.5
-tarpolyglot 0.3.0
+tarpolyglot 0.3.1
 taruwind 0.1.1
 TAShiny 0.1.0
 tashu 0.1.1

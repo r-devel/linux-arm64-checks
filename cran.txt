@@ -24756,7 +24756,7 @@ unifiedml 0.3.0
 unifir 0.2.4
 uniformly 0.5.0
 unifyR 1.0.0
-unigd 0.2.0
+unigd 1.0.0
 UniIS 0.1.0
 unikn 1.1.0
 uniLasso 2.11
@@ -25124,7 +25124,7 @@ viewscape 3.0.0
 vigicaen 2.1.0
 VIGoR 1.1.5
 viking 1.0.2
-villager 2.0.0
+villager 2.1.0
 VIM 7.5.1
 VIMean 0.1.0
 vimixr 0.1.3

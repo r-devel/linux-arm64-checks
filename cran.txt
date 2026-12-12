@@ -6392,7 +6392,7 @@ enhancedTtest 0.1.0
 enhancer 1.1.2
 ENMeval 2.0.6
 enmpa 0.2.6
-enmSdmX 1.2.12
+enmSdmX 1.2.14
 ENMTools 1.1.5
 enpls 6.1.1
 enrichedrf 0.1.0
@@ -25246,7 +25246,7 @@ vov 0.1.2
 vowels 1.2-3
 VOWR 0.1.0
 VoxR 1.0.0
-vpc 1.2.4
+vpc 1.3.11
 VPdtw 2.2.1
 vprint 1.5
 vrnmf 1.0.2

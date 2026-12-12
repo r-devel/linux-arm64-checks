@@ -5463,7 +5463,7 @@ dlim 0.2.1
 DLL 1.0.0
 dlm 1.1-6.1
 DLMRMV 1.0.0
-DLMtool 6.0.7
+DLMtool 7.0.0
 dlmtree 1.2.1
 dlmwwbe 0.1.0
 dlnm 2.4.10
@@ -5735,7 +5735,7 @@ dsdp 0.1.3
 DSDRM 0.1.3
 dsem 3.0.0
 dsFedAte 0.1.0
-dsFedAteClient 0.1.2
+dsFedAteClient 0.1.3
 DSFM 1.0.1
 dsge 1.2.0
 DSGEr 1.3.1
@@ -6405,7 +6405,7 @@ EngrEcon 1.0.0
 engression 0.1.6
 EngrExpt 0.1-8
 enhancedTtest 0.1.0
-enhancer 1.1.2
+enhancer 1.1.3
 ENMeval 2.0.6
 enmpa 0.2.6
 enmSdmX 1.2.14
@@ -16538,7 +16538,7 @@ phyloraster 2.3.0
 phyloregion 2.1.0
 phylorug 0.2.0
 phylosamp 1.0.1
-phylosem 1.1.4
+phylosem 2.0.0
 phyloseqGraphTest 0.1.1
 phylosignal 1.3.1
 phylosignalDB 0.4.2
@@ -23180,7 +23180,7 @@ surviveR 1.0.0
 survivoR 2.3.12
 survkl 1.0.2
 survlab 0.2.0
-survlearning 0.3.5
+survlearning 0.3.8
 SurvLong 1.5
 SurvMA 1.6.8
 SurvMetrics 0.5.2

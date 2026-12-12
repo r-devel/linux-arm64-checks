@@ -1967,6 +1967,7 @@ bkmrhat 1.1.7
 BKMutate 0.1.0
 BKP 0.3.1
 BKPC 1.0.2
+BKPTR 0.1.0
 BKQualit 0.1.1
 BKT 0.1.2
 BKTR 0.2.0
@@ -2456,6 +2457,7 @@ bysykkel 0.3.1
 bytescircle 1.1.2
 bzinb 1.0.8
 c060 0.5-0
+c14 0.2.0
 C19dNUTS 1.0.1
 c212 1.0.1
 c2c 0.1.0
@@ -4788,6 +4790,7 @@ dbscan 1.3.0
 dbSpatial 0.1.4
 dbstats 2.0.3
 DBTC 0.1.0
+dbVisuals 0.1.0
 dbw 1.1.4
 dbWebForms 0.1.0
 dbx 0.4.0
@@ -5291,6 +5294,7 @@ directAgeStd 0.0.2
 DirectedClustering 1.0.0
 DirectEffects 0.3
 Directional 8.1
+Directionalkernel 1.0
 directlabels 2026.8.27
 directPA 1.5.1
 DirectStandardisation 1.3
@@ -6646,6 +6650,7 @@ estats 1.1
 estbanr 0.1.1
 EstCRM 1.6
 EstemPMM 0.5.0
+esteva 0.6.0
 EstHTSeed 0.1.0
 estimability 2.0.0
 EstimateBreed 1.0.2
@@ -6682,6 +6687,7 @@ ETRep 1.2.1
 etrm 1.0.1
 etrunct 0.1
 etsi 1.0
+etvar 0.1.0
 etwfe 0.6.2
 euaiact 0.1.1
 EuclideanSD 0.1.0
@@ -7638,6 +7644,7 @@ fmpcloudr 0.1.7
 FMradio 1.1.3
 fmri 1.9.12.1
 fmriAR 0.3.2
+fmridesign 0.7.0
 fmrihrf 0.5.0
 fmriqa 0.5.0
 fMRIscrub 0.15.0
@@ -7739,6 +7746,7 @@ forgts 0.0.1
 ForIT 2.5.2
 ForLion 0.4.0
 form.model 0.7.0
+form.references 0.4.0
 formatBibtex 0.1.1
 formatdown 0.2.0
 formatR 1.14
@@ -8196,6 +8204,7 @@ gbutils 0.5.1
 GCalignR 1.0.7
 gCat 0.2
 gcbd 0.2.7
+gcbiplot 0.3.0
 GCCfactor 1.2.1
 GCD 4.0.7
 gcdnet 1.0.6
@@ -8338,7 +8347,7 @@ GenericML 0.2.3
 generics 0.1.4
 GeneScape 1.0
 GeneScoreR 0.2.0
-geneset 0.2.8
+geneset 1.0.0
 GenEst 1.4.9
 genesysr 2.2.0
 genetic.algo.optimizeR 0.3.3
@@ -8952,6 +8961,7 @@ glassdoor 0.9.0
 glasso 1.11
 glassoFast 1.0.1
 glasstabs 0.4.2
+glazelite 0.1.2
 glba 0.2.1
 GLBFP 0.5.2
 glca 1.4.2
@@ -9695,7 +9705,6 @@ hazer 1.1.1
 hbal 1.3.0
 hbamr 2.4.7
 hBayesDM 2.0.1
-hbbr 1.1.2
 hbim 1.1.2
 hbmem 0.3-4
 hbsae 1.2
@@ -11539,6 +11548,7 @@ ktsolve 1.4
 ktweedie 1.0.3
 kuenm2 0.1.4
 kuiper.2samp 1.0
+kultarr 2.0.0
 kumquat 1.1.0
 Kurt 1.1
 kutils 1.73
@@ -11658,6 +11668,7 @@ lareshiny 0.0.3
 LARF 1.5
 largecardinals 0.1.0
 Largevars 1.0.3
+laridae 0.1.0
 LARisk 1.0.0
 lars 1.3
 lasars 0.2.1
@@ -12021,6 +12032,7 @@ lipidmapsR 1.0.4
 LipidMS 3.1.3
 lipidomeR 0.1.2
 LipidomicsR 0.3.6
+LipidRT 0.1.0
 LipinskiFilters 1.0.1
 liqueueR 0.0.5
 lisa 0.1.2
@@ -12278,6 +12290,7 @@ lowmemtkmeans 0.1.4
 lowpassFilter 1.0-2
 LowRankQP 1.0.6
 lpacf 1.0.2
+LPAKSVR 0.1.0
 lpanda 0.2.1
 LPBkg 1.2
 lpc 1.0.2.1
@@ -13527,6 +13540,7 @@ mixSSG 2.1.1
 MixStable 0.1.0
 mixtime 0.5.2
 mixtools 2.0.0.1
+mixtopsis 0.0.1
 mixtox 1.5.0
 mixtree 0.0.1
 mixtur 1.2.3
@@ -14732,6 +14746,7 @@ neurobase 1.34.0
 neuroblastoma 2023.9.3
 NeuroDataSets 0.3.1
 NeuroDecodeR 0.2.0
+neurogam 0.1.1
 neurohcp 0.12.0
 neuroim 0.0.6
 neuroim2 0.19.2
@@ -14773,6 +14788,7 @@ nFactors 2.4.1.2
 nfcore.utils 0.0.4
 nfer 1.1.3
 nfl4th 1.0.7
+nfldoinkeR 0.1.0
 nflfastR 6.0.0
 nflplotR 1.7.2
 nflreadr 1.5.1
@@ -14958,7 +14974,7 @@ NNMIS 1.0.1
 NNMoMo 0.1.0
 NNPreg 0.1.0
 nnR 0.2.0
-NNS 14.3
+NNS 14.3.1
 nnsolve 0.0.2
 nnspat 0.1.2
 nnt 0.1.4
@@ -18481,7 +18497,7 @@ RcppBessel 1.0.1
 RcppBigIntAlgos 1.1.1
 RcppBlaze 1.0.2
 RcppCCTZ 0.2.14
-RcppCGAL 6.2.1.1
+RcppCGAL 6.2.1.2
 RcppClassic 0.9.14
 RcppClassicExamples 0.1.5
 RcppCNPy 0.2.15
@@ -19569,6 +19585,7 @@ RMVL 1.1.0.4
 rMVP 1.4.6
 rmweather 0.2.63
 RMX 0.1-7
+Rmxdat 0.1.1
 RMySQL 0.11.3
 rmzqc 0.7.0
 rnaCrosslinkOO 0.1.4
@@ -20222,6 +20239,7 @@ rtiktoken 0.11.0.3
 Rtinycc 0.1.16
 rtip 1.1.1
 rtist 1.0.0
+rtists 0.1.0
 rtk 0.2.7
 RTL 1.3.9
 RTLknitr 1.1.1
@@ -20295,6 +20313,7 @@ Runuran 0.41
 rupturesRcpp 2.0.0
 rurality 0.1.1
 rurl 3.1.0
+rusckersso 0.1.0
 rush 1.4.0
 rusk 0.1.1
 rust 1.4.4
@@ -20489,6 +20508,7 @@ SampleSelectR 1.0.0
 samplesize 0.2-4
 SampleSize4ClinicalTrials 0.2.3
 samplesize4surveys 4.1.1
+SampleSizeCalc 3.1.3
 SampleSizeCalculator 0.1.0
 samplesizeCMH 0.0.3
 SampleSizeDiagnostics 0.1.1
@@ -23299,6 +23319,7 @@ synr 1.0.0
 syntaxr 0.8.0
 syntenyPlotteR 1.0.0
 Synth 1.1-10
+synthcheck 0.3.0
 synthesis 1.2.5
 synthesisr 0.4.1
 synthesizer 0.6.0
@@ -23849,6 +23870,7 @@ tidyheatmaps 0.2.1
 tidyhte 1.0.4
 tidyhydat 1.0.2
 tidyILD 0.4.1
+tidyindex 0.2.0
 tidyjson 0.3.3.1
 tidyklips 0.3.0
 tidylaslog 0.1.2
@@ -23973,6 +23995,7 @@ TIMP 1.13.6
 timsac 1.3.8-6
 timss8reg 0.1.0
 tind 0.2.4
+tines 0.1.0
 Tinflex 2.4
 tinkr 0.3.1
 tinsel 0.0.1

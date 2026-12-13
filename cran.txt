@@ -1787,7 +1787,7 @@ bikeshare14 0.1.4
 bikm1 1.1.0
 bild 1.3-0
 billboard 0.1.0
-billboarder 0.5.2
+billboarder 0.6.0
 BiMaUmisc 0.2.1
 bimets 4.2.0
 BimodalIndex 1.1.13
@@ -3289,7 +3289,7 @@ climate 1.4.2
 ClimateAnomaly 1.0.0
 climateBR 0.2.0
 climatehealth 1.0.3
-climatekit 0.2.3
+climatekit 0.2.4
 climateStability 0.1.4
 climatestatsr 0.1.2
 climatol 4.5-0
@@ -6808,7 +6808,7 @@ ExactMed 0.3.0
 ExactMultinom 0.1.3
 exactr 0.1.2
 exactRankTests 0.8-37
-ExactVaRTest 0.2.0
+ExactVaRTest 0.3.0
 exametrika 2.3.1
 examly 0.5
 ExamPAData 0.5.0
@@ -7028,6 +7028,7 @@ fairml 0.9.1
 fairmodels 1.2.2
 fairness 1.2.3
 fairsubset 1.0
+faissR 0.1
 fake 1.5.0
 FakeDataR 0.2.2
 fakemake 1.11.1
@@ -7178,6 +7179,7 @@ fastWavelets 1.0.1
 fastymd 0.2.0
 fat2Lpoly 1.2.6
 FateID 0.2.2
+fathom 0.1.5
 FatTailsR 2.0.1
 FaultTree 1.0.1
 faunabr 1.1.2
@@ -7350,6 +7352,7 @@ fgof 0.3-1
 FGRepo 1.3.2.0
 fgui 1.0-8
 FHDI 1.4.1
+fhir.resourcer 1.0.0
 fhircrackr 2.4.0
 fHMM 1.4.3
 FHtest 1.5.1
@@ -14809,7 +14812,7 @@ nfcore.utils 0.0.4
 nfer 1.1.3
 nfl4th 2.0.0
 nfldoinkeR 0.1.0
-nflfastR 6.0.0
+nflfastR 7.0.0
 nflplotR 1.7.2
 nflreadr 1.5.1
 nflseedR 2.1.0
@@ -17371,7 +17374,7 @@ projects 2.1.3
 ProjectTemplate 0.11.2
 projmgr 0.1.2
 projoint 1.1.4
-projpred 3.0.0
+projpred 3.1.0
 ProliferativeIndex 1.0.1
 prolific.api 0.5.2
 prolsirm 0.1.1
@@ -17945,6 +17948,7 @@ QuickJSR 1.11.0
 quickmatch 0.2.3
 quickNmix 1.1.1
 quickOutlier 0.1.5
+quickped 4.6.0.1
 quickPlot 1.0.4
 quickpsy 0.1.5.2
 quickPWCR 1.2
@@ -23221,6 +23225,7 @@ SVAlignR 0.10.8
 sValues 0.1.8
 svars 1.3.12
 SVARtca 1.0.3
+svcGEV 0.1.0
 svd 0.5.8
 svDialogs 1.1.2
 svDialogstcltk 1.0.1
@@ -23242,7 +23247,7 @@ svines 0.3.0
 svKomodo 1.0.0
 SVMD 0.1.0
 svmf 1.1
-svMisc 1.4.3
+svMisc 1.6.1
 SVMMaj 0.2.9.4
 svmodt 0.1.2
 svmpath 0.970

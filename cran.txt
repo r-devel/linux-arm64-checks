@@ -8676,7 +8676,7 @@ ggflowchart 1.0.0
 ggfocus 1.0.1
 ggfootball 0.3.0
 ggforce 0.6.0
-ggforestplotR 0.6.0
+ggforestplotR 1.0.0
 ggformula 2.0.0
 ggfortify 0.4.25
 ggfoundry 0.4.0
@@ -22124,7 +22124,7 @@ spada 0.1.9
 SPADAR 1.0
 spAddins 0.2.0
 SpadeR 0.1.1
-SpaDES.core 3.2.1
+SpaDES.core 3.3.0
 SpaDES.tools 2.2.0
 spagmix 0.4-2
 spam 2.11-4

@@ -1,6 +1,6 @@
 # quartodown 0.1.1
 
-Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47690072818
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046783028
 
 ```
 Package: quartodown

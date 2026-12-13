@@ -1,6 +1,6 @@
 # power.nb 0.1.0
 
-Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47588338325
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046417371
 
 ```
 Package: power.nb
@@ -33,7 +33,7 @@ ARM64: ERROR
   + alpha_level = 0.1
   + )
   Error: The simpler SCAM model failed to converge.
-  Original error: inner loop 3; can't correct step size
+  Original error: NA/NaN/Inf in foreign function call (arg 1)
   Execution halted
 
 ```

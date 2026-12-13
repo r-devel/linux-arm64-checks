@@ -6,7 +6,7 @@
     GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
 * running under: Ubuntu 26.04.1 LTS
 * using session charset: UTF-8
-* current time: 2026-12-06 00:38:17 UTC
+* current time: 2026-12-13 00:39:32 UTC
 * using options ‘--no-manual --no-vignettes’
 * checking for file ‘power.nb/DESCRIPTION’ ... OK
 * this is package ‘power.nb’ version ‘0.1.0’
@@ -82,7 +82,7 @@ The error most likely occurred in:
 + alpha_level = 0.1
 + )
 Error: The simpler SCAM model failed to converge.
-Original error: inner loop 3; can't correct step size
+Original error: NA/NaN/Inf in foreign function call (arg 1)
 Execution halted
 * checking for unstated dependencies in vignettes ... OK
 * checking package vignettes ... OK

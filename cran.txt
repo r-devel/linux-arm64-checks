@@ -7267,7 +7267,7 @@ FDRestimation 1.0.1
 FDRsamplesize2 0.2.0
 FDRsampsize 1.0
 fdrtool 1.2.18
-fds 2.1
+fds 2.2
 fdth 1.5-0
 fdWasserstein 1.0
 FDX 2.0.4
@@ -10817,7 +10817,7 @@ intervals 0.15.5
 IntervalSurgeon 1.3
 intervcomp 0.1.2
 inTextSummaryTable 3.4.0
-inti 0.7.5
+inti 0.7.6
 intkrige 1.0.2
 intmap 1.0.0
 intmed 0.1.2

@@ -1,6 +1,6 @@
 # profoc 1.3.4
 
-Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47588425997
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046514179
 
 ```
 Package: profoc

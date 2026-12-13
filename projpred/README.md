@@ -1,6 +1,6 @@
 # projpred 3.0.0
 
-Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47588520744
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046605061
 
 ```
 Package: projpred

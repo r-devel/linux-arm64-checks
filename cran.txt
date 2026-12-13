@@ -1950,7 +1950,7 @@ bivarhr 0.1.6
 BiVariAn 1.0.4
 Bivariate.Pareto 1.0.3
 bivariateLeaflet 0.1.0
-bivariatemaps 1.7
+bivariatemaps 1.8
 BivGeo 3.0.0
 bivgeom 1.0
 BivKLD 0.1.0
@@ -11380,7 +11380,7 @@ kernelshap 0.9.1
 kernhaz 0.1.0
 kernlab 0.9-33
 kernopt 1.0.0
-kernreg 1.1
+kernreg 1.2
 kernscr 1.0.7
 KernSmooth 2.23-27
 KernSmoothIRT 6.6
@@ -20190,7 +20190,7 @@ RSSthemes 1.0.0
 rstac 1.0.1
 rstack 1.0.1
 rstackdeque 1.1.1
-rstan 2.32.7
+rstan 2.39.1
 rstanarm 2.32.2
 rstanbdp 0.0.3
 rstanemax 0.1.10
@@ -24508,7 +24508,7 @@ tsdisagg2 0.1.0
 TSdisaggregation 2.0.0
 tsdistributions 1.0.4
 TSDT 1.0.8
-tsDyn 11.0.6
+tsDyn 11.0.7
 TSE 0.1.0
 TSEAL 0.1.5
 tseffects 0.5.2

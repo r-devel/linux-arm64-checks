@@ -1,6 +1,6 @@
 # c14 0.2.0
 
-Latest run: 2026-12-12: https://github.com/r-devel/linux-arm64-checks/actions/runs/48967285387
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49045291400
 
 ```
 Package: c14

@@ -1,6 +1,6 @@
 # blocking 1.0.3
 
-Latest run: 2026-12-06: https://github.com/r-devel/linux-arm64-checks/actions/runs/47587232344
+Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49045102986
 
 ```
 Package: blocking

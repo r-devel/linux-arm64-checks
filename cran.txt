@@ -3844,7 +3844,7 @@ confoundvis 0.4.3
 confreq 1.7.0-7
 ConfusionTableR 1.0.4
 congress 0.1.0
-CongressData 1.5.5
+CongressData 1.7.0
 CongreveLamsdell2016 1.0.3
 CoNI 0.1.0
 conicfit 1.0.4
@@ -4215,7 +4215,7 @@ cpp4r 1.3.2
 cppally 1.3.0
 cppcheckR 1.0.0
 cppcontainers 1.0.5
-cppdoubles 0.4.0
+cppdoubles 0.5.0
 cppRouting 4.1
 cppSim 0.2
 cpr 0.4.1
@@ -6114,7 +6114,7 @@ edar 0.0.8
 EDCimport 0.7.0
 edcpR 1.0.1
 eddington 4.3.0
-EDE 0.4.0
+EDE 0.5.0
 edeaR 1.0.1
 edecob 1.2.2
 edetect 0.1.0
@@ -6844,7 +6844,7 @@ exif 0.1.1
 exifr 0.3.2
 exiftoolr 0.2.10
 exmort 0.1.2
-exnexSurv 1.3.0
+exnexSurv 1.5.0
 ExNRuleEnsemble 0.1.1
 exoplanetdata 0.1.0
 ExpAnalysis3d 0.1.3
@@ -13041,7 +13041,7 @@ memtoc 0.1.1
 memuse 4.2-3
 MEMWAS 0.9.5
 MendelianRandomization 0.10.0
-menstrualcycleR 1.1.1
+menstrualcycleR 1.1.2
 meow 1.0.0
 Mercator 1.1.9
 merDeriv 0.2-6
@@ -23227,7 +23227,7 @@ svDialogstcltk 1.0.1
 SVDMx 0.1.0
 SVDNF 0.1.11
 SveltePlots 0.1.0
-SVEMnet 4.0.0
+SVEMnet 4.1.8
 svenssonm 0.1.0
 SVG 1.0.0
 svgedit 1.0.0

@@ -3130,7 +3130,7 @@ cif 0.1.1
 CIfinder 2.0.0
 ciflyr 0.1.2
 cifmodeling 1.2.4
-cifti 0.5.0
+cifti 0.5.1
 ciftiTools 0.21.1
 CIM 1.0.0
 CIMEHR 0.3.0
@@ -10159,7 +10159,7 @@ httk 3.0.1
 httkexamples 0.0.3
 httpcache 1.2.0
 httpcode 0.3.0
-httpgd 2.1.4
+httpgd 3.0.0
 httping 0.3.0
 httpproblems 1.0.1
 httptest 4.2.4
@@ -12850,7 +12850,7 @@ mccca 2.5
 mcclust 1.0.1
 MCCM 0.1.0
 mccount 0.1.1
-mcdabench 1.1.2
+mcdabench 1.1.3
 mcemGLM 1.1.3
 mcen 1.2.1
 mcga 3.0.9
@@ -18312,7 +18312,7 @@ rATTAINS 1.2.0
 rattle 5.6.2
 Ravages 1.2.0
 ravecore 1.0.0
-ravel 0.1.4
+ravel 0.2.0
 ravelRy 0.1.0
 raven.rdf 0.2.0
 RavenR 2.2.4
@@ -20310,7 +20310,7 @@ Rtsne 0.17
 rtson 1.3
 Rttf2pt1 1.3.14
 Rtumblr 0.1.1
-Rtwalk 2.3.0
+Rtwalk 2.4.0
 rTwig 1.4.0
 Rtwobitlib 0.3.10
 rtype 0.1-1
@@ -24609,7 +24609,7 @@ ttt 1.0
 ttTensor 1.0.2
 tttplot 1.1.1
 ttutils 1.0-1.1
-tuber 3.0.0
+tuber 3.1.0
 tubern 0.5.1
 tuckerR.mmgg 1.5.1
 TUFLOWR 0.1.1
@@ -25137,7 +25137,7 @@ VennItem 1.1.0
 vennLasso 0.2.0
 vennplot 1.0
 venny 0.0.4
-VeraCrop 0.1.0
+VeraCrop 0.2.0
 verbaliseR 0.2.0
 verbalisr 0.7.2
 verdadecu 1.0.2

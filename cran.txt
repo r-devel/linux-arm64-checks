@@ -8529,7 +8529,7 @@ geppe 1.1
 gerbil 0.1.9
 gerda 0.8.3
 gerefer 0.1.4
-GerminaR 2.1.7
+GerminaR 2.1.8
 germinationmetrics 0.1.10
 GeRnika 1.2.0
 gert 2.5.0
@@ -13450,7 +13450,7 @@ mirrorselect 0.0.3
 mirrorslope 0.2.1
 MiRSEA 1.1.1
 mirt 1.49
-mirtCAT 1.14
+mirtCAT 1.15
 miRtest 2.2
 misaem 1.1.0
 misc 0.0.5

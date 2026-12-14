@@ -567,7 +567,7 @@ amp.sim 0.1.1
 ampd 0.2
 ampir 1.1.0
 AMPLE 1.0.2
-AMR 3.1.0
+AMR 3.1.1
 amregtest 1.3.2
 AMRsurveilR 0.1.0
 AMRvalid 1.0.0
@@ -835,7 +835,7 @@ ARIbrain 0.2
 aricode 1.1.0
 aridagri 2.1.0
 AriGaMyANNSVR 0.1.0
-arima2 3.4.4
+arima2 3.5.0
 ARIMAANN 0.1.0
 arimasel 0.2.0
 ARInfoLSTM 0.1.0
@@ -1088,7 +1088,7 @@ AutoWMM 1.0.2
 AuxSurvey 1.1
 auxvecLASSO 0.2.0
 av 0.9.6
-AV1R 0.1.4.1
+AV1R 0.1.5
 available 1.1.0
 avar 0.1.3
 AvatarTLA 0.1.0
@@ -2600,7 +2600,7 @@ CardiacDP 0.4.2
 cardidates 0.4.9
 cardinalfda 0.3.0
 cardinalR 1.0.6
-CardioCurveR 1.0.0
+CardioCurveR 2.0.0
 CardioDataSets 0.2.0
 cardiovagal 0.1.5
 cards 0.9.0
@@ -3706,7 +3706,7 @@ CommonDataModel 1.1.0
 CommonJavaJars 1.1-0
 commonmark 2.0.0
 CommonMean.Copula 1.0.4
-commons 0.2.0
+commons 0.2.1
 commonsMath 1.2.8
 comorbidity 1.1.0
 comorosmaps 1.6.1
@@ -4686,7 +4686,7 @@ datamedios 1.2.3
 DataMetProcess 1.0.8
 datamods 1.5.3
 dataMojo 1.0.0
-datamonger 0.2.0
+datamonger 0.3.1
 datamuseum 0.1.0
 datana 1.1.5
 datanugget 1.5.0
@@ -5818,7 +5818,7 @@ dttr2 0.5.2
 dtts 0.1.4
 dtw 1.23-3
 DTWBI 1.2
-dtwclust 6.0.0
+dtwclust 6.0.1
 DTwrappers 0.0.2
 DTwrappers2 0.0.3
 DTWUMI 1.1
@@ -6407,7 +6407,7 @@ EngrEcon 1.0.0
 engression 0.1.6
 EngrExpt 0.1-8
 enhancedTtest 0.1.0
-enhancer 1.1.3
+enhancer 1.1.4
 ENMeval 2.0.6
 enmpa 0.2.6
 enmSdmX 1.2.14
@@ -7247,7 +7247,7 @@ fdANOVA 0.1.3
 fdaoutlier 0.2.1
 fdapace 0.6.0
 fdapaceShiny 1.0.5
-fdaPDE 1.1-24
+fdaPDE 1.1-26
 fdaPOIFD 2.0.1
 fdarep 0.1.1
 fdaSP 1.1.4
@@ -9182,7 +9182,7 @@ gogarch 0.7-6
 golden 0.0.4
 GoldenVizR 0.1.0
 goldfish 1.6.12
-goldilocks 1.0.0
+goldilocks 1.1.0
 golem 1.0.1
 golfastr 0.3.0
 golfr 0.1.0
@@ -19427,7 +19427,7 @@ rjd3jars 0.0.7
 rjd3production 1.2.0
 rjd3providers 3.9.0
 rjd3qr 0.4.2
-rjd3toolkit 3.9.1
+rjd3toolkit 3.10.0
 rjd3tramoseats 3.9.0
 rjd3workspace 3.9.0
 rjd3x13 3.9.0
@@ -19781,7 +19781,7 @@ rockr 1.0.0
 rockx 0.1.0
 roclab 0.1.4
 roclang 0.2.3
-ROCModels 1.0.0
+ROCModels 1.0.1
 ROCnGO 0.1.0
 rocNIT 1.0
 rocnp 0.1.0
@@ -19969,7 +19969,7 @@ rplam 1.0.2
 rplanes 0.1.0
 rplatypus 0.3.1
 rplotengine 1.0-9
-RplotterPkg 0.1.5
+RplotterPkg 0.1.6
 rpls 0.6.0
 rplum 1.0.0
 rpm 0.7-4
@@ -20437,7 +20437,7 @@ rzmq 0.9.16
 RZooRoH 0.4.3
 s2 1.1.13
 s20x 3.4.0
-s2dv 2.3.0
+s2dv 2.4.0
 s2net 1.0.7
 s3 1.1.0
 s3.resourcer 1.1.2
@@ -23110,7 +23110,7 @@ SurrogateBMA 1.0
 SurrogateOutcome 1.2
 SurrogateParadoxTest 2.2
 SurrogateRank 3.0
-SurrogateRegression 0.6.0.1
+SurrogateRegression 0.7.0
 SurrogateSeq 1.1
 SurrogateTest 1.3
 surrosurv 1.1.27
@@ -24812,7 +24812,7 @@ unheadr 0.4.0
 uni.shrinkage 1.0.0
 uni.survival.tree 1.5
 uniah 1.2
-unicefData 2.3.0
+unicefData 3.2.0
 UniCensor 0.1.0
 UniCensorEM 0.1.0
 Unico 0.1.0
@@ -25240,7 +25240,7 @@ visor 0.1.1
 visPedigree 1.10.1
 visreg 3.0.0
 visStatistics 0.3.0
-vistime 1.3.0
+vistime 1.3.1
 vistla 2.1.2
 visTree 0.8.1
 vistributions 0.2.2
@@ -25930,7 +25930,7 @@ yfR 1.1.3
 yfscreen 0.1.2
 yhat 2.0-5
 YieldCurve 5.1
-yieldcurves 0.1.0
+yieldcurves 0.1.1
 yll 1.0.0
 ymd 0.1.7
 Ymisc 0.1.0

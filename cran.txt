@@ -24410,7 +24410,7 @@ TRexSelector 2.0.3
 Tri.Hierarchical.IBDs 1.0.0
 triact 0.3.1
 TriadSim 0.3.1
-triageR 0.2.0
+triageR 0.3.0
 trialdiff 0.2.0
 TrialEmulation 0.0.5
 trialfigs 0.1.0

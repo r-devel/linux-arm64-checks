@@ -3102,6 +3102,7 @@ chromer 0.10
 chromoMap 4.1.1
 chromote 0.6.0
 chromseq 0.1.3
+chromy 0.2.1
 chron 2.3-63
 chronicle 0.3
 chronicler 0.3.1
@@ -6037,7 +6038,7 @@ echos 1.0.5
 ecic 0.0.4
 ecipex 1.1.1
 eclipseplot 1.0.0
-eClosure 0.9.7
+eClosure 0.9.8
 ecm 7.2.0
 ECMLE 0.1.0
 ecmwfr 2.0.3
@@ -16246,6 +16247,7 @@ PDtoolkit 1.2.0
 PDXpower 1.0.5
 pdxTrees 0.5.1
 pdynmc 0.9.13
+peabiru 0.1.0
 peacesciencer 1.2.0
 peacots 1.3.2
 PeakError 2023.9.4
@@ -18498,7 +18500,7 @@ rconf 0.1.2
 rconfig 0.3.1
 RConics 1.1.2
 rcontroll 0.1.3
-rconvertu 1.2.0
+rconvertu 1.2.2
 Rcope 1.0.0
 rCoreGage 1.1.0
 rCoros 0.1.0
@@ -19319,7 +19321,7 @@ ridgeBART 1.0.2
 RidgeLRGLH 0.1.0
 ridgetorus 1.1.0
 ridgregextra 0.1.1
-ridigbio 0.4.1
+ridigbio 0.5.0
 riem 1.0.0
 Riemann 0.1.7
 riemannianStats 0.2.0
@@ -22191,7 +22193,7 @@ sparsevctrs 0.4.0
 SparseVFC 0.1.2
 sparsio 1.0.1
 sparta 1.0.1
-SPARTAAS 1.2.7
+SPARTAAS 1.2.8
 sparvaride 1.0.0
 SPAS 2026.12.3
 spass 1.3
@@ -22238,7 +22240,7 @@ spatialreg.hp 0.0-3
 SpatialRegimes 1.2
 spatialRegroup 0.1.0
 spatialRF 1.1.5
-spatialrisk 0.8.4
+spatialrisk 0.8.5
 SpatialRoMLE 0.1.1.1
 spatialsample 0.6.1
 spatialTIME 1.3.4-5
@@ -25844,7 +25846,7 @@ xpectr 0.4.5
 xplain 0.2.2
 xplaineff 0.1.1
 xplainfi 1.2.0
-xplorerr 0.2.1
+xplorerr 0.2.2
 Xplortext 1.6.1
 xplus 1.0.2
 xportr 0.6.1

@@ -409,6 +409,7 @@ AIGovernance 0.2.0
 AIGRA 0.2.0
 aihuman 1.0.1
 aimsir17 0.0.2
+aindpackin 0.2.0
 aion 1.7.1
 AIPW 0.6.9.3
 air 0.2.3
@@ -1529,7 +1530,7 @@ bcputility 0.4.6
 BCRA 2.1.2
 bcROCsurface 1.0-6
 bcrypt 1.2.1
-BCSreg 1.1.1
+BCSreg 1.2.0
 BCT 1.3
 bcv 1.0.2
 bda 19.1.3
@@ -3471,8 +3472,8 @@ cmR 1.1
 cmrdesign 0.1.0
 cms 0.1.0
 cmsaf 3.6.0
-cmsafops 1.4.3
-cmsafvis 1.3.0
+cmsafops 1.5.0
+cmsafvis 1.5.1
 cmstatr 0.10.0
 cmstatrExt 0.5.0
 cmtest 0.1-2
@@ -5514,7 +5515,7 @@ docket 1.33
 docketscape 0.1.0
 docknitr 1.0.1
 dockViewR 0.3.0
-doclingr 0.1.1
+doclingr 0.1.2
 doclisting 0.1.0
 doconv 0.4.2
 docopt 0.7.2
@@ -7856,7 +7857,7 @@ frailtySurv 1.3.8
 frair 0.5.203
 framecleaner 0.2.1
 Frames2 0.2.1
-framework 2.0.0
+framework 2.2.1
 franc 1.1.4
 FRAPO 0.4-2
 FRApp 1.0.0
@@ -9103,7 +9104,7 @@ GMDH 1.6
 GMDH2 1.8
 GMDHreg 0.2.3
 gmeans 0.3.0
-Gmedian 1.2.7
+Gmedian 1.2.8
 gmfamm 0.1.1
 gmfd 1.0.1
 gmGeostats 0.11.4
@@ -10542,7 +10543,7 @@ imdR 0.4.0
 iMediate 0.5.5
 imedR 0.3.3
 imf.data 0.3.0
-imfapi 0.1.2
+imfapi 0.1.3
 ImFoR 0.1.0
 imfweo 0.2.0
 imgpalr 0.4.0
@@ -10557,7 +10558,7 @@ Immigrate 0.2.1
 ImML 0.1.5
 immunarch 0.11.0
 immunaut 1.0.3
-immundata 0.2.0
+immundata 0.3.0
 ImmuneSigR 0.1.1
 immunogenetr 1.5.0
 immunread 0.1.0
@@ -11211,6 +11212,7 @@ joineRML 0.4.9
 joinery 1.1.0
 joinet 1.0.0
 joinless 0.0.1
+joinpoint 0.1.0
 joinpointR 2.0.0
 joinspy 0.8.3
 joint.Cox 3.16
@@ -11376,7 +11378,7 @@ kerndwd 2.0.3
 kernelboot 0.1.10
 Kernelheaping 2.3.0
 KernelICA 2.1.0
-KernelKnn 1.1.6
+KernelKnn 1.1.7
 kernelPhil 0.2
 kernelshap 0.9.1
 kernhaz 0.1.0
@@ -12542,7 +12544,7 @@ MALDIquantForeign 0.14.1
 MALDIrppa 1.1.0-3
 mall 0.2.0
 mallet 1.3.0
-malp 1.1-0
+malp 1.2
 malvinas 0.1.0
 mammalcol 0.2.9
 MAMS 3.0.3
@@ -12747,7 +12749,7 @@ matrans 0.2.0
 matricks 0.8.2
 matRiks 0.1.5
 matrisk 0.1.0
-Matrix 1.7-7
+Matrix 1.7-8
 matrixcalc 1.0-6
 matrixCorr 0.13.0
 MatrixCorrelation 0.10.1
@@ -14651,6 +14653,7 @@ neighbours 0.1-5
 neldermead 1.0-13
 Nematode 0.3.2
 nemBM 1.00.01
+nemmo 0.1.1
 nemoR 0.99.3
 nemsqar 1.3.0
 nemtr 0.0.1.0
@@ -18055,7 +18058,7 @@ r4subprofile 0.1.0
 r4subrisk 0.1.0
 r4subscore 0.1.0
 r4subtrace 0.1.0
-R4VN 1.6
+R4VN 2.0
 r5r 2.5.0
 r5rgui 0.2.0
 R6 2.6.1
@@ -19458,7 +19461,7 @@ rKIN 1.0.4
 RkMetrics 1.3
 rKolada 0.3.1
 rKOMICS 1.3
-RKorAPClient 1.5.1
+RKorAPClient 1.6.0
 rKraken 1.0.0
 rkriging 1.1.0
 rkt 1.9
@@ -23550,7 +23553,7 @@ TCRconvertR 1.0
 tcv 0.1.0
 tcxr 0.1.0
 td 0.0.7
-TDA 1.9.4
+TDA 1.9.4.1
 TDAkit 0.1.3
 TDApplied 3.0.4
 tdarec 0.2.1
@@ -24012,6 +24015,7 @@ timedeppar 1.0.3
 timeDF 0.9.2
 timeEL 0.9.1
 timefully 0.1.0
+timeledger 0.1.0
 timeLineGraphics 1.0
 timeordered 1.0.3
 timeperiodsR 0.7.9
@@ -24714,6 +24718,7 @@ typedjson 0.1.2
 typehint 0.1.2
 typeR 0.2.1
 types 1.0.0
+typesafer 0.1.1
 typetracer 0.2.5
 typr 0.0.4
 typstable 0.1.0

@@ -35,7 +35,6 @@ abjutils 0.3.2
 ablasso 1.1
 ABM 0.4.3
 abms 0.2
-abn 3.1.13
 abodOutlier 0.1
 ABPS 0.3
 ABRSQOL 1.0.0
@@ -1420,7 +1419,6 @@ bayespmtools 0.0.3
 bayesPO 0.5.0
 BayesPocket 0.1.0
 bayesPop 12.0-1
-BayesPostEst 0.4.1
 BayesPower 1.0.5
 BayesPPD 1.1.3
 BayesPPDSurv 1.0.5
@@ -1636,8 +1634,8 @@ betaclust 1.0.5
 BetaDanish 1.0.0
 betaDelta 1.0.7
 betafunctions 2.0.0
-betaMC 1.3.4
-betaNB 1.0.7
+betaMC 1.3.5
+betaNB 1.1.0
 betapart 1.6.1
 BetaPASS 1.1-2
 betaper 1.1-3
@@ -12822,7 +12820,6 @@ mblm 0.12.1
 MBmca 1.1-0
 MBMethPred 0.1.4.4
 mbmixture 0.8
-MBNMAdose 0.5.1
 MBNMAtime 0.2.6
 mboost 2.9-15
 mbr 0.0.1
@@ -14087,7 +14084,6 @@ MRTSampleSizeBinary 0.1.2
 mrtsSphere 0.1.2
 MRZero 0.2.0
 msae 0.1.5
-msaeHB 0.1.0
 msaenet 3.1.2
 msamp 1.0.0
 msaR 0.6.0
@@ -16397,7 +16393,6 @@ petersenlab 1.2.0
 PEtests 0.1.0
 peticontrast 0.1.0
 pewdata 0.3.2
-pexm 1.1.3
 pez 1.2-5
 pfandbriefcalc 0.1.0
 PFCI 0.1.1
@@ -16466,7 +16461,6 @@ phenmod 1.2-7
 phenModel 1.0
 pheno 1.7-1
 phenocamr 1.1.5
-phenoCDM 0.1.3
 phenofit 0.3.11
 phenolocrop 0.0.4
 phenology 2026.8.24
@@ -21049,7 +21043,7 @@ SemiParamBernsteinDepCS 0.1.0
 SemiparMF 1.0.0
 semlbci 0.12.1
 semlrtp 0.1.2
-semmcci 1.1.6
+semmcci 1.1.7
 semnar 0.8.2
 SemNeT 2.1.1
 SemNetCleaner 2.0.0
@@ -21149,7 +21143,6 @@ seriation 1.6.0
 serieshaz 0.2.0
 serieslcb 0.4.0
 serocalculator 1.4.1
-serodynamics 0.1.0
 serofoi 1.0.3
 SerolyzeR 1.5.0
 seroreconstruct 1.1.5
@@ -22186,7 +22179,6 @@ sparsepp 1.22
 sparseR 0.3.2
 sparseSEM 4.1
 sparsestep 1.0.1
-sparsesurv 0.1.1
 sparsesvd 0.2-3
 sparseSVM 1.1-7
 SparseTSCGM 5.0
@@ -22475,7 +22467,7 @@ SportsTour 0.1.0
 sportyR 2.4.5
 spotidy 0.1.0
 spotifyr 2.2.5
-spotoroo 0.1.5
+spotoroo 0.2.0
 spotr 0.1.0
 SPOUSE 0.1.0
 Spower 0.8

@@ -1180,7 +1180,7 @@ badger 0.2.5
 badp 0.8.0
 baf 0.0.4
 baffle 0.2.2
-bage 0.10.11
+bage 0.11.0
 bagged.outliertrees 1.0.0
 baggingbwsel 1.1
 baggingReserve 0.2.0
@@ -1643,7 +1643,7 @@ betaper 1.1-3
 betareg 3.2-6
 betaregscale 3.1.1
 betaSandwich 1.1.0
-betaselectr 0.2.4
+betaselectr 0.2.5
 betaStability 0.2.0
 betategarch 3.4
 betbetter 0.1.0
@@ -5304,7 +5304,7 @@ directadjusting 0.7.0
 directAgeStd 0.0.2
 DirectedClustering 1.0.0
 DirectEffects 0.3
-Directional 8.1
+Directional 8.2
 Directionalkernel 1.0
 directlabels 2026.8.27
 directPA 1.5.1
@@ -8013,6 +8013,7 @@ funpca 9.0
 funprog 0.3.0
 funr 0.3.2
 funrar 1.5.0
+funRecover 0.1.0
 funreg 1.2.2
 funresMech 1.1.0
 funspace 0.2.2
@@ -10251,6 +10252,7 @@ hypergraph.sizing 1.0.1
 hyperoverlap 1.1.4
 hyperSpec 0.100.3
 hypertext 1.4.0
+hyperutils 0.2.8
 hypervolume 3.1.7
 HYPEtools 1.6.9
 hypoRF 1.0.1
@@ -11641,6 +11643,7 @@ lagged 0.3.2
 LAGOSNE 2.1.0
 LAGOtrials 1.3.0
 laGP 1.5-10
+lagprotest 0.9.1
 lagsarlmtree 1.0-2
 LagSequential 0.1.1
 Lahman 14.0-0
@@ -15071,7 +15074,7 @@ nordklimdata1 1.2
 nordstatExtras 0.1.0
 norm 1.0-11.1
 NORMAgene 0.1.1
-normalblockr 1.0.0
+normalblockr 1.1.0
 normaliseR 0.1.2
 normality 0.0.4
 NormalityAssessment 0.1.1
@@ -15769,7 +15772,7 @@ osscontribs 0.1.0
 OSsurvival 1.0
 Ostats 0.2.0
 osum 0.1.0
-otargen 2.0.1
+otargen 3.0.0
 OTBsegm 0.1.2
 OTclust 1.0.6
 OTE 1.0.1
@@ -22770,7 +22773,7 @@ StatisticTeach1 0.1.2
 statlingua 0.1.0
 StatMatch 1.4.3
 statMatchLCM 2.1
-statmod 1.5.2
+statmod 1.5.3
 statnet 2019.6
 statnet.common 4.13.0
 statnetWeb 0.6.1
@@ -24876,7 +24879,7 @@ unsystation 0.2.1
 untb 1.7-7-1
 unusualprofile 0.1.4
 unvotes 0.3.0
-unvs.med 1.2.0
+unvs.med 2.0.0
 uotm 0.1.6
 UpAndDownPlots 0.5.0
 UPCM 0.0-5

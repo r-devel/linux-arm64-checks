@@ -4103,7 +4103,7 @@ countmaskr 0.1.1
 countprop 1.1.1
 Countr 3.6.1
 countries 1.2.5
-countryatlas 4.0.0
+countryatlas 5.0.0
 countrycode 1.9.0
 countryscales 0.3.0
 CountsEPPM 3.1
@@ -4751,7 +4751,7 @@ DateTimeRangePicker 1.1.0
 datetimeutils 0.6-6
 datetoiso 1.2.1
 dateutils 0.1.5
-datey 0.1.3
+datey 0.2.0
 datom 0.2.0
 datoramar 0.1.0
 datos 0.5.1
@@ -9618,7 +9618,7 @@ GWlasso 1.0.2
 GWLelast 1.2.2
 GWmodel 2.4-1
 GWnnegPCA 0.0.6
-GWnorm 1.0.2
+GWnorm 1.1.0
 GWpcor 0.1.8
 gwpcormapper 0.1.3
 GWPR.light 1.0.0
@@ -20627,6 +20627,7 @@ sas7bdat 0.8
 SAScii 1.0.2
 sasctl 0.9.0
 SASdates 0.1.0
+SAShiny 0.4.1
 sasif 0.1.3
 sasLM 1.0.1
 SASmarkdown 0.8.7
@@ -22873,7 +22874,7 @@ stickyr 0.1.3
 STICr 1.1.2
 SticsRFiles 1.7.2
 stIHC 0.1.1
-sTiles 2026.10.19
+sTiles 2026.12.14
 stilt 1.3.1
 stim 1.0.0
 stima 1.2.4
@@ -26066,3 +26067,4 @@ zuyaml 0.1.1
 ZVCV 2.1.3
 zyp 0.11-1
 zzlite 0.1.2
+BiocParallel 1.48.0.1

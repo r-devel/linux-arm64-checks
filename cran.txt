@@ -546,7 +546,7 @@ ambre 2.1.2
 ambs 0.2.0
 AMCP 2.0.0
 AMCTestmakeR 1.0.0
-AMDconfigurations 0.4.0
+AMDconfigurations 0.5.0
 Amelia 1.8.3
 amelie 0.2.1
 amen 1.4.5
@@ -3471,7 +3471,7 @@ cmpsR 0.1.2
 cmR 1.1
 cmrdesign 0.1.0
 cms 0.1.0
-cmsaf 3.6.0
+cmsaf 3.7.0
 cmsafops 1.5.0
 cmsafvis 1.5.1
 cmstatr 0.10.0
@@ -3775,7 +3775,7 @@ CompQuadForm 1.4.4
 comprehenr 0.6.10
 CompRiskRel 0.1.0
 compstatslib 0.8.0
-compute.es 0.2-7
+compute.es 0.3-0
 ComradesM 0.1.1
 ComRiskModel 0.2.0
 comsimitv 0.1.5
@@ -4792,7 +4792,7 @@ DBNMFrank 0.1.0
 dbnR 0.8.0
 dbparser 2.3.0
 dbplot 0.4.0
-dbplyr 2.6.0
+dbplyr 2.6.1
 dbProject 0.1.2
 DBR 1.4.1
 dbrobust 1.1.1
@@ -4879,7 +4879,7 @@ debar 0.1.1
 DEBBI 0.1.0
 debest 0.1.0
 debiasedInference 0.1.0
-debiasedTrialEmulation 0.1.2
+debiasedTrialEmulation 1.1.2
 DebiasInfer 0.2.1
 deBif 0.1.9
 deBInfer 0.4.4
@@ -5965,7 +5965,7 @@ easypower 1.0.2
 easyPSID 0.1.3
 easyPubMed 3.1.6
 easyr 0.5-11
-easyRasch2 1.4.0
+easyRasch2 1.5.0
 easyRaschBayes 0.4.0
 easyRef 0.1.0
 easyreg 4.0
@@ -6265,7 +6265,7 @@ elect 1.2.1
 ElectDecomp 0.0.1-8
 electedBR 0.1.0
 elections 1.0.1
-electionsBR 0.6.0
+electionsBR 0.6.1
 electivity 1.0.2
 electoral 0.1.4
 electsys21 0.1.0
@@ -12206,7 +12206,7 @@ locfit 1.5-9.12
 locits 1.7.8
 Lock5Data 4.0.1
 LocKer 1.1
-loclm 1.1.0
+loclm 1.2.0
 LOCOM2 1.1
 locpol 0.9.0
 locStra 1.9
@@ -17639,7 +17639,7 @@ purgeR 1.8.3
 purging 1.0.0
 PurpleAir 1.1.1
 PurpleAirAPI 0.1.0
-purrr 1.2.2
+purrr 1.3.0
 purrrlyr 0.0.10
 Pursuit 1.1.0
 pushbar 0.1.0
@@ -18226,7 +18226,7 @@ Rapi 1.0.6
 rapiclient 0.1.8
 RApiDatetime 0.0.11
 rapidcodeR 0.1.1
-RapidFuzz 1.1.1
+RapidFuzz 1.2.0
 rapidjsonr 1.2.1
 rapidoc 15.0.0
 RapidoPGS 2.3.2
@@ -18526,7 +18526,7 @@ RcppArray 0.3.1
 Rcppautodiff 0.1.1
 RcppBDT 0.2.8
 RcppBessel 1.0.1
-RcppBigIntAlgos 1.1.1
+RcppBigIntAlgos 1.1.2
 RcppBlaze 1.0.2
 RcppCCTZ 0.2.14
 RcppCGAL 6.2.1.2
@@ -19999,7 +19999,7 @@ RprobitB 2.0.1
 RProbSup 3.0
 Rprofet 3.1.1
 rprofile 0.4.0
-rprojroot 2.1.1
+rprojroot 2.1.2
 rprojtree 1.0.0
 RProtoBuf 0.4.28
 RPscoring 0.1.0
@@ -20363,7 +20363,7 @@ Rveg 0.2.0
 RVerbalExpressions 0.1.1
 rversions 3.0.0
 rvertnet 0.8.4
-rvest 1.0.5
+rvest 1.1.0
 rvg 0.4.2
 rvHPDT 4.0
 RViennaCL 1.7.1.8
@@ -23792,7 +23792,7 @@ thangldKANr 0.1.0
 theaitetos 0.1.1
 theeuh 0.1.5
 theft 0.8.4
-theftdlc 0.2.1
+theftdlc 0.3.1
 theiaR 0.4.0
 thematic 0.1.8
 themescopeR 0.1.1
@@ -24933,7 +24933,6 @@ USgrid 0.1.2
 usincometaxes 0.7.1
 UsingR 2.0-8
 uskewFactors 2.0
-usl 3.0.4
 usmap 1.0.0
 usmapdata 1.1.0
 Usmile 0.2.0

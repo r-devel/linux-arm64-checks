@@ -3845,7 +3845,7 @@ ConformalSmallest 1.0
 confoundvis 0.4.3
 confreq 1.7.0-7
 ConfusionTableR 1.0.4
-congress 0.1.0
+congress 0.1.1
 CongressData 1.7.0
 CongreveLamsdell2016 1.0.3
 CoNI 0.1.0
@@ -12991,7 +12991,7 @@ MEclustnet 1.2.2
 meconetcomp 0.7.1
 mecor 1.0.0
 mecoturn 0.3.1
-mectx 1.1.1
+mectx 1.2.0
 MedDietCalc 0.1.1
 meddra.read 0.1.0
 mederrRank 0.1.0
@@ -23671,7 +23671,7 @@ tern.mmrm 0.3.4
 Ternary 2.3.7
 TernTables 1.8.0
 ternvis 1.3
-terra 1.9-60
+terra 1.9-62
 terrainmeshr 1.0.1
 terrainr 0.7.6
 terralink 1.8.2

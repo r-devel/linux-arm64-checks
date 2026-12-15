@@ -1243,7 +1243,7 @@ BART 2.9.10
 bartCause 1.0-10
 bartcs 1.3.0
 bartisan 0.1.0
-bartMachine 1.4.2
+bartMachine 1.4.4
 bartMachineJARs 1.2.4
 bartMan 0.2.1
 bartXViz 1.0.11
@@ -6481,7 +6481,7 @@ EpiContactTrace 0.18.0
 epicR 1.0.2
 EpiCurve 2.4-2
 epidata 0.4.0
-epidatr 1.4.0
+epidatr 1.5.0
 epiDeaths 1.1.8
 epidesc 0.1.0
 epidict 0.3.0
@@ -10101,7 +10101,7 @@ hpfilter 1.0.2
 hpiR 0.3.2
 hpsreg 1.0.4
 HPZoneAPI 1.3.0
-HQM 2.2
+HQM 2.3
 hqmisc 0.2-2
 hqreg 1.4-1
 hR 0.3.0

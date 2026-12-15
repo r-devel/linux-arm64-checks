@@ -3585,7 +3585,7 @@ cohortBuilder 1.0.1
 cohortBuilder.db 1.0.1
 CohortCharacteristics 1.2.0
 CohortConstructor 0.6.3
-CohortContrast 1.0.0
+CohortContrast 1.1.0
 CohortCosts 0.8.0
 CohortGenerator 1.1.1
 CohortHonestDiD 1.1.1
@@ -19828,7 +19828,7 @@ ROI.plugin.qpoases 1.0-3
 ROI.plugin.quadprog 1.0-1
 ROI.plugin.scs 1.1-4
 ROI.plugin.symphony 1.0-0
-rok 0.2.0
+rok 0.2.2
 ROKET 1.0.0
 rolap 2.5.2
 rolescry 0.3.1
@@ -25815,7 +25815,7 @@ xgxr 1.1.6
 xhaz 2.1.0
 xiacf 0.6.5
 XICOR 0.4.1
-ximage 0.1.0
+ximage 0.2.0
 XiMpLe 0.11-3
 xkcd 0.1.1
 xkcdcolors 1.0

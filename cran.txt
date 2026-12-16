@@ -651,7 +651,7 @@ Anthropometry 1.22
 AntibodyForests 1.1.0
 AntibodyTiters 0.1.24
 anticlust 0.8.18
-antitrust 0.99.33
+antitrust 0.99.36
 antiword 1.3.5
 AntsNet 1.0.0
 AnxietySleep 0.0.1
@@ -1542,7 +1542,7 @@ bdDwC 0.1.15
 bde 1.0.1.1
 BDEsize 1.6
 bdf3 0.1.1
-BDgraph 2.75
+BDgraph 2.76
 BDIB 0.1.1
 bdl 1.0.5
 bdlim 0.5.0
@@ -7099,7 +7099,7 @@ fastconley 0.11.1
 fastcox 1.1.4
 fastcpd 1.0.0
 FastCUB 0.0.4
-fastdid 1.0.6
+fastdid 1.0.7
 fastDummies 1.7.6
 fastei 0.0.21
 fasterize 1.1.0
@@ -16872,7 +16872,7 @@ pocrm 0.13
 POD 1.2.0
 PoDBAY 1.4.3
 POEMED 1.0.1
-poems 1.4.0
+poems 1.4.1
 POET 2.0
 pogit 1.3.0
 PogromcyDanych 1.7.1
@@ -17296,7 +17296,7 @@ prior3D 0.1.8
 priorCON 0.1.9
 PriorGen 2.0
 prioriactions 0.5.0
-prioritizr 9.0.1
+prioritizr 9.0.2
 prioritizrdata 0.3.3
 priorityelasticnet 1.2.1
 prioritylasso 0.4.0
@@ -18416,7 +18416,7 @@ RCarb 0.1.8
 rcarbon 1.5.2
 rcartocolor 2.2.0
 Rcatch22 0.2.5
-rcatfish 1.0.5
+rcatfish 1.0.6
 RCaucTile 1.0.4
 RcausalEGM 0.3.3
 rCausalMGM 1.0.1
@@ -19146,7 +19146,7 @@ revealjs 0.10.0
 reveneraR 1.0.1
 reverseR 0.2
 revert 1.0.0
-RevGadgets 1.2.1
+RevGadgets 1.3.0
 ReviewR 2.3.10
 revise 0.1.0
 reviser 0.3.1
@@ -19438,12 +19438,12 @@ rjd3filters 2.4.0
 rjd3highfreq 3.0.1
 rjd3jars 0.0.7
 rjd3production 1.2.0
-rjd3providers 3.9.0
+rjd3providers 3.10.0
 rjd3qr 0.4.2
 rjd3toolkit 3.10.0
 rjd3tramoseats 3.10.0
 rjd3workspace 3.9.0
-rjd3x13 3.9.0
+rjd3x13 3.10.0
 rjd3xjars 0.1.2
 RJDBC 0.2-10
 RJDemetra 0.2.8
@@ -25820,7 +25820,7 @@ xegaGpGene 1.0.0.3
 xegaMigration 0.5.0.4
 xegaPermGene 1.0.0.2
 xegaPopulation 1.0.0.16
-xegaSelectGene 1.0.0.4
+xegaSelectGene 1.0.0.5
 xemd 0.2.0
 xesreadR 0.2.3
 xfun 0.63

@@ -6903,7 +6903,7 @@ ExtendedLaplace 0.1.6
 exteriorMatch 1.0.0
 extlasso 0.3
 ExtMallows 0.1.0
-extr 1.1.1
+extr 1.2.0
 extractFAERS 0.1.4
 ExtractTrainData 9.1.6
 extraDistr 1.10.0.5
@@ -7667,7 +7667,7 @@ fmridesign 0.7.0
 fmrihrf 0.5.0
 fmriqa 0.5.0
 fMRIscrub 0.15.0
-fMRItools 0.9.2
+fMRItools 0.10.1
 fmsb 0.7.8
 FMsmsnReg 1.0
 FMStable 0.1-4

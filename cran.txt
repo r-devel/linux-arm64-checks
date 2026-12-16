@@ -18275,7 +18275,7 @@ rar 0.0.3
 rare 0.1.2
 RareComb 1.1
 rareflow 0.1.0
-rarefun 0.1.0
+rarefun 0.2.0
 rareNMtests 1.2
 rarestR 1.1.1
 raretrans 1.0.5
@@ -22593,7 +22593,7 @@ ssadequacy 0.1.0
 SSAforecast 0.1.1
 ssanv 1.1
 Ssarkartrim 1.0.0
-ssBartik 0.1.1
+ssBartik 0.2.2
 SSBtools 1.9.1
 ssc 2.1-0
 sscor 0.2.1

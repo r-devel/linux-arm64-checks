@@ -491,6 +491,7 @@ allocation 0.1.0
 allofus 1.3.0
 allometry 0.2.0
 allomr 0.3.0
+allostaticR 0.1.0
 Allspice 1.0.7
 ALLSPICER 0.1.9
 alluvial 0.1-2
@@ -4450,7 +4451,7 @@ CTTShiny 0.1
 CTTvis 0.1.1
 ctv 1.0-1
 CTxCC 0.4.0
-ctxR 1.1.3
+ctxR 1.2.0
 ctypesio 0.1.3
 CUB 1.1.5
 cubar 1.2.0
@@ -5056,6 +5057,7 @@ DepthProc 2.1.6
 depthR 0.1.8
 depthTools 0.7
 DER 1.5
+derank 0.1.2
 DeRezende.Ferreira 0.1.2
 Deriv 4.3.6
 deriva 0.2.0
@@ -5923,7 +5925,7 @@ DysPIAData 0.1.2
 DySS 1.0.1
 e1071 1.7-17
 E2E 0.1.3
-e2tree 1.2.0
+e2tree 1.3.1
 eadrm 0.1.4
 eaf 2.5.2
 Eagle 2.5
@@ -10048,6 +10050,7 @@ HOasso 1.0.1
 hobbs 0.4.5
 hoboR 1.1.0
 hockeystick 1.0.0
+hodgerank 0.1.0
 HodgesTools 1.0.0
 HOIF 0.2.0
 HOIFCar 1.1.1
@@ -11910,6 +11913,7 @@ lettervalue 0.2.1
 leunbachR 0.1.0
 levelSets 0.8.2
 levitate 0.2.2
+LEWIS 0.1.0
 LexFindR 1.1.0
 lexicon 1.3.2
 lexiconPT 0.1.0
@@ -18418,7 +18422,7 @@ Rcapture 1.4-4
 RCarb 0.1.8
 rcarbon 1.5.2
 rcartocolor 2.2.0
-Rcatch22 0.2.5
+Rcatch22 1.0.0
 rcatfish 1.0.6
 RCaucTile 1.0.4
 RcausalEGM 0.3.3
@@ -19445,7 +19449,7 @@ rjd3providers 3.10.0
 rjd3qr 0.4.2
 rjd3toolkit 3.10.0
 rjd3tramoseats 3.10.0
-rjd3workspace 3.9.0
+rjd3workspace 3.10.0
 rjd3x13 3.10.0
 rjd3xjars 0.1.2
 RJDBC 0.2-10
@@ -21113,7 +21117,7 @@ sensmediation 0.3.1
 sensobol 1.2.0
 SensoMineR 1.28
 sensorLeak 0.1.0
-sensortowerR 2.1.0
+sensortowerR 2.2.0
 sensory 1.1
 SensoryDataSets 0.1.0
 SenSpe 1.3
@@ -21371,7 +21375,7 @@ shinydbauth 1.0.0.1
 shinydisconnect 0.1.1
 shinyDND 0.1.0
 shinydrive 0.1.5
-shinyds 0.7.3
+shinyds 0.8.0
 shinyDTC 0.1.0
 shinyEditor 1.0.0
 shinyEffects 0.2.0

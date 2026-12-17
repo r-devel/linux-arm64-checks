@@ -164,7 +164,7 @@ adaptDiag 0.1.1
 AdaptGauss 1.6
 AdaptHyCensor 0.1.0
 AdaptiveBoxplot 0.1.1
-AdaptiveGlasso 1.0.0
+AdaptiveGlasso 1.1.0
 adaptiveGPCA 0.1.3
 adaptivetau 2.3-2
 AdaptiveTrialsR 0.1.2
@@ -2371,7 +2371,7 @@ BSSoverSpace 0.1.0
 BSSprep 0.1
 bst 0.3-24
 Bstergm 0.1.0
-BSTFA 0.1.2
+BSTFA 0.2.0
 bsTools 1.0.5
 bstrl 1.0.2
 bsts 0.9.11
@@ -2562,7 +2562,7 @@ canpumf 0.7.0
 cansim 0.5.1
 Canton 0.0.8
 cantrends 0.1.0
-canvasXpress 1.74.3
+canvasXpress 1.76.0
 canvasXpress.data 1.34.2
 canvasXpressDashboards 0.1.1
 CAOP.RAA.2024 0.0.5
@@ -7039,7 +7039,7 @@ faissR 0.1
 fake 1.5.0
 FakeDataR 0.2.2
 fakemake 1.11.1
-fakir 1.0.0
+fakir 1.1.0
 fakmct 0.1.0
 falcon 0.2
 falconx 0.2
@@ -9501,7 +9501,7 @@ gscramble 1.0.2
 GSD 1.0.0
 GSDA 1.0
 gsDesign 4.0.0
-gsDesign2 1.2.0
+gsDesign2 1.3.0
 gsDesignNB 1.0.0
 gsDesignTune 0.1.0
 GSE 4.2-4
@@ -24118,7 +24118,7 @@ titeIR 0.1.0
 titrationCurves 0.1.0
 Tivy 0.1.1
 TKApprox 0.1.0
-TKCat 1.3.0
+TKCat 1.5.3
 tkImgR 0.0.5
 tkrplot 0.0-32
 tkRplotR 0.1.7

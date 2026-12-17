@@ -122,7 +122,7 @@ actiquantiles 0.1.0
 actiread 0.10.0
 actiRhythm 0.1.0
 actisensorlog 0.3.0
-actisomni 0.5.0
+actisomni 0.6.0
 activAnalyzer 2.1.2
 activatr 0.2.1
 ActiveDriver 1.0.0
@@ -1203,7 +1203,7 @@ Ball 1.3.13
 ballast 0.7.4
 BALLI 0.2.0
 BallMapper 0.2.0
-balnet 0.0.4
+balnet 0.0.5
 BaM 1.0.3
 bama 1.3.1
 BAMBI 2.3.7
@@ -1341,7 +1341,7 @@ BayesDissolution 0.2.1
 bayesDP 1.3.9
 bayesefa 0.0.0.6
 bayesEO 0.2.2
-BayesERtools 0.2.7
+BayesERtools 0.2.8
 BayesESS 0.1.19
 bayesestdft 1.0.0
 BayesFactor 0.9.12-4.8
@@ -9064,7 +9064,7 @@ glmxdiag 1.0.0
 globalKinhom 0.1.10
 GlobalOptions 0.1.4
 globalOptTests 1.1
-globals 0.20.0
+globals 0.21.0
 globaltrends 0.2.1
 globe 1.2-0
 glober 1.0
@@ -19776,7 +19776,7 @@ robusttseq 0.1.0
 robustvarComp 0.1-7
 RobustVis 0.1.2
 robustX 1.2-8
-robview 0.1.0
+robview 0.1.1
 robvis 0.3.1
 Robyn 3.12.1
 ROCaggregator 1.0.1
@@ -23705,7 +23705,7 @@ TestGardener 3.3.6
 TestGenerator 0.9.0
 TestIndVars 0.1.0
 TestingSimilarity 1.1
-testit 1.3
+testit 1.4
 testmath 0.1.0
 TestNet 1.0
 TestREnlme 0.2.0

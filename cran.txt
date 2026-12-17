@@ -4608,7 +4608,7 @@ DALEX 2.5.4
 DALEXtra 2.3.1
 DALSM 0.9.1
 daltoolbox 1.5.757
-daltoolboxdp 1.10.747
+daltoolboxdp 1.12.767
 DALY 1.5.0
 dam 0.0.1
 DamageDetective 1.0.0
@@ -5900,7 +5900,7 @@ dyndimred 1.0.4
 dynemu 1.0.2
 Dynet 0.5.1
 dynetNLAResistance 0.1.0
-DynForest 1.2.0
+DynForest 1.3.0
 dyngen 1.1.1
 dynlm 0.3-6
 dynmix 2.2
@@ -23477,7 +23477,7 @@ TailRank 3.2.6
 tailTransform 2.0.0
 taipan 0.1.2
 TALBAS 0.0.0.2
-talib 0.9-5
+talib 0.9-6
 talkr 0.1.3
 tall 1.1.0
 TAM 4.3-25

@@ -33,6 +33,7 @@ quartodown,0.1.1,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/
 recmap,1.0.20,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/recmap
 retistruct,0.8.1,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/retistruct
 rxode2lincmt,0.1.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/rxode2lincmt
+sapfluxnetr,0.1.5,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/sapfluxnetr
 scimesh,0.4.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/scimesh
 singleRcapture,1.1.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/singleRcapture
 taxonomizr,0.11.1,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/taxonomizr

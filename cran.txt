@@ -15029,7 +15029,7 @@ noah 0.1.0
 NobBS 1.1.1
 noctua 2.7.0
 nocturn 1.2.1
-nodbi 0.15.0
+nodbi 0.15.1
 node2vec 0.1.0
 nodeSub 1.2.9
 nodiv 1.4.4
@@ -16856,7 +16856,7 @@ pmsesampling 0.1.1
 pmsims 1.1.1
 pmultinom 1.0.0
 pmvalsampsize 0.1.0
-pmwg 0.2.7
+pmwg 0.3.1
 PMwR 1.3-1
 pmxcode 0.3.2
 pmxcv 0.0.2
@@ -19383,7 +19383,7 @@ rintrojs 0.3.4
 rio 1.3.1
 rioja 1.0-7
 rioplot 1.1.2
-riot 1.2.2
+riot 1.2.3
 rip.opencv 0.3-1
 ripc 1.0.0
 ripserr 1.0.0

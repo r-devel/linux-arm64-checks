@@ -23864,7 +23864,7 @@ thinkr 0.16
 thinr 0.3.0
 this.path 2.8.0
 thisplot 0.4.6
-thisutils 0.5.3
+thisutils 0.5.4
 thor 1.2.0
 thorn 0.2.0
 THREC 1.0.0

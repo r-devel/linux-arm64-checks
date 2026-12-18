@@ -1958,7 +1958,6 @@ bivgeom 1.0
 BivKLD 0.1.0
 BivLaplaceRL 1.0.0
 bivpois 1.2
-BivRec 1.2.1
 BivRegBLS 1.1.1
 bivrp 1.2-2
 BivUnifBin 1.3.3

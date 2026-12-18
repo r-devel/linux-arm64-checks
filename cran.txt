@@ -8102,6 +8102,7 @@ GAD 2.0
 GADAG 0.99.1
 gadget3 1.1-0
 gadjid 0.1.0
+gaffke 0.1.2
 GAGAs 0.6.2
 GAGBLUP 1.0
 gageRR 0.1.0
@@ -11836,6 +11837,7 @@ leafareaR 0.0.1
 leafdown 1.2.0
 leafem 0.2.5
 leafgl 0.2.4
+LeafInjuryR 0.2.2
 leaflegend 1.3.0
 leaflet 2.2.3
 leaflet.extras 2.1.0
@@ -16088,6 +16090,7 @@ pastboon 0.1.4
 pastclim 2.2.0
 pasteAsComment 0.2.1
 pastecs 1.4.2
+PastMoments 0.1.1
 PASWR 1.3
 PASWR2 1.0.5
 patchDVI 1.11.3
@@ -18430,6 +18433,7 @@ Rcatch22 1.0.0
 rcatfish 1.0.6
 RCaucTile 1.0.4
 RcausalEGM 0.3.3
+Rcausality 0.0.12
 rCausalMGM 1.0.1
 rcausim 0.1.1
 rCBA 0.4.3
@@ -21360,6 +21364,7 @@ shinybrms 1.8.1
 shinybrowser 1.0.0
 shinyBS 0.65.0
 shinybusy 0.4.0
+shinybws 0.1.1
 shinyChakraSlider 0.1.0
 shinyChakraUI 1.1.1
 shinychat 0.5.1

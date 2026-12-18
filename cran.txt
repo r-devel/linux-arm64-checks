@@ -261,7 +261,7 @@ ADPF 0.0.1
 adplots 0.1.0
 adproclus 2.0.1
 adpss 0.1.2
-adrftools 0.1.0
+adrftools 0.2.0
 ads 1.5-12
 adsasi 0.9.0.2
 adsDataHubR 0.1.1
@@ -5880,7 +5880,7 @@ DYM 0.2
 DyMEP 0.1.2
 dymo 2.0.0
 dyn 0.2-11.0
-Dyn4cast 11.11.28-2
+Dyn4cast 11.11.28-3
 dynafluxr 1.0.1
 dynamac 0.1.12
 dynamicmultiplex 1.4.0
@@ -18242,7 +18242,7 @@ RANN 2.6.3
 RANSAC 0.1.0
 RAP 1.2.2
 Rapi 1.0.6
-rapiclient 0.1.8
+rapiclient 0.1.9
 RApiDatetime 0.0.11
 rapidcodeR 0.1.1
 RapidFuzz 1.2.0
@@ -18541,7 +18541,7 @@ RcppAlgos 2.10.5
 RcppAMGCL 0.1.1
 RcppAnnoy 0.0.23
 RcppAPT 0.0.10
-RcppArmadillo 15.8.0-1
+RcppArmadillo 15.8.1-1
 RcppArray 0.3.1
 Rcppautodiff 0.1.1
 RcppBDT 0.2.8
@@ -20819,7 +20819,7 @@ SCOR 1.1.2
 score 1.0.2
 scorecard 0.4.6
 scorecardModelUtils 0.0.1.0
-scorecraft 0.3.3
+scorecraft 0.3.5
 scoredec 0.1.2
 ScoreEB 0.1.1
 scorematchingad 0.1.6

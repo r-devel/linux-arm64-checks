@@ -9,6 +9,7 @@ RTriangle,1.6-0.15,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tre
 Rbeast,1.0.2,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/Rbeast
 RcppTrust,0.2.2,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/RcppTrust
 VFP,1.5,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/VFP
+VMDecomp,1.0.3,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/VMDecomp
 VSURF,1.2.2,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/VSURF
 baggr,0.8.2,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/baggr
 blocking,1.0.3,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/blocking

@@ -3014,7 +3014,7 @@ ChauBoxplot 1.0.0
 chcd 0.1.1
 cheapr 1.5.2
 cheatsheet 0.1.2
-chebpol 3.0.0
+chebpol 3.0.1
 checkarg 0.1.0
 checkCLI 1.0
 CheckDigit 1.0.0
@@ -3315,7 +3315,7 @@ clinDataReview 1.6.2
 clinDR 2.5.3
 clinfun 1.1.6
 clinical 0.1
-clinicalfair 0.1.0
+clinicalfair 0.2.0
 clinicalomicsdbR 1.0.6
 clinicalsignificance 3.0.0
 ClinicalTrialSummary 1.1.1
@@ -4015,7 +4015,7 @@ coreNLP 0.4-3
 Coreset 1.0.0
 coreSim 0.2.4
 coresynth 1.2.0
-coreval 0.4.0
+coreval 0.4.1
 corHMM 2.8
 corkscrew 1.1
 corlink 1.0.0
@@ -4114,7 +4114,7 @@ countSTAR 1.2.1
 countts 0.1.0
 countyhealthR 0.1.5
 coupling 0.1
-couplr 2.0.0
+couplr 2.1.2
 courieR 0.3.3
 coursekata 0.21.0
 covadap 1.0.1
@@ -5936,7 +5936,7 @@ eAnalytics 0.4
 eansearch 1.0.0
 earlygating 1.1
 earth 5.3.6
-earthdatalogin 0.0.6
+earthdatalogin 0.0.7
 earthtide 0.1.8
 earthtones 0.2.0
 earthUI 0.8.0
@@ -9726,7 +9726,7 @@ hatemicoint 1.1.0
 hatsurvey 1.1.1
 HausdorffGoF 0.3.1
 havel 0.1.2
-haven 2.6.0
+haven 2.6.1
 HawaSpatial 0.1.10
 hawkes 0.0-4
 hawkesbow 1.0.3
@@ -11348,7 +11348,7 @@ KappaGUI 2.0.2
 kappalab 0.4-12
 kappaSize 1.2
 karaoke 3.0
-kardl 2.0.6
+kardl 2.2.0
 Karen 1.0
 karlen 0.0.2
 KarsTS 2.4.1
@@ -12099,7 +12099,7 @@ listviewer 4.0.0
 listWithDefaults 1.2.0
 lit 1.0.1
 lite 1.1.1
-litedown 1.0
+litedown 1.1
 liteformats 0.2.0
 liteq 1.2.0
 literanger 0.2.0
@@ -14541,7 +14541,7 @@ naaccr 3.1.1
 nabla 0.7.2
 nabor 0.5.0
 NAC 0.1.0
-NACHO 3.0.2
+NACHO 3.0.3
 NADA 1.6-1.2
 NADA2 2.0.2
 nadaverse 0.2.0
@@ -15321,7 +15321,7 @@ occCite 0.6.3
 occumb 1.3.0
 occupancy 1.2
 occupationMeasurement 0.3.2
-OccurrenceCleaner 0.3.0
+OccurrenceCleaner 0.4.0
 ocd 1.1
 oce 1.8-4
 oceanexplorer 0.1.1
@@ -18701,7 +18701,7 @@ rdracor 1.1.0
 rdrobust 4.1.3
 Rdrw 1.0.6
 rdryad 1.0.0
-RDS 0.9-11
+RDS 0.9-12
 Rdsdp 1.0.6
 rdss 1.0.16
 RDSsamplesize 0.5.0
@@ -19134,7 +19134,7 @@ restimizeapi 1.0.0
 RESTK 1.0.2
 RestoreNet 1.0.1
 restrictR 0.3.0
-restriktor 0.6-50
+restriktor 0.7
 RestRserve 1.2.4
 result 0.1.0
 resultcheck 0.3.3
@@ -19992,7 +19992,7 @@ RPhosFate 2.0.1
 rphylo 0.1.1
 Rphylopars 0.3.10
 rphylopic 1.7.0
-rpic 0.12.1
+rpic 0.20.0
 rpinterest 0.3.1
 rpisco 0.1.1
 RPIV 1.1.1
@@ -21075,7 +21075,7 @@ semfindr 0.2.1
 semFromKeys 0.6.0
 semgram 0.1.0
 SEMgraph 1.2.4
-semhelpinghands 0.1.15
+semhelpinghands 0.1.16
 semicmprskcoxmsm 0.2.0
 SemiCompRisks 3.4
 semicontMANOVA 0.2-1
@@ -23408,7 +23408,7 @@ synthesisr 0.4.1
 synthesizer 0.6.0
 SynthesizerPlus 0.4.0
 SynthETIC 1.1.2
-syntheticdata 0.1.0
+syntheticdata 0.1.2
 synthpop 1.9-3
 synthReturn 1.0.0
 SynthTools 1.0.1
@@ -24370,7 +24370,7 @@ transGFM 1.0.2
 TransHDM 1.1.6
 Transition 1.0.3
 transitiontrees 0.2.0
-transittraj 1.2.0
+transittraj 1.2.1
 translate.logit 1.0.2
 translit.uk 1.0.2
 transltr 0.1.0
@@ -25013,7 +25013,7 @@ uwot 0.2.5
 uxr 0.2.0
 uygeo 0.1.0
 V8 8.3.0
-vacalibration 2.2
+vacalibration 2.3.1
 vaccinationimpact 0.1.0
 vaccine 1.4.0
 vaccineff 1.0.4

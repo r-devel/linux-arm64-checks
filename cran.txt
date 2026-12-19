@@ -2899,7 +2899,7 @@ CePa 0.8.2
 CepalStatR 0.9.0
 cepiigeodist 0.1
 cepip 0.1.0
-cepiweek 0.2.0
+cepiweek 0.3.0
 cepp 1.7
 cepR 0.1.2
 cepreader 1.3-0
@@ -4611,7 +4611,7 @@ DALEX 2.5.4
 DALEXtra 2.3.1
 DALSM 0.9.1
 daltoolbox 1.5.757
-daltoolboxdp 1.12.767
+daltoolboxdp 1.12.767.1
 DALY 1.5.0
 dam 0.0.1
 DamageDetective 1.0.0
@@ -4838,7 +4838,7 @@ dcmodify 0.9.0
 dcmstan 0.1.2
 dcorBSS 1.0-1
 dcortools 0.2.2
-dcorVS 1.1
+dcorVS 1.2
 dcov 0.1.1
 dCovTS 1.5
 DCPO 0.5.3
@@ -5750,7 +5750,7 @@ dsge 1.2.0
 DSGEr 1.3.1
 DSI 1.8.0
 dsims 1.0.6
-DSIR 0.15.0
+DSIR 1.0.0
 DSjobtracker 2.0.0
 DSL 0.1-7
 dslabs 0.9.1
@@ -6745,6 +6745,7 @@ evbsreg 1.2.3
 eVCGsampler 1.2.1
 EVchargcost 0.1.0
 evclass 2.0.2
+evclust 2.0.4
 EvCombR 0.1-4
 evd 2.3-7.1
 evdbayes 1.1-3
@@ -6789,6 +6790,7 @@ evoper 0.7.0
 EvoPhylo 0.3.6
 evoTS 1.0.3
 evprof 1.2.0
+evreg 1.1.2
 evsim 1.7.1
 evt0 1.1.5
 evtree 1.0-8
@@ -9059,7 +9061,7 @@ glmpca 0.2.0
 glmpermu 0.0.1
 GLMsData 1.4
 GlmSimulatoR 1.0.0
-glmSTARMA 1.1.0
+glmSTARMA 1.2.0
 glmtlp 2.0.3
 glmtoolbox 0.1.12
 glmtrans 2.1.0
@@ -11519,7 +11521,7 @@ KnockoffHybrid 1.0.1
 KnockoffTrio 1.1.0
 knotR 1.0-4
 KnowBR 2.2
-kntnr 0.4.4
+kntnr 0.5.0
 KoboconnectR 2.0.0
 KODAMA 3.3
 KOFM 1.1.1
@@ -13675,7 +13677,7 @@ mlr3 1.8.0
 mlr3automl 0.1.0
 mlr3batchmark 0.2.2
 mlr3benchmark 0.1.8
-mlr3cluster 0.7.0
+mlr3cluster 0.8.0
 mlr3cmprsk 0.0.9
 mlr3data 0.9.0
 mlr3db 0.7.3
@@ -18436,7 +18438,7 @@ Rcatch22 1.0.0
 rcatfish 1.0.6
 RCaucTile 1.0.4
 RcausalEGM 0.3.3
-Rcausality 0.0.12
+Rcausality 0.0.13
 rCausalMGM 1.0.1
 rcausim 0.1.1
 rCBA 0.4.3
@@ -19415,7 +19417,7 @@ riskParityPortfolio 0.2.2
 RiskPortfolios 2.1.8
 riskpred 1.0.1
 riskPredictClustData 0.2.7
-riskRegression 2026.03.11
+riskRegression 2026.12.19
 risks 0.4.3
 riskscores 1.3.1
 RiskScorescvd 0.4.0
@@ -20254,7 +20256,7 @@ rsurvstat 0.1.5
 rsvd 2.0.0
 rsvddpd 1.0.1
 rsvg 2.7.0
-rswipl 10.1.16
+rswipl 11.1.2
 RSYC 0.2.0
 Rsymphony 0.1-33
 rsyncrosim 2.1.13
@@ -23211,7 +23213,7 @@ survIDINRI 1.1-2
 survidm 1.3.3
 SurviMChd 0.1.3
 SurvImpute 0.1.0
-survinger 0.1.1.1
+survinger 0.1.2
 surviv 0.1.3
 survival 3.8-13
 SurvivalClusteringTree 1.1.3
@@ -24395,7 +24397,7 @@ trawl 0.2.2
 trc 0.2
 TRD 1.1
 trdist 1.0.1
-treasury 0.7.0
+treasury 0.7.1
 TreatmentPatterns 3.1.2
 treats 1.1.6
 TREDesigns 1.0.1

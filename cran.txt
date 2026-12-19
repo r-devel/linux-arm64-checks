@@ -445,7 +445,7 @@ akc 0.9.9.3
 Ake 1.0.2
 akiFlagger 0.3.0
 akima 0.6-3.6
-akin 0.3.7
+akin 0.3.8
 akmbiclust 0.1.0
 alabama 2025.1.0
 alakazam 1.6.0
@@ -822,6 +822,7 @@ arg 0.2.1
 ArgentinAPI 0.2.1
 Argentum 2.1.0
 ARGHelpR 1.0.1
+argitect 0.1.0
 argminCS 1.1.0
 argo 3.0.3
 argoFloats 1.0.11
@@ -7566,6 +7567,7 @@ flexclust 1.5.0
 flexCountReg 1.0.0
 flexdashboard 0.6.3
 FlexDir 1.0
+flexFD 1.0
 flexFitR 1.2.4
 FlexGAM 0.7.2
 flexhaz 0.5.3
@@ -7917,6 +7919,7 @@ FrF2.catlg128 1.2-4
 frheritage 0.1.2
 FRI 1.0
 frictionless 2.0.1
+friendlycells 1.0.0
 friendlynumber 1.0.0
 friends 0.1.0
 fritools 4.7.0
@@ -8673,6 +8676,7 @@ ggeasy 0.1.6
 GGEBiplots 0.1.3
 ggEDA 0.3.0
 ggeffects 2.4.0
+ggelato 0.1.0
 ggenealogy 1.0.3
 GGenemy 0.1.0
 ggerror 1.0.0
@@ -12257,6 +12261,7 @@ LogicForest 2.1.6
 LogicReg 1.6.6
 logihist 1.1
 login 0.9.3
+LogisNormIntegral 0.2.10
 logistf 1.26.1
 logistic4p 1.6
 LogisticCopula 0.1.0
@@ -12675,6 +12680,7 @@ marginalizedRisk 2024.5-17
 MarginalMaxTest 1.0.1
 MarginalMediation 0.7.3
 marginme 0.1.2
+marginplyr 0.1.0
 margins 0.3.28
 marimekko 0.1.0
 MarineChain 1.1.0
@@ -13234,6 +13240,7 @@ metricT 0.2.2
 metrictrails 1.0.0
 metrix 1.1.0
 metro 0.9.3
+metrodag 0.3.0
 metRology 0.9-29-2
 metropolis 0.1.8
 metrosp 2.1.0
@@ -13831,6 +13838,7 @@ modeldiagramR 0.2.1
 modelenv 0.2.0
 Modeler 3.4.11
 modelfree 1.2.1
+modelgate 0.7.0
 modelimpact 1.1.0
 modelimportance 0.1.0
 modeLLtest 1.0.6
@@ -14880,6 +14888,7 @@ NHSRdatasets 1.0.0
 NHSRplotthedots 0.2.3
 NHSRwaitinglist 0.1.2
 nhstplot 1.4.2
+NHSWaitRisk 0.1.0
 niaidMI 1.1.0
 niarules 0.3.1
 nic 0.0.2
@@ -21570,6 +21579,7 @@ sigugr 1.0.0
 SIHR 2.1.1
 SII 1.3.0
 siie 0.4.0
+sikdr 0.1.0
 siland 3.0.2
 silentema 1.0.0
 SILFS 0.1.0
@@ -23192,6 +23202,7 @@ surveydown 1.4.0
 surveyexplorer 0.2.0
 surveyframe 0.4.3
 surveygraph 1.0.0
+surveyIDmasker 0.3.2
 SurveyNCD 0.4.0
 surveynnet 1.0.1
 surveyplanning 4.1
@@ -24395,6 +24406,7 @@ traveltime 1.0.0
 traveltimeR 1.3.1
 trawl 0.2.2
 trc 0.2
+trca 0.1.0
 TRD 1.1
 trdist 1.0.1
 treasury 0.7.1
@@ -24791,7 +24803,7 @@ ucminf 1.2.3
 ucminfcpp 1.0.0
 UComp 7.0.0
 UCR.ColumnNames 0.1.0
-UCSCXenaShiny 2.2.1
+UCSCXenaShiny 2.3.0
 UCSCXenaTools 1.7.0
 uddbart 0.2.0
 UdderQuarterInfectionData 1.0.0
@@ -24901,6 +24913,7 @@ unival 1.1.0
 univariateML 1.5.0
 UniversalCVI 2.0.0
 universals 0.0.5
+UniversalShrink 0.1.1
 univOutl 0.6.0
 UnivRNG 1.2.3
 unix 1.6.0
@@ -25323,7 +25336,7 @@ VLF 1.1-3
 VLMC 1.4-6
 VLMCX 1.0
 VLTimeCausality 0.1.5
-VMDecomp 1.0.2
+VMDecomp 1.0.3
 VMDML 0.1.1
 vmdTDNN 0.1.1
 vmeasur 0.1.4

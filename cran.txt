@@ -11759,7 +11759,6 @@ lavaan.shiny 1.2
 lavaanExtra 0.2.2
 lavaangui 0.4.0
 lavaanPlot 0.8.1
-lavacreg 0.2-2
 lavaSearch2 2.0.3
 lavDiag 0.2.0
 lavinteract 0.5.3

@@ -5699,7 +5699,7 @@ drlate 0.3.1
 drMAIC 0.1.0
 drmeta 0.2.3
 drmTMB 0.7.0
-drogonR 0.1.9
+drogonR 0.2.0
 droll 0.1.0
 DRomics 2.6.3
 drone 1.0.0
@@ -8857,7 +8857,7 @@ ggsom 0.4.0
 ggspark 0.0.2
 ggspatial 1.1.11
 ggspec 0.1.0
-ggspectra 0.4.1
+ggspectra 0.4.2
 ggsql 0.5.2
 ggstackedsurv 0.1.0
 ggstackplot 0.4.1

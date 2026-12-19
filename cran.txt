@@ -1850,7 +1850,7 @@ biocharkit 0.3.0
 biocharkitgui 0.3.1
 bioclients 0.2.0
 bioclim 0.4.0
-BiocManager 1.30.27
+BiocManager 1.30.28
 biocohort 0.2.0
 biocompute 1.1.1
 BioCro 3.4.0
@@ -7177,7 +7177,7 @@ fastsae 0.1.0
 FastSegmentation 0.0.1
 FastStepGraph 0.1.1
 FastSurvival 2.1.0
-fastText 1.0.8
+fastText 1.0.9
 fastTextR 2.1.1
 fasttime 1.1-0
 fastTopics 0.7-38
@@ -12533,7 +12533,7 @@ maGUI 4.0
 maicChecks 0.3.0
 maicplus 0.1.2
 MAICtools 0.1.1
-maidr 0.5.0
+maidr 0.6.1
 MAIHDA 0.3.1
 mailchimpR 0.1.0
 mailmerge 0.2.5
@@ -16529,7 +16529,7 @@ phonTools 0.2-2.2
 phontrast 2.5.0
 phoring 0.1.0
 phosphoricons 0.2.1
-photobiology 0.14.3
+photobiology 0.14.4
 photobiologyFilters 0.6.1
 photobiologyInOut 0.4.33
 photobiologyLamps 0.5.3
@@ -24781,7 +24781,7 @@ ubair 1.1.1
 UBayFS 1.0
 UBCRM 1.0.3
 ubiquity 2.1.0
-ubms 1.2.9
+ubms 1.2.10
 UBStats 0.4.3
 uci 1.0.0
 ucie 1.0.2
@@ -25848,7 +25848,7 @@ xegaDfGene 1.0.0.10
 xegaGaGene 1.0.0.8
 xegaGeGene 1.0.0.3
 xegaGpGene 1.0.0.3
-xegaMigration 0.5.0.4
+xegaMigration 0.5.0.5
 xegaPermGene 1.0.0.2
 xegaPopulation 1.0.0.18
 xegaSelectGene 1.0.0.5

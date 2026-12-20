@@ -2669,7 +2669,7 @@ cata 0.1.2.0
 CATAcode 1.0.1
 catalog 0.1.1
 catalytic 0.1.0
-cataScience 3.0.0
+cataScience 3.1.0
 CatastRo 1.1.0
 catch 1.0.1
 catchmentACS 0.6.0
@@ -6854,7 +6854,7 @@ ExhaustiveSearch 1.0.2
 exif 0.1.1
 exifr 0.3.2
 exiftoolr 0.2.10
-exmort 0.1.2
+exmort 0.3.1
 exnexSurv 1.5.0
 ExNRuleEnsemble 0.1.1
 exoplanetdata 0.1.0
@@ -18025,7 +18025,7 @@ QZ 0.2-4
 R.AlphA.Home 2.0.2
 R.cache 0.17.0
 R.ComDim 1.0.0
-R.devices 2.17.4
+R.devices 2.18.0
 R.filesets 2.15.1
 R.huge 0.10.1
 r.jive 2.4
@@ -25705,7 +25705,7 @@ withdots 0.1.1
 wither 0.1.0
 withr 3.0.3
 wizaRdry 0.6.16
-wjake 1.0.1
+wjake 1.1.0
 wk 0.9.5
 wkb 0.4-0
 wkpool 0.5.0

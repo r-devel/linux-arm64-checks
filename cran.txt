@@ -12122,7 +12122,7 @@ LJmp3converter 1.0.7
 ljr 1.4-0
 LKT 1.7.0
 llama 0.10.1
-llamaR 0.2.6
+llamaR 0.2.7
 llm.api 0.2.0
 LLMAgentR 0.3.2
 llmClassificR 0.2.5

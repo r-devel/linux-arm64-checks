@@ -1,6 +1,6 @@
 # minpack.lm 1.3-0
 
-Latest run: 2026-12-17: https://github.com/r-devel/linux-arm64-checks/actions/runs/50039037638
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50559879639
 
 ```
 Package: minpack.lm

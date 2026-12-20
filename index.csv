@@ -25,7 +25,6 @@ metaSEM,2.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/
 mig,2.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/mig
 minpack.lm,1.3-0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/minpack.lm
 mmap,0.6-26,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/mmap
-power.nb,0.1.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/power.nb
 profoc,1.3.4,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/profoc
 psvr,0.1.0,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/psvr
 quartodown,0.1.1,linux-arm64,https://github.com/r-devel/linux-arm64-checks/tree/HEAD/quartodown

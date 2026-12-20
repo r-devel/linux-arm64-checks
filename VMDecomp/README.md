@@ -1,6 +1,6 @@
 # VMDecomp 1.0.3
 
-Latest run: 2026-12-19: https://github.com/r-devel/linux-arm64-checks/actions/runs/50529520685
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50558337984
 
 ```
 Package: VMDecomp

@@ -1,0 +1,88 @@
+* using log directory ‘/__w/linux-arm64-checks/linux-arm64-checks/enrichedrf.Rcheck’
+* using R version 4.6.2 (2026-10-29)
+* using platform: aarch64-unknown-linux-gnu
+* R was compiled by
+    aarch64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+    GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+* running under: Ubuntu 26.04.1 LTS
+* using session charset: UTF-8
+* current time: 2026-12-20 21:54:36 UTC
+* using options ‘--no-manual --no-vignettes’
+* checking for file ‘enrichedrf/DESCRIPTION’ ... OK
+* checking extension type ... Package
+* this is package ‘enrichedrf’ version ‘0.1.2’
+* package encoding: UTF-8
+* checking package namespace information ... OK
+* checking package dependencies ... OK
+* checking if this is a source package ... OK
+* checking if there is a namespace ... OK
+* checking for executable files ... OK
+* checking for hidden files and directories ... OK
+* checking for portable file names ... OK
+* checking for sufficient/correct file permissions ... OK
+* checking whether package ‘enrichedrf’ can be installed ... OK
+* used C++ compiler: ‘aarch64-linux-gnu-g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0’
+* checking installed package size ... OK
+* checking package directory ... OK
+* checking DESCRIPTION meta-information ... OK
+* checking top-level files ... OK
+* checking for left-over files ... OK
+* checking index information ... OK
+* checking package subdirectories ... OK
+* checking code files for non-ASCII characters ... OK
+* checking R files for syntax errors ... OK
+* checking whether the package can be loaded ... OK
+* checking whether the package can be loaded with stated dependencies ... OK
+* checking whether the package can be unloaded cleanly ... OK
+* checking whether the namespace can be loaded with stated dependencies ... OK
+* checking whether the namespace can be unloaded cleanly ... OK
+* checking loading without being on the library search path ... OK
+* checking whether startup messages can be suppressed ... OK
+* checking dependencies in R code ... OK
+* checking S3 generic/method consistency ... OK
+* checking replacement functions ... OK
+* checking foreign function calls ... OK
+* checking R code for possible problems ... OK
+* checking Rd files ... OK
+* checking Rd metadata ... OK
+* checking Rd cross-references ... OK
+* checking for missing documentation entries ... OK
+* checking for code/documentation mismatches ... OK
+* checking Rd \usage sections ... OK
+* checking Rd contents ... OK
+* checking for unstated dependencies in examples ... OK
+* checking line endings in C/C++/Fortran sources/headers ... OK
+* checking compiled code ... INFO
+Note: information on .o files is not available
+* checking examples ... OK
+* checking for unstated dependencies in ‘tests’ ... OK
+* checking tests ... ERROR
+  Running ‘ref_compare.R’
+  Running ‘test-binary-unchanged.R’
+  Running ‘test-block-engines.R’
+  Running ‘test-compat.R’
+  Running ‘test-cond-standalone.R’
+  Running ‘test-ct-test.R’
+  Running ‘test-edge.R’
+  Running ‘test-engines.R’
+  Running ‘test-fit-points.R’
+  Running ‘test-interface.R’
+Running the tests in ‘tests/test-interface.R’ failed.
+Last 13 lines of output:
+  [ref_compare] value$q_value: 30 of 90 values differ; max abs 3.28e-13; max rel 2.33e-12
+  [ref_compare] value$raw_weight: 84 of 90 values differ; max abs 2.33e-12; max rel 4.11e-12
+  [ref_compare] value$weight: 90 of 90 values differ; max abs 2.88e-14; max rel 4.17e-12
+  [ref_compare] value$p_value: 36 of 90 values differ; max abs 2.22e-16; max rel 1.07e-14
+  [ref_compare] value$q_value: 19 of 90 values differ; max abs 3.33e-16; max rel 4.31e-16
+  [ref_compare] value$raw_weight: 65 of 90 values differ; max abs 4.44e-16; max rel 5.77e-15
+  [ref_compare] value$weight: 84 of 90 values differ; max abs 1.39e-17; max rel 5.63e-15
+  [ref_compare] value$p_value: 86 of 90 values differ; max abs 9.99e-16; max rel 3.59e-13
+  [ref_compare] value$q_value: 36 of 90 values differ; max abs 3.66e-15; max rel 2.59e-14
+  [ref_compare] value$raw_weight: 83 of 90 values differ; max abs 2.58e-14; max rel 3.56e-14
+  [ref_compare] value$weight: 90 of 90 values differ; max abs 3.19e-16; max rel 3.41e-14
+  [ref_compare] value$w: 240 of 1080 values differ; max abs 2.78e-17; max rel 8.36e-15
+  [ref_compare] value$w: 265 of 1080 values differ; max abs 5.55e-17; max rel 9.36e-15
+  Error: differs from reference: erf_ct_neglog; value$w: 87 of 1080 values differ beyond the tolerance; first index 721; max abs 4.24e-09; max rel 3e-06
+  Execution halted
+* DONE
+Status: 1 ERROR

@@ -1,6 +1,6 @@
 # psvr 0.1.0
 
-Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046694265
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50560261900
 
 ```
 Package: psvr

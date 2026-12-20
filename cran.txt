@@ -1489,7 +1489,7 @@ BBC 1.0.0
 bbdetection 1.0
 BBEST 0.1-9
 BBI 0.3.0
-bbk 0.14.0
+bbk 0.15.0
 bbknnR 2.0.2
 bbl 1.0.0
 BBMBC 1.0.3
@@ -2167,6 +2167,7 @@ BootMRMR 0.1
 bootnet 1.9.1
 bootPLS 1.2.0
 BootPR 1.0
+bootqcc 0.1.0
 bootruin 1.2-4
 bootStateSpace 1.0.3
 bootStepAIC 1.4-0
@@ -11267,6 +11268,7 @@ JoSAE 0.3.0
 josaplay 0.1.3
 jose 3.0.0
 jot 0.0.5
+jouriepi 1.0.0
 journalabbr 0.4.3
 journalR 0.6.0
 joyn 0.3.0
@@ -14623,7 +14625,7 @@ NAVAECI 0.1.1
 navigation 0.0.2
 navigatr 0.2.1
 nawtilus 0.1.4
-naxp 0.1.0
+naxp 0.2.0
 NB.MClust 1.1.1
 NBAloveR 0.1.3.3
 nbapalettes 0.1.0
@@ -17139,6 +17141,7 @@ powerNLSEM 0.1.2
 powerpkg 1.6
 powerPLS 0.2.2
 powerprior 1.0.0
+PowerRanger 0.1.2
 PowerSDI 1.0.0
 powerSurvEpi 0.1.5
 powertools 1.0.0
@@ -18703,6 +18706,7 @@ RDieHarder 0.2.8
 Rdimtools 1.1.4
 rdist 0.0.6
 Rdistance 4.5.0
+rdittools 0.1.0
 rdiversity 2.4.0
 rdkitpyr 0.2.1
 rdlearn 0.1.1

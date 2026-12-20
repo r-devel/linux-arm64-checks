@@ -2275,7 +2275,7 @@ breakfast 2.5
 BreakPoints 1.2
 breathtestcore 0.8.11
 breathteststan 0.8.9
-BreedReliabR 0.1.2
+BreedReliabR 0.1.3
 bReeze 0.4-4
 bregr 1.5.0
 brew 1.0-10
@@ -2367,6 +2367,7 @@ bsreg 0.0.2
 BSS 0.1.0
 BSSasymp 1.2-4
 bssbinom 1.0.0
+bssd 0.5.2
 bssm 2.0.3
 BSSoverSpace 0.1.0
 BSSprep 0.1
@@ -3760,6 +3761,7 @@ compositional.mle 2.0.1
 Compositionalasmr 1.0
 Compositionalcln 1.1
 CompositionalClust 1.4
+CompositionalCRSE 1.0
 CompositionalHDDA 1.0
 CompositionalLASSO 1.1
 CompositionalML 1.0
@@ -4771,7 +4773,7 @@ daymetr 1.7.1
 days2lessons 1.0.0
 daySupply 0.1.0
 dazdiff 0.1.0
-db2pq 0.0.4
+db2pq 0.0.5
 dbacf 0.2.8
 dbarts 0.9-34
 dbcturbo 0.3.0
@@ -5154,7 +5156,7 @@ dfeR 2.0.0
 dfexpand 0.0.2
 dfidx 0.2-0
 DFIT 1.1
-dflimit 0.4.0
+dflimit 0.6.0
 dfmirroR 2.2.0
 dfms 1.0.1
 dfmta 1.7-8
@@ -5196,6 +5198,7 @@ diagFDR 0.2.1
 diagis 0.2.3
 diagL1 1.0.1
 diagmeta 0.5-1
+diagnosticSummary 0.1.0
 DiagnostySize 0.1.0
 diagonals 6.4.0
 DiagProgMeta 0.1.1
@@ -6420,7 +6423,7 @@ enmpa 0.2.6
 enmSdmX 1.2.14
 ENMTools 1.1.5
 enpls 6.1.1
-enrichedrf 0.1.0
+enrichedrf 0.1.2
 EnrichIntersect 1.0
 enrichit 0.2.8
 enrichR 3.4
@@ -8040,6 +8043,7 @@ FunWithNumbers 1.2
 furniture 1.11.0
 furrr 0.4.0
 fusedMGM 0.1.2
+fusednet 0.2.1
 fusedTree 1.1.1
 fuseMLR 0.0.4
 fusen 0.7.2
@@ -8949,6 +8953,7 @@ giniCI 0.1.3
 GiniDecompLY 1.0.2
 GiniDistance 0.1.1
 giniVarCI 0.0.1-3
+GiniWegNeg 1.0.2
 ginormal 0.0.2
 GInSARCorW 1.15.8
 gIPFrm 3.1
@@ -9064,6 +9069,7 @@ glmpathcr 1.0.10
 glmpca 0.2.0
 glmpermu 0.0.1
 GLMsData 1.4
+glmseg 0.1.0
 GlmSimulatoR 1.0.0
 glmSTARMA 1.2.0
 glmtlp 2.0.3
@@ -9731,7 +9737,7 @@ hatchR 1.0.1
 hatemicoint 1.1.0
 hatsurvey 1.1.1
 HausdorffGoF 0.3.1
-havel 0.1.2
+havel 0.1.3
 haven 2.6.1
 HawaSpatial 0.1.10
 hawkes 0.0-4
@@ -10216,6 +10222,7 @@ hwde 0.67-3
 HWEintrinsic 1.2.3
 hwep 2.0.3
 hwig 0.0.2
+HWInfoLSTM 0.1.0
 hwordcloud 0.1.0
 hwriter 1.3.2.1
 hwsdr 1.2
@@ -11313,6 +11320,7 @@ jtdm 0.1-3
 jti 1.0.0
 jtools 2.3.2
 jubilee 0.3.3
+judgeaudit 0.1.0
 juicedown 0.1.2
 juicr 0.2
 juicyjuice 0.1.0
@@ -11797,6 +11805,7 @@ lbreg 1.3
 LBSPR 0.1.6
 lbugr 0.1.1
 LCAextend 1.3
+lcamate 0.1.1
 lcars 0.4.1
 lcc 3.2.2
 LCCkNN 0.1.0
@@ -13040,6 +13049,7 @@ MedLEA 1.0.2
 medmod 1.2.0
 medparser 0.2.0
 medrxivr 0.1.4
+medsamplesize 0.1.0
 medScan 1.0.2
 MEDseq 1.4.2
 MedxR 0.1.1
@@ -13636,6 +13646,7 @@ mlbstats 0.1.0
 MLCausal 0.1.0
 MLCIRTwithin 2.1.2
 MLCM 0.4.4
+MLCOPULA 1.1.2
 MLDataR 1.0.1
 mldr.datasets 0.4.2
 MLDS 0.5.1
@@ -14300,6 +14311,7 @@ MultiGrey 0.1.0
 multigroup.vaccine 0.1.2
 MultiGroupO 0.4.0
 MultiGroupSequential 1.1.0
+multihazard 0.1.0
 MultiJoin 0.1.1
 MultiKink 0.2.0
 multilandr 1.0.0
@@ -23915,7 +23927,7 @@ TideHarmonics 0.1-1
 Tides 2.1.1
 TideTables 0.0.3
 tidier 0.3.0
-tidyactuarial 0.2.1
+tidyactuarial 0.2.2
 tidyAML 0.0.8
 tidyaudit 0.2.1
 tidybayes 3.0.7
@@ -24724,6 +24736,7 @@ TVMVP 1.0.5
 tvR 0.3.3
 tvReg 0.5.12
 tvrmst 0.0.6
+TVSurvBART 0.0.4
 tvtools 0.0.3
 twang 2.6.2
 twangContinuous 1.0.0
@@ -25192,7 +25205,7 @@ vegan 2.7-8
 vegan3d 1.4-1
 vegawidget 0.5.0
 vegclust 2.0.3
-vegdata 1.9.18
+vegdata 2.0.0
 vegetablesSriLanka 1.1.0
 vegIndexCalc 0.1.0
 vegperiod 0.4.1
@@ -25708,6 +25721,7 @@ wizaRdry 0.6.16
 wjake 1.1.0
 wk 0.9.5
 wkb 0.4-0
+wkNNMI 1.0.1
 wkpool 0.5.0
 wktmo 1.0.5
 WLogit 2.1
@@ -25866,7 +25880,7 @@ xegaMigration 0.5.0.5
 xegaPermGene 1.0.0.2
 xegaPopulation 1.0.0.18
 xegaSelectGene 1.0.0.5
-xemd 0.2.0
+xemd 0.2.1
 xesreadR 0.2.3
 xfun 0.64
 xgb2sql 0.1.3

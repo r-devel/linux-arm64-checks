@@ -6,7 +6,7 @@
     GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
 * running under: Ubuntu 26.04.1 LTS
 * using session charset: UTF-8
-* current time: 2026-12-13 00:50:39 UTC
+* current time: 2026-12-20 00:50:21 UTC
 * using options ‘--no-manual --no-vignettes’
 * checking for file ‘windfarmGA/DESCRIPTION’ ... OK
 * this is package ‘windfarmGA’ version ‘5.0.0’
@@ -74,7 +74,7 @@ Last 13 lines of output:
    3. └─windfarmGA::genetic_algorithm(...)
    4.   └─windfarmGA::grid_area(area, resol2, proportionality)
   
-  [ FAIL 1 | WARN 0 | SKIP 2 | PASS 834 ]
+  [ FAIL 1 | WARN 4 | SKIP 2 | PASS 834 ]
   Error:
   ! Test failures.
   Execution halted

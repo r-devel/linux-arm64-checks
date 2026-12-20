@@ -1,6 +1,6 @@
 # memuse 4.2-3
 
-Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046043109
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50559562533
 
 ```
 Package: memuse

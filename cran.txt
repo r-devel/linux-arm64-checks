@@ -1249,7 +1249,6 @@ bartMachine 1.4.4
 bartMachineJARs 1.2.4
 bartMan 0.2.1
 bartXViz 1.0.11
-baRulho 2.2.0
 BAS 2.1.0
 basad 0.3.0
 base64 2.0.2
@@ -5893,7 +5892,6 @@ dynamicTreeCut 1.63-1
 dynamite 1.6.3
 DynareR 0.1.5
 dynasim 1.1
-dynaSpec 1.0.5
 dynatop 0.2.4
 dynatopGIS 0.2.5
 dynaTree 1.2-17
@@ -15416,7 +15414,6 @@ Ohit 1.0.0
 oHMMed 1.0.2
 ohoegdm 0.1.1
 OHPL 1.4.2
-ohun 1.0.5
 ohvbd 1.0.1
 oii 1.0.2.1
 OjaNP 2.0
@@ -20083,7 +20080,6 @@ Rramas 0.1-8
 rrandvec 1.0.0
 rrapply 1.2.8
 rrat 1.0.0
-Rraven 1.0.16
 rray 0.2.0
 rrBLUP 4.6.3
 RRBoost 0.2
@@ -25447,7 +25443,6 @@ wand 0.5.0
 WAnova 0.4.0
 waou 0.1.1
 warabandi 0.1.0
-warbleR 1.1.38
 WARDEN 2.0.6
 WAreg 0.1.0
 warehouseTools 0.1.4

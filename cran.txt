@@ -18480,7 +18480,7 @@ RChiSquare 1.0.0
 RchivalTag 0.2.2
 Rchoice 0.3-6
 rChoiceDialogs 1.0.6.1
-rchroma 0.2.0
+rchroma 0.3.0
 rcicr 1.6.1
 rciplot 0.1.1
 RCircos 1.2.2

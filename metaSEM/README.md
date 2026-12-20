@@ -1,6 +1,6 @@
 # metaSEM 2.0
 
-Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49046142111
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50559673180
 
 ```
 Package: metaSEM

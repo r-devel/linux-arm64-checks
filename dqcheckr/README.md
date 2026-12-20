@@ -1,6 +1,6 @@
 # dqcheckr 0.3.0
 
-Latest run: 2026-12-13: https://github.com/r-devel/linux-arm64-checks/actions/runs/49045568575
+Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50559091522
 
 ```
 Package: dqcheckr

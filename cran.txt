@@ -8079,7 +8079,7 @@ fuzzySim 4.63
 FuzzySimRes 0.4.8
 FuzzySpec 1.0.0
 FuzzyStatTra 1.0
-fuzzystring 0.0.6
+fuzzystring 0.0.7
 FuzzySTs 0.5
 fuzzySurvival 0.1.0
 fuzzyurn 0.1.0

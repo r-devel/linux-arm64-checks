@@ -2597,6 +2597,7 @@ carbondata 0.2.2
 carbondate 1.1.0
 carbonpredict 2.0.1
 carbonr 0.2.7
+carbr 0.1.0
 carcass 1.9
 card 0.1.1
 card.pro 2.3.0
@@ -12129,7 +12130,7 @@ littler 0.3.24
 liureg 1.1.3
 live 1.5.13
 livelink 0.1.1
-liver 1.32
+liver 1.33
 LJexm 1.0.5
 LJmp3converter 1.0.7
 ljr 1.4-0
@@ -17419,7 +17420,7 @@ profvis 0.4.0
 progme 0.1.0
 progress 1.2.3
 progressify 0.5.0
-progressr 1.1.0
+progressr 1.2.0
 ProgVine 0.1.0
 PROJ 0.7.0
 proj4 1.0-15
@@ -21764,6 +21765,7 @@ siniaR 0.1.1
 sinib 1.0.0
 SINRELEF.LD 1.1.0
 SINT 0.1.0
+siopr 0.1.0
 SIP 0.1.0
 SIPDIBGE 0.2.2
 SIPETool 0.1.0
@@ -23215,7 +23217,7 @@ surveycore 1.2.0
 surveyCV 0.2.0
 surveydata 0.2.8
 SurveyDefense 0.2.0
-surveydown 1.4.0
+surveydown 1.6.0
 surveyexplorer 0.2.0
 surveyframe 0.4.3
 surveygraph 1.0.0
@@ -24394,7 +24396,7 @@ transformerpalettes 0.4.0
 transformmos 0.1.0
 transformr 0.1.5
 transfR 1.1.18
-transfRgov 0.1.1
+transfRgov 0.1.2
 transGFM 1.0.2
 TransHDM 1.1.6
 Transition 1.0.3
@@ -24656,7 +24658,7 @@ tsriadditive 1.0.0
 tsrobprep 0.3.2
 TSS.RESTREND 0.3.1
 tsSelect 0.1.8
-tssim 0.2.7
+tssim 0.3.1
 TSsmoothing 0.1.0
 tsspiral 0.1.1
 TSSS 1.3.4-7

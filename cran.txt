@@ -4741,7 +4741,7 @@ datasus 0.16.2
 datasusr 0.2.0
 dataverifyr 0.1.11
 dataverse 0.3.16
-dataviewR 1.1.0
+dataviewR 1.2.0
 DataVisualizations 1.5.0
 DataViz 0.2.8
 datawizard 1.5.0
@@ -11692,7 +11692,7 @@ lambdastar 0.8.2
 lambdaTS 2.0.0
 lambdr 1.2.9
 LambertW 0.6.9-2
-lame 1.4.4
+lame 1.4.5
 laminr 1.3.2
 lamle 0.3.1
 LaMPDGP 0.1.0
@@ -18223,7 +18223,7 @@ randomForest 4.7-1.2
 randomForestExplainer 0.10.1
 randomForestRHF 2.2.0
 RandomForestsGLS 0.1.5
-randomForestSGT 2.0.0
+randomForestSGT 2.1.0
 randomForestSRC 3.10.0
 randomForestVIP 0.1.3
 RandomGaussianNB 0.2.4

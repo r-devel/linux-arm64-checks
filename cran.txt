@@ -232,7 +232,7 @@ adjustedcranlogs 0.1.0
 adjustedCurves 0.12.1
 adjustr 0.2.0
 adklakedata 0.7.1
-adlaplace 0.8.1
+adlaplace 0.8.2
 adlift 1.4-6
 ADLP 0.1.0
 admetshiny 1.1.0
@@ -294,7 +294,7 @@ AEP 0.1.4
 AER 1.2-17
 AeRobiology 2.0.4
 AeroEvapR 0.1.6
-AeroSampleR 0.3.0
+AeroSampleR 0.5.0
 aersn 0.2.3
 aesopR 0.1.0
 afc 1.5.0
@@ -3082,7 +3082,7 @@ chk 0.11.0
 chlorpromazineR 0.3.0
 CHMM 0.1.1
 chms 7.3
-chmsflow 0.1.0
+chmsflow 0.1.1
 CHNCapitalStock 0.1.1
 chngpt 2024.11-15
 CHNOSZ 2.3.0
@@ -3917,7 +3917,7 @@ contentanalysis 1.1.1
 contentid 0.0.19
 contentiousR 0.1.0
 contentValidity 0.2.0
-contentvalidR 0.4.0
+contentvalidR 1.0.2
 conText 3.0.1
 contextFind 1.0.1
 contfrac 1.1-13
@@ -9589,7 +9589,7 @@ gto 0.1.2
 gtools 3.9.5
 gtranslate 0.0.1
 gtreg 0.4.2
-gtregression 1.2.0
+gtregression 1.3.0
 gtrendshealth 1.0.1
 gtrendsR 1.5.2
 GTRT 0.1.0
@@ -10069,7 +10069,7 @@ hoardr 0.5.5
 HOasso 1.0.1
 hobbs 0.4.5
 hoboR 1.1.0
-hockeystick 1.0.0
+hockeystick 1.1.0
 hodgerank 0.1.0
 HodgesTools 1.0.0
 HOIF 0.2.0
@@ -13343,7 +13343,7 @@ mhurdle 1.3-2
 mi 1.3.3
 mi4p 1.3
 MIAmaxent 1.4.1
-miapack 0.2.0
+miapack 0.3.0
 MIC 2.0.2
 micar 1.2.0
 micd 1.1.2
@@ -17898,7 +17898,7 @@ qshap 3.1.0
 qsimulatR 1.1.1
 qslice 0.4.0
 qsplines 1.0.1
-qspquest 0.1.2
+qspquest 0.2.2
 QsRutils 0.2.1
 qst 0.1.2
 qsub 1.1.3
@@ -18723,7 +18723,7 @@ rdmulti 2.0.0
 rdnb 0.1-5
 RDnp 1.3
 rdocdump 0.3.0
-rdomains 0.7.0
+rdomains 0.8.0
 RDota2 0.1.6
 rdoxygen 1.0.0
 RDP 0.3.0
@@ -20395,7 +20395,7 @@ ruler 0.3.2
 rules 1.1.0
 RulesTools 0.1.1
 rUM 2.3.0
-rumenGP 0.2.1
+rumenGP 0.2.3
 rumidas 0.1.3
 ruminate 0.3.2
 runcharter 0.2.0

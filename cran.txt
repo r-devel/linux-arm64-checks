@@ -3135,7 +3135,7 @@ CIEE 0.1.1
 cif 0.1.1
 CIfinder 2.0.0
 ciflyr 0.1.2
-cifmodeling 1.2.4
+cifmodeling 1.2.8
 cifti 0.5.1
 ciftiTools 0.21.1
 CIM 1.0.0
@@ -8462,7 +8462,7 @@ geodiv 1.1.1
 geodl 0.4.0
 geodrawr 2.0.0
 GeodRegr 0.2.0
-geoecu 0.4.2
+geoecu 0.5.0
 geoelectrics 0.2.2
 GeoEpiAI 0.1.0
 geofacet 0.2.5
@@ -11687,7 +11687,7 @@ LaMa 3.1.0
 lambda.r 1.2.6
 lambdastar 0.8.2
 lambdaTS 2.0.0
-lambdr 1.2.5
+lambdr 1.2.9
 LambertW 0.6.9-2
 lame 1.4.4
 laminr 1.3.2
@@ -12052,7 +12052,7 @@ Linda 1.3
 LindenmayeR 0.1.13
 lindia 0.10
 LindleyPowerSeries 1.0.1
-lineagefreq 0.2.0
+lineagefreq 0.6.0
 lineager 0.1.1
 linearModel 1.1.1
 LinearRegressionMDE 1.0
@@ -15876,7 +15876,7 @@ OVtool 1.0.3
 owd 1.0-7
 owdbr 1.0.1.1
 OWEA 0.1.2
-OWEAdesign 0.6.0
+OWEAdesign 0.6.1
 OwenQ 1.0.8
 owidapi 0.1.3
 owidR 1.4.2
@@ -16115,7 +16115,7 @@ passt 0.1.3
 password 1.0-1
 pastaPlot 0.1.0
 pastboon 0.1.4
-pastclim 2.2.0
+pastclim 2.3.0
 pasteAsComment 0.2.1
 pastecs 1.4.2
 PastMoments 0.1.1
@@ -18562,7 +18562,7 @@ rconf 0.1.2
 rconfig 0.3.1
 RConics 1.1.2
 rcontroll 0.1.3
-rconvertu 1.2.2
+rconvertu 1.2.4
 Rcope 1.0.0
 rCoreGage 1.1.0
 rCoros 0.1.0
@@ -23389,7 +23389,7 @@ switchr 0.14.8
 switchSelection 2.1.0
 swjm 0.1.2
 SWMPr 2.5.3
-SWORD 0.1.0
+SWORD 0.1.1
 SwPcIndex 0.1.0
 SWTools 1.1.1
 sybilion 0.1.0

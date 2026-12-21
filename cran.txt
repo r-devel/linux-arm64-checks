@@ -1304,7 +1304,7 @@ batchmeans 1.0-4
 batchmix 2.2.2
 batchscr 0.1.0
 batchtma 0.2.0
-batchtools 0.9.18
+batchtools 0.10.0
 bate 0.1.0
 batman 0.1.0
 batsch 0.1.1
@@ -2050,7 +2050,7 @@ BLSM 0.1.1
 blsR 0.5.0
 bluebike 0.0.3
 BlueCarbon 0.1.1
-bluertopo 0.0.2
+bluertopo 0.0.3
 blueterra 0.1.0
 blueycolors 0.2.2
 blvim 0.2.0
@@ -4248,7 +4248,7 @@ cragg 0.0.1
 cramer 0.9-4
 cramR 0.1.1
 crandep 0.3.14
-crane 0.3.2
+crane 0.5.0
 crank 1.1-2
 cranlike 1.0.3
 cranlogs 2.1.1
@@ -10086,7 +10086,7 @@ Homeric 0.1-3
 hommel 1.8
 homnormal 0.1
 homologene 1.4.68.19.3.27
-homomorpheR 1.0
+homomorpheR 1.1
 HomomorphicEncryption 0.9.0
 HonestDiD 0.2.8
 hood2net 1.0.0
@@ -15182,7 +15182,7 @@ npcs 0.1.1
 npcure 0.1-5
 npcurePK 1.0-2
 npde 3.5
-npDoseResponse 0.2
+npDoseResponse 1.0
 npdsim 1.0.0
 npExact 0.2
 NPFD 1.0.2
@@ -16338,7 +16338,7 @@ pedprobr 1.2.0
 pedquant 0.2.6
 pedSimulate 1.4.3
 pedsuite 1.4.0
-pedtools 2.12.0
+pedtools 2.12.1
 pedtricks 0.5.0
 peeky 0.1.0
 PeerPerformance 2.4.1

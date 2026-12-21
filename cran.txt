@@ -18705,7 +18705,7 @@ rdian 0.1.1
 RDieHarder 0.2.8
 Rdimtools 1.1.4
 rdist 0.0.6
-Rdistance 4.5.0
+Rdistance 4.5.3
 rdittools 0.1.0
 rdiversity 2.4.0
 rdkitpyr 0.2.1
@@ -20951,7 +20951,7 @@ SDGdetector 2.7.3
 SDGLM 0.4.0
 SDI 0.1.0
 sdim 0.1.0
-SDLfilter 2.4.0
+SDLfilter 2.4.1
 sdlrm 0.1.2
 sdm 1.2-59
 SDModels 2.1.0

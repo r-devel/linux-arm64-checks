@@ -2513,6 +2513,7 @@ calendar 0.2.0
 calendR 1.2
 calendRio 0.2.1
 CALF 1.3.0
+calibcheck 0.1.0
 CALIBERrfimpute 1.0-8
 calibmsm 1.1.3
 calibrar 0.9.0
@@ -2740,7 +2741,7 @@ causalreg 0.3.0
 causalsens 0.1.3
 causalsim 0.1.0
 causalSLSE 0.4-2
-CausalSpline 0.1.0
+CausalSpline 0.2.0
 CausalState 0.10.2
 causalweight 1.1.6
 CausCor 0.1.3
@@ -13959,6 +13960,7 @@ MonotonicityTest 1.3
 monreg 0.1.4.1
 Monte.Carlo.se 0.1.1
 MonteCarloSEM 2.0.0
+monteriskr 0.1.1
 moocore 0.3.2
 MOODE 1.1.0
 moodef 1.2.0
@@ -16134,7 +16136,7 @@ patentsview 1.0.0
 pater 1.0.0
 Path.Analysis 0.1
 path.chain 1.0.0
-pathdb 0.1.0
+pathdb 0.2.0
 pathfindR 3.0.2
 pathfindR.data 2.2.0
 pathintdid 0.1.0
@@ -19616,7 +19618,7 @@ rMEA 1.2.2
 RmecabKo 0.3.0
 RMediation 1.11.3
 RMeDPower2 1.0.2
-rmedsem 1.1.0
+rmedsem 1.2.0
 rmerec 0.1.1
 rmet 0.5.0
 rmeta 3.0
@@ -21580,6 +21582,7 @@ sig 0.0-6
 SigBridgeRUtils 0.2.7
 sigclust 1.1.0.1
 SightabilityModel 1.5.5
+sightlines 0.1.0
 sigInt 0.2.0
 sigmajs 0.1.5
 sigminer 2.4.1
@@ -23027,7 +23030,7 @@ stray 0.1.1
 STREAK 1.0.0
 stream 2.0.7
 streambugs 1.4
-StreamCatTools 0.12.1
+StreamCatTools 0.12.2
 streamConnect 0.1.2
 streamDAG 1.6
 streamDepletr 0.2.0
@@ -23350,6 +23353,7 @@ svyCausalGLM 0.1.0
 svycdiff 0.2.0
 svycoxme 1.0.0
 svydiags 0.7
+svylearn 0.3.1
 svylme 1.5-1
 svyLocAdj 1.0.2
 svymargins 0.1.0

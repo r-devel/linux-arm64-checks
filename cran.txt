@@ -2965,7 +2965,7 @@ CGGP 1.0.4
 cglasso 2.0.7
 cgmanalysis 3.2.1
 CGManalyzer 1.3.1
-cgmguru 1.3.0
+cgmguru 1.3.1
 CGMissingDataR 0.0.2
 cgmquantify 0.1.0
 CGNM 0.10.0
@@ -8666,7 +8666,7 @@ ggdaynight 0.1.3
 ggdemetra 0.2.9
 ggdendro 0.2.0
 ggdensity 1.0.1
-ggdiagram 0.3.0
+ggdiagram 0.4.0
 ggdibbler 0.6.5
 ggdiceplot 1.2.0
 ggdist 3.3.3
@@ -24496,7 +24496,7 @@ trendtestR 1.0.1
 TrendTM 2.0.21
 Trendtwosub 0.0.2
 trendyy 0.1.1
-TRexSelector 2.0.3
+TRexSelector 2.1.0
 Tri.Hierarchical.IBDs 1.0.0
 triact 0.3.1
 TriadSim 0.3.1

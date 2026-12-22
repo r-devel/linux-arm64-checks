@@ -19596,7 +19596,7 @@ rmarchingcubes 0.1.4
 rmargint 2.0.3
 RMariaDB 1.4.0
 RMark 3.1.0
-rmarkdown 2.32
+rmarkdown 2.33
 rmass2 0.0.0.2
 RMAT 0.2.0
 rmatio 0.19.0

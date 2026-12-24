@@ -2586,6 +2586,7 @@ capn 2.0.0
 capnet 0.4.1
 CaPO4Sim 0.2.1
 capr 0.2.0
+capre 0.3.0
 Capsule 0.2.0
 captain 1.2.0
 capushe 1.1.3
@@ -12005,6 +12006,7 @@ libimath 3.2.2-1
 libipldr 0.2.0
 LiblineaR 2.50-2
 libopenexr 3.4.12-6
+libqe 0.2.7
 libr 1.4.3
 Libra 1.7
 librarian 1.8.1
@@ -17698,6 +17700,7 @@ pubmedR 1.1.0
 pubmedtk 1.0.4
 PubMedWordcloud 0.3.7
 pubrplot 0.0.1
+pubsubr 1.0.4
 pudu 0.1.0
 puff 0.1.1
 PUGMM 0.1.2

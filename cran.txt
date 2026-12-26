@@ -3779,6 +3779,7 @@ CompositionalLASSO 1.1
 CompositionalML 1.0
 CompositionalMPT 1.0
 CompositionalNAimp 1.1
+CompositionalPDA 1.0
 CompositionalRF 1.7
 Compositionalridge 1.1
 Compositionalscsmr 1.0
@@ -5635,6 +5636,7 @@ DPComb 1.0.1
 dPCP 3.0.0
 dpcR 0.6
 dpdr 0.1.0
+dpdscale 0.1.0
 dpGMM 1.0.0
 DPI 2026.3
 Dpit 1.0
@@ -10070,6 +10072,7 @@ hmmTensor 0.1.0
 hmmTMB 2.0.0
 HMR 1.0.5
 hmrc 0.4.1
+HMRisk 1.0.0
 hms 1.1.4
 Hmsc 3.3-7
 hmsidwR 1.1.2

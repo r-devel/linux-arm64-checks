@@ -1,6 +1,6 @@
 # VFP 1.5
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50558237511
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52030188167
 
 ```
 Package: VFP

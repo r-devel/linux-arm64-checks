@@ -1,6 +1,6 @@
 # mig 2.0
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50559780218
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52031841534
 
 ```
 Package: mig

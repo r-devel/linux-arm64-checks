@@ -1,6 +1,6 @@
 # singleRcapture 1.1.0
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50560942629
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52032856147
 
 ```
 Package: singleRcapture

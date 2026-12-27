@@ -1,6 +1,6 @@
 # enrichedrf 0.1.2
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50681086945
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52031287567
 
 ```
 Package: enrichedrf

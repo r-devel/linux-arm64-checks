@@ -1,6 +1,6 @@
 # windfarmGA 5.0.0
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50561244173
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52033198996
 
 ```
 Package: windfarmGA
@@ -22,7 +22,7 @@ ARM64: ERROR
      3. └─windfarmGA::genetic_algorithm(...)
      4.   └─windfarmGA::grid_area(area, resol2, proportionality)
     
-    [ FAIL 1 | WARN 4 | SKIP 2 | PASS 834 ]
+    [ FAIL 1 | WARN 19 | SKIP 2 | PASS 834 ]
     Error:
     ! Test failures.
     Execution halted

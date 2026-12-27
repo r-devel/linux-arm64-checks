@@ -1,6 +1,6 @@
 # bootmlm 0.1.1
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50558712785
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52030738395
 
 ```
 Package: bootmlm

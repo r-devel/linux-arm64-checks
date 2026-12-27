@@ -1,6 +1,6 @@
 # RTriangle 1.6-0.15
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50557953868
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52029852071
 
 ```
 Package: RTriangle

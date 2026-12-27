@@ -1,6 +1,6 @@
 # taxonomizr 0.11.1
 
-Latest run: 2026-12-20: https://github.com/r-devel/linux-arm64-checks/actions/runs/50561042449
+Latest run: 2026-12-27: https://github.com/r-devel/linux-arm64-checks/actions/runs/52032971944
 
 ```
 Package: taxonomizr

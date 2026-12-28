@@ -8919,6 +8919,7 @@ ggtrendline 1.0.3
 ggtricks 0.1.0
 ggtwotone 0.1.0
 GGUM 0.5
+ggumap 0.1.0
 ggupset 0.4.1
 ggvariant 0.2.0
 ggvegan 0.2.1
@@ -18526,6 +18527,7 @@ rcdklibs 2.9
 rcdo 0.3.2
 RCEIM 0.3
 rcens 0.2.2
+RcensusPkg 0.1.6
 Rcereal 1.3.2
 RCGLS 1.0.3
 rchallenge 1.3.4

@@ -1024,6 +1024,7 @@ CUNYsports 0.1.1
 CUSUMdesign 1.1.8
 CUtools 0.1.0
 CVD 1.0.2
+CVFcentroid 0.1.8
 CVST 0.2-3
 CVThresh 1.1.2
 CVXR 1.9.4
@@ -7684,6 +7685,7 @@ adjustr 0.2.0
 adklakedata 0.7.1
 adlaplace 0.8.2
 adlift 1.4-6
+adm 0.5.0
 admetshiny 1.1.0
 admiral 1.6.1
 admiralagent 0.1.1
@@ -15040,6 +15042,7 @@ ifpd 0.1.0
 ifs 0.1.10
 ig.degree.betweenness 0.2.1
 ig.vancouver.2014.topcolour 0.1.2.0
+igamingtools 0.1.0
 igcop 1.0.2
 igfetchr 0.1.0
 iglm 1.3
@@ -15725,6 +15728,7 @@ kindisperse 0.10.3
 kindling 0.3.2
 kinematics 1.0.0
 kinesis 0.5.0
+kinryuka 0.1.0
 kinship2 1.9.6.2
 kir 0.4.0
 kirby21.base 1.7.3
@@ -18286,6 +18290,7 @@ nocturn 1.2.1
 nodbi 0.15.1
 node2vec 0.1.0
 nodeSub 1.2.9
+nodecode 0.1.0
 nodiv 1.4.4
 nof1kit 0.1.0
 nofrills 0.3.2
@@ -21259,6 +21264,7 @@ retraction 0.1.0
 retriever 0.2.1
 retrodesign 0.2.2
 retroglyph 0.0.11
+retrogroup 0.0.3
 retroharmonize 0.2.9
 retrosheet 1.1.7
 retry 0.1.1
@@ -24176,6 +24182,7 @@ syrona 0.2.1
 syrup 0.1.4
 sys 3.4.3
 sysAgNPs 1.0.0
+sysPrep 0.2.1
 sysbreak 1.1.0
 sysfonts 0.8.9
 sysid 1.0.5

@@ -8456,6 +8456,7 @@ bayesQRsurvey 0.3.1
 bayesROE 0.2
 bayesRecon 1.0.2
 bayesSSM 0.7.1
+bayesSampleMix 0.1.0
 bayesSurv 3.8
 bayesTFR 7.4-5
 bayesTLS 1.3.0
@@ -15008,6 +15009,7 @@ idefix 1.1.0
 idendr0 1.5.4
 identifix 0.1.0
 ider 0.1.1
+idi 1.0.0
 idiffomix 1.0.0
 idiogramFISH 2.0.13
 idiographic 0.3.4

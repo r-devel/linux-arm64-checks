@@ -1354,6 +1354,7 @@ CoxLikelihood 0.1.0
 CoxMK 0.1.1
 CoxPlus 1.5.7
 CoxRMSTSimpson 0.1.0
+CoxRTL 0.1.6
 Coxmos 1.1.5
 CpGFilter 1.1
 CpGassoc 2.70
@@ -14750,6 +14751,7 @@ houba 0.1.2
 hours2lessons 1.0.0
 housingData 0.3.0
 hover 0.1.1
+hovercraft 0.1.0
 howManyImputations 0.2.6
 howler 0.3.0
 howzatR 1.0.2
@@ -15829,6 +15831,7 @@ kuzuR 0.2.3
 kvh 1.5.1
 kvkapiR 0.1.2
 kvr2 0.2.0
+kyma 0.1.0
 kyotil 2024.11-01
 kza 4.2.1
 kzs 1.4.1
@@ -25078,6 +25081,7 @@ tsdisagg2 0.1.0
 tsdistributions 1.0.4
 tseLCA 2.1.2
 tseffects 0.5.2
+tsengine 0.1.0
 tsensembler 0.1.0
 tsentiment 1.0.5
 tseries 0.10-64

@@ -10449,6 +10449,7 @@ cpsurvsim 1.2.2
 cpsvote 0.2.0
 cpt 1.0.2
 cptcity 1.1.1
+cpv2017 0.1.1
 cqrReg 1.2.1
 cquad 2.3
 craftgrn 0.2.0

@@ -8987,6 +8987,7 @@ borrowr 0.2.0
 bosfr 0.1.0
 bossR 1.0.4
 botor 0.4.1
+boundarygap 0.1.0
 boundedHill 0.1.0
 boundedur 1.0.3
 boundingbox 1.0.1
